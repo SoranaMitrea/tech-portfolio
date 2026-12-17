@@ -35,9 +35,9 @@ flowchart LR
 
 ## Status
 
-Of 74 test cases: 11 passed, 6 partly passed, 2 failed, 3 documented. The remaining test cases have not been executed yet.
+Of 74 test cases: 11 passed, 6 partly passed, 6 failed, 3 documented. The remaining test cases have not been executed yet.
 
-Lifting test with a cylinder: at the real hand torque of 0.49 Nm, lifting fails at about 2.0 to 2.25 kg.
+Lifting test with a cylinder: at the real hand torque of 0.49 Nm, lifting fails at about 2.0 to 2.25 kg. Setting the cylinder down and releasing it fails at 1.5 kg: the hand is free only up to 0.75 kg, or 1.25 kg with the best of 60 tested combinations of object position, closing and opening order. Position changes of 1 cm and a friction coefficient of 0.3 also lead to failures.
 
 ## Limits
 
