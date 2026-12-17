@@ -83,6 +83,7 @@ Each topic has its own technical document, including commissioning, network and 
 | [docs/commissioning_checklist.md](docs/commissioning_checklist.md) | Connecting the development PC, CycloneDDS setup, lessons learned |
 | [examples/read_state.cpp](examples/read_state.cpp) | Read-only example: IMU and arm joint values |
 | [examples/cyclonedds_g1.xml](examples/cyclonedds_g1.xml) | CycloneDDS configuration |
+| [hand-simulation/](hand-simulation/) | Simulation of the Dex3-1 hand in MuJoCo: requirements, test cases, results |
 | [architecture/adr/](architecture/adr/) | Architecture Decision Records |
 | [architecture/02_communication_paths.md](architecture/02_communication_paths.md) | Communication paths, Mermaid diagram |
 | [architecture/](architecture/) | Architecture layer, files numbered in reading order: 01 system decomposition, 02 communication paths, decision records (adr/), 03 safety standards overview, 04 FMEA |
