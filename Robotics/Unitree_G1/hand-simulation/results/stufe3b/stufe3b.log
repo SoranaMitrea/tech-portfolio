@@ -1,0 +1,354 @@
+Stufe A: Positionsraster
+1797507738.061889 [77]     python: selected interface "lo" is not multicast-capable: disabling multicast
+    Lauf   1 (2.4 s)
+    Lauf   2 (2.3 s)
+    Lauf   3 (2.3 s)
+    Lauf   4 (2.1 s)
+    Lauf   5 (2.1 s)
+    Lauf   6 (2.5 s)
+    Lauf   7 (2.2 s)
+    Lauf   8 (2.0 s)
+    Lauf   9 (2.0 s)
+    Lauf  10 (2.2 s)
+    Lauf  11 (2.0 s)
+    Lauf  12 (2.0 s)
+    Lauf  13 (2.0 s)
+    Lauf  14 (2.1 s)
+    Lauf  15 (2.0 s)
+    Lauf  16 (2.1 s)
+    Lauf  17 (1.6 s)
+    Lauf  18 (2.0 s)
+    Lauf  19 (1.5 s)
+    Lauf  20 (1.5 s)
+    Lauf  21 (1.3 s)
+
+=== Stufe A ===
+A bisher | 1.50 kg | mu 0.6 | x 0.118 y -0.054 | gestuft | gleichzeitig | Abstand 4.7 mm | Schliessen 18.6 mm / 7.5 Grad | Fn 36 N | Absinken -0.38 mm | Hub 200 mm | folgt ja | halten ja | Oeffnen Verschub 10.3 mm (max 16.6) | Ende 4.3 Grad / 2 Kontakte / 2.2 N | thumb_1 -3.1 Grad | aufrecht+frei NEIN
+A Raster | 1.50 kg | mu 0.6 | x 0.105 y -0.054 | gestuft | gleichzeitig | Abstand -3.5 mm | Schliessen 8.7 mm / 1.3 Grad | Fn 35 N | Absinken -0.28 mm | Hub 202 mm | folgt ja | halten ja | Oeffnen Verschub 10.7 mm (max 17.2) | Ende 3.5 Grad / 2 Kontakte / 3.2 N | thumb_1 -3.3 Grad | aufrecht+frei NEIN
+A Raster | 1.50 kg | mu 0.6 | x 0.105 y -0.060 | gestuft | gleichzeitig | Abstand -3.5 mm | Schliessen 11.2 mm / 4.8 Grad | Fn 35 N | Absinken -0.53 mm | Hub 202 mm | folgt ja | halten ja | Oeffnen Verschub 14.2 mm (max 23.7) | Ende 3.6 Grad / 2 Kontakte / 3.3 N | thumb_1 -4.0 Grad | aufrecht+frei NEIN
+A Raster | 1.50 kg | mu 0.6 | x 0.105 y -0.066 | gestuft | gleichzeitig | Abstand -3.4 mm | Schliessen 11.3 mm / 4.1 Grad | Fn 28 N | Absinken 0.49 mm | Hub 195 mm | folgt ja | halten ja | Oeffnen Verschub 177.9 mm (max 178.0) | Ende 90.0 Grad / 0 Kontakte / 0.0 N | thumb_1 -0.0 Grad | aufrecht+frei NEIN
+A Raster | 1.50 kg | mu 0.6 | x 0.105 y -0.072 | gestuft | gleichzeitig | Abstand -2.4 mm | Schliessen 12.6 mm / 4.5 Grad | Fn 27 N | Absinken 0.24 mm | Hub 181 mm | folgt NEIN | halten NEIN | Oeffnen Verschub 198.1 mm (max 198.3) | Ende 90.0 Grad / 0 Kontakte / 0.0 N | thumb_1 -0.0 Grad | aufrecht+frei NEIN
+A Raster | 1.50 kg | mu 0.6 | x 0.115 y -0.054 | gestuft | gleichzeitig | Abstand 4.1 mm | Schliessen 15.0 mm / 5.3 Grad | Fn 35 N | Absinken -1.11 mm | Hub 203 mm | folgt ja | halten ja | Oeffnen Verschub 10.3 mm (max 16.8) | Ende 4.2 Grad / 2 Kontakte / 2.8 N | thumb_1 -3.2 Grad | aufrecht+frei NEIN
+A Raster | 1.50 kg | mu 0.6 | x 0.115 y -0.060 | gestuft | gleichzeitig | Abstand 6.5 mm | Schliessen 19.7 mm / 7.7 Grad | Fn 34 N | Absinken -1.21 mm | Hub 201 mm | folgt ja | halten ja | Oeffnen Verschub 16.5 mm (max 26.1) | Ende 9.7 Grad / 1 Kontakte / 1.7 N | thumb_1 -1.9 Grad | aufrecht+frei NEIN
+A Raster | 1.50 kg | mu 0.6 | x 0.115 y -0.066 | gestuft | gleichzeitig | Abstand 6.6 mm | Schliessen 20.9 mm / 7.9 Grad | Fn 28 N | Absinken 0.46 mm | Hub 193 mm | folgt ja | halten ja | Oeffnen Verschub 177.5 mm (max 177.6) | Ende 90.0 Grad / 0 Kontakte / 0.0 N | thumb_1 -0.0 Grad | aufrecht+frei NEIN
+A Raster | 1.50 kg | mu 0.6 | x 0.115 y -0.072 | gestuft | gleichzeitig | Abstand 7.4 mm | Schliessen 24.5 mm / 9.0 Grad | Fn 26 N | Absinken 0.93 mm | Hub 181 mm | folgt NEIN | halten NEIN | Oeffnen Verschub 204.0 mm (max 204.2) | Ende 90.0 Grad / 0 Kontakte / 0.0 N | thumb_1 -0.0 Grad | aufrecht+frei NEIN
+A Raster | 1.50 kg | mu 0.6 | x 0.125 y -0.054 | gestuft | gleichzeitig | Abstand 6.8 mm | Schliessen 28.1 mm / 11.7 Grad | Fn 33 N | Absinken -0.14 mm | Hub 197 mm | folgt ja | halten ja | Oeffnen Verschub 17.1 mm (max 26.2) | Ende 8.5 Grad / 1 Kontakte / 2.0 N | thumb_1 -2.2 Grad | aufrecht+frei NEIN
+A Raster | 1.50 kg | mu 0.6 | x 0.125 y -0.060 | gestuft | gleichzeitig | Abstand 12.4 mm | Schliessen 34.0 mm / 13.2 Grad | Fn 27 N | Absinken -0.75 mm | Hub 192 mm | folgt ja | halten ja | Oeffnen Verschub 185.1 mm (max 185.2) | Ende 90.0 Grad / 0 Kontakte / 0.0 N | thumb_1 -0.0 Grad | aufrecht+frei NEIN
+A Raster | 1.50 kg | mu 0.6 | x 0.125 y -0.066 | gestuft | gleichzeitig | Abstand 16.6 mm | Schliessen 38.8 mm / 14.6 Grad | Fn 26 N | Absinken 1.04 mm | Hub 183 mm | folgt NEIN | halten NEIN | Oeffnen Verschub 206.6 mm (max 206.9) | Ende 90.0 Grad / 0 Kontakte / 0.0 N | thumb_1 -0.0 Grad | aufrecht+frei NEIN
+A Raster | 1.50 kg | mu 0.6 | x 0.125 y -0.072 | gestuft | gleichzeitig | Abstand 17.2 mm | Schliessen 39.2 mm / 15.1 Grad | Fn 26 N | Absinken 0.03 mm | Hub 170 mm | folgt NEIN | halten NEIN | Oeffnen Verschub 205.8 mm (max 206.1) | Ende 90.0 Grad / 0 Kontakte / 0.0 N | thumb_1 -0.0 Grad | aufrecht+frei NEIN
+A Raster | 1.50 kg | mu 0.6 | x 0.135 y -0.054 | gestuft | gleichzeitig | Abstand 9.5 mm | Schliessen 46.2 mm / 18.6 Grad | Fn 26 N | Absinken 1.40 mm | Hub 186 mm | folgt NEIN | halten NEIN | Oeffnen Verschub 176.6 mm (max 176.6) | Ende 90.0 Grad / 0 Kontakte / 0.0 N | thumb_1 -0.0 Grad | aufrecht+frei NEIN
+A Raster | 1.50 kg | mu 0.6 | x 0.135 y -0.060 | gestuft | gleichzeitig | Abstand 15.4 mm | Schliessen 48.6 mm / 19.2 Grad | Fn 26 N | Absinken 1.19 mm | Hub 175 mm | folgt NEIN | halten NEIN | Oeffnen Verschub 184.4 mm (max 184.5) | Ende 90.0 Grad / 0 Kontakte / 0.0 N | thumb_1 -0.0 Grad | aufrecht+frei NEIN
+A Raster | 1.50 kg | mu 0.6 | x 0.135 y -0.066 | gestuft | gleichzeitig | Abstand 21.4 mm | Schliessen 49.5 mm / 20.0 Grad | Fn 26 N | Absinken 1.47 mm | Hub 172 mm | folgt NEIN | halten NEIN | Oeffnen Verschub 188.7 mm (max 188.8) | Ende 90.0 Grad / 0 Kontakte / 0.0 N | thumb_1 -0.0 Grad | aufrecht+frei NEIN
+A Raster | 1.50 kg | mu 0.6 | x 0.135 y -0.072 | gestuft | gleichzeitig | Abstand 27.1 mm | Schliessen 50.7 mm / 20.9 Grad | Fn 0 N | Absinken 2.05 mm | Hub -0 mm | folgt NEIN | halten NEIN | Oeffnen Verschub 281.6 mm (max 287.6) | Ende 90.0 Grad / 0 Kontakte / 0.0 N | thumb_1 -0.0 Grad | aufrecht+frei NEIN
+A Raster | 1.50 kg | mu 0.6 | x 0.145 y -0.054 | gestuft | gleichzeitig | Abstand 8.9 mm | Schliessen 62.3 mm / 26.1 Grad | Fn 27 N | Absinken 0.02 mm | Hub 133 mm | folgt NEIN | halten NEIN | Oeffnen Verschub 180.9 mm (max 181.0) | Ende 90.0 Grad / 0 Kontakte / 0.0 N | thumb_1 -0.0 Grad | aufrecht+frei NEIN
+A Raster | 1.50 kg | mu 0.6 | x 0.145 y -0.060 | gestuft | gleichzeitig | Abstand 14.9 mm | Schliessen 61.7 mm / 26.5 Grad | Fn 0 N | Absinken 0.00 mm | Hub -90 mm | folgt NEIN | halten NEIN | Oeffnen Verschub 143.6 mm (max 143.9) | Ende 90.0 Grad / 0 Kontakte / 0.0 N | thumb_1 -0.0 Grad | aufrecht+frei NEIN
+A Raster | 1.50 kg | mu 0.6 | x 0.145 y -0.066 | gestuft | gleichzeitig | Abstand 20.9 mm | Schliessen 62.3 mm / 27.2 Grad | Fn 0 N | Absinken 0.00 mm | Hub -90 mm | folgt NEIN | halten NEIN | Oeffnen Verschub 376.8 mm (max 377.2) | Ende 90.0 Grad / 0 Kontakte / 0.0 N | thumb_1 -0.0 Grad | aufrecht+frei NEIN
+A Raster | 1.50 kg | mu 0.6 | x 0.145 y -0.072 | gestuft | gleichzeitig | Abstand 26.9 mm | Schliessen 490.6 mm / 90.0 Grad | Fn 0 N | Absinken 0.00 mm | Hub -853 mm | folgt NEIN | halten NEIN | Oeffnen Verschub 0.8 mm (max 0.8) | Ende 90.0 Grad / 0 Kontakte / 0.0 N | thumb_1 -0.0 Grad | aufrecht+frei NEIN
+Aussortiert (Kontakt mit offener Hand): (0.105, -0.054) Abstand -3.5 mm, (0.105, -0.060) Abstand -3.5 mm, (0.105, -0.066) Abstand -3.4 mm, (0.105, -0.072) Abstand -2.4 mm
+Beste Positionen (Hand frei zuerst, dann kleinster Verschub): [(0.115, -0.054), (0.115, -0.06), (0.115, -0.066)]  davon mit freier Hand: 0
+Stufe B: 60 Laeufe
+    Lauf  22 (2.4 s)
+    Lauf  23 (2.4 s)
+    Lauf  24 (2.5 s)
+    Lauf  25 (2.4 s)
+    Lauf  26 (2.5 s)
+    Lauf  27 (2.5 s)
+    Lauf  28 (2.5 s)
+    Lauf  29 (2.5 s)
+    Lauf  30 (2.5 s)
+    Lauf  31 (2.4 s)
+    Lauf  32 (2.5 s)
+    Lauf  33 (2.5 s)
+    Lauf  34 (2.4 s)
+    Lauf  35 (2.5 s)
+    Lauf  36 (2.0 s)
+    Lauf  37 (2.0 s)
+    Lauf  38 (2.0 s)
+    Lauf  39 (2.0 s)
+    Lauf  40 (2.1 s)
+    Lauf  41 (2.3 s)
+    Lauf  42 (2.3 s)
+    Lauf  43 (2.3 s)
+    Lauf  44 (2.3 s)
+    Lauf  45 (2.1 s)
+    Lauf  46 (2.2 s)
+    Lauf  47 (2.1 s)
+    Lauf  48 (2.2 s)
+    Lauf  49 (2.2 s)
+    Lauf  50 (2.0 s)
+    Lauf  51 (2.0 s)
+    Lauf  52 (2.0 s)
+    Lauf  53 (2.0 s)
+    Lauf  54 (2.0 s)
+    Lauf  55 (2.0 s)
+    Lauf  56 (2.0 s)
+    Lauf  57 (2.1 s)
+    Lauf  58 (2.1 s)
+    Lauf  59 (2.0 s)
+    Lauf  60 (2.1 s)
+    Lauf  61 (2.0 s)
+    Lauf  62 (2.1 s)
+    Lauf  63 (2.1 s)
+    Lauf  64 (2.2 s)
+    Lauf  65 (2.2 s)
+    Lauf  66 (2.2 s)
+    Lauf  67 (2.2 s)
+    Lauf  68 (2.2 s)
+    Lauf  69 (2.3 s)
+    Lauf  70 (2.3 s)
+    Lauf  71 (2.3 s)
+    Lauf  72 (2.2 s)
+    Lauf  73 (2.3 s)
+    Lauf  74 (2.4 s)
+    Lauf  75 (2.3 s)
+    Lauf  76 (2.2 s)
+    Lauf  77 (2.2 s)
+
+=== Stufe B ===
+TF-003-01 / TF-009-01 | 1.50 kg | mu 0.6 | x 0.115 y -0.054 | gleichzeitig | gleichzeitig | Abstand 4.1 mm | Schliessen 11.5 mm / 3.0 Grad | Fn 37 N | Absinken -1.61 mm | Hub 203 mm | folgt ja | halten ja | Oeffnen Verschub 10.4 mm (max 16.8) | Ende 4.2 Grad / 2 Kontakte / 2.8 N | thumb_1 -3.2 Grad | aufrecht+frei NEIN
+TF-003-01 / TF-009-01 | 1.50 kg | mu 0.6 | x 0.115 y -0.054 | gleichzeitig | daumen_zuerst | Abstand 4.1 mm | Schliessen 11.5 mm / 3.0 Grad | Fn 37 N | Absinken -1.61 mm | Hub 203 mm | folgt ja | halten ja | Oeffnen Verschub 8.6 mm (max 9.1) | Ende 1.3 Grad / 2 Kontakte / 4.5 N | thumb_1 -4.4 Grad | aufrecht+frei NEIN
+TF-003-01 / TF-009-01 | 1.50 kg | mu 0.6 | x 0.115 y -0.054 | gleichzeitig | finger_zuerst | Abstand 4.1 mm | Schliessen 11.5 mm / 3.0 Grad | Fn 37 N | Absinken -1.61 mm | Hub 203 mm | folgt ja | halten ja | Oeffnen Verschub 10.4 mm (max 33.0) | Ende 3.5 Grad / 2 Kontakte / 3.2 N | thumb_1 -3.4 Grad | aufrecht+frei NEIN
+TF-003-01 / TF-009-01 | 1.50 kg | mu 0.6 | x 0.115 y -0.054 | gleichzeitig | daumen_kraftlos | Abstand 4.1 mm | Schliessen 11.5 mm / 3.0 Grad | Fn 37 N | Absinken -1.61 mm | Hub 203 mm | folgt ja | halten ja | Oeffnen Verschub 24.1 mm (max 24.2) | Ende 7.9 Grad / 4 Kontakte / 15.8 N | thumb_1 -1.0 Grad | aufrecht+frei NEIN
+TF-003-01 / TF-009-01 | 1.50 kg | mu 0.6 | x 0.115 y -0.054 | gleichzeitig | finger_dann_daumen_kraftlos | Abstand 4.1 mm | Schliessen 11.5 mm / 3.0 Grad | Fn 37 N | Absinken -1.61 mm | Hub 203 mm | folgt ja | halten ja | Oeffnen Verschub 22.8 mm (max 22.9) | Ende 6.1 Grad / 2 Kontakte / 11.0 N | thumb_1 -1.9 Grad | aufrecht+frei NEIN
+TF-003-01 / TF-009-01 | 1.50 kg | mu 0.6 | x 0.115 y -0.054 | gestuft | gleichzeitig | Abstand 4.1 mm | Schliessen 15.0 mm / 5.3 Grad | Fn 35 N | Absinken -1.11 mm | Hub 203 mm | folgt ja | halten ja | Oeffnen Verschub 10.3 mm (max 16.8) | Ende 4.2 Grad / 2 Kontakte / 2.8 N | thumb_1 -3.2 Grad | aufrecht+frei NEIN
+TF-003-01 / TF-009-01 | 1.50 kg | mu 0.6 | x 0.115 y -0.054 | gestuft | daumen_zuerst | Abstand 4.1 mm | Schliessen 15.0 mm / 5.3 Grad | Fn 35 N | Absinken -1.11 mm | Hub 203 mm | folgt ja | halten ja | Oeffnen Verschub 8.4 mm (max 9.2) | Ende 1.5 Grad / 2 Kontakte / 3.8 N | thumb_1 -4.6 Grad | aufrecht+frei NEIN
+TF-003-01 / TF-009-01 | 1.50 kg | mu 0.6 | x 0.115 y -0.054 | gestuft | finger_zuerst | Abstand 4.1 mm | Schliessen 15.0 mm / 5.3 Grad | Fn 35 N | Absinken -1.11 mm | Hub 203 mm | folgt ja | halten ja | Oeffnen Verschub 9.8 mm (max 31.7) | Ende 3.1 Grad / 2 Kontakte / 3.5 N | thumb_1 -3.6 Grad | aufrecht+frei NEIN
+TF-003-01 / TF-009-01 | 1.50 kg | mu 0.6 | x 0.115 y -0.054 | gestuft | daumen_kraftlos | Abstand 4.1 mm | Schliessen 15.0 mm / 5.3 Grad | Fn 35 N | Absinken -1.11 mm | Hub 203 mm | folgt ja | halten ja | Oeffnen Verschub 19.8 mm (max 19.9) | Ende 5.6 Grad / 4 Kontakte / 12.8 N | thumb_1 -4.9 Grad | aufrecht+frei NEIN
+TF-003-01 / TF-009-01 | 1.50 kg | mu 0.6 | x 0.115 y -0.054 | gestuft | finger_dann_daumen_kraftlos | Abstand 4.1 mm | Schliessen 15.0 mm / 5.3 Grad | Fn 35 N | Absinken -1.11 mm | Hub 203 mm | folgt ja | halten ja | Oeffnen Verschub 15.8 mm (max 15.8) | Ende 4.9 Grad / 4 Kontakte / 18.4 N | thumb_1 -6.8 Grad | aufrecht+frei NEIN
+TF-003-01 / TF-009-01 | 1.50 kg | mu 0.6 | x 0.115 y -0.054 | daumen_zuerst | gleichzeitig | Abstand 4.1 mm | Schliessen 9.3 mm / 2.1 Grad | Fn 35 N | Absinken -0.72 mm | Hub 199 mm | folgt ja | halten ja | Oeffnen Verschub 11.1 mm (max 17.1) | Ende 5.2 Grad / 2 Kontakte / 2.8 N | thumb_1 -2.6 Grad | aufrecht+frei NEIN
+TF-003-01 / TF-009-01 | 1.50 kg | mu 0.6 | x 0.115 y -0.054 | daumen_zuerst | daumen_zuerst | Abstand 4.1 mm | Schliessen 9.3 mm / 2.1 Grad | Fn 35 N | Absinken -0.72 mm | Hub 199 mm | folgt ja | halten ja | Oeffnen Verschub 11.1 mm (max 11.2) | Ende 5.2 Grad / 2 Kontakte / 2.8 N | thumb_1 -2.6 Grad | aufrecht+frei NEIN
+TF-003-01 / TF-009-01 | 1.50 kg | mu 0.6 | x 0.115 y -0.054 | daumen_zuerst | finger_zuerst | Abstand 4.1 mm | Schliessen 9.3 mm / 2.1 Grad | Fn 35 N | Absinken -0.72 mm | Hub 199 mm | folgt ja | halten ja | Oeffnen Verschub 10.6 mm (max 23.4) | Ende 4.2 Grad / 2 Kontakte / 3.1 N | thumb_1 -2.9 Grad | aufrecht+frei NEIN
+TF-003-01 / TF-009-01 | 1.50 kg | mu 0.6 | x 0.115 y -0.054 | daumen_zuerst | daumen_kraftlos | Abstand 4.1 mm | Schliessen 9.3 mm / 2.1 Grad | Fn 35 N | Absinken -0.72 mm | Hub 199 mm | folgt ja | halten ja | Oeffnen Verschub 5.7 mm (max 5.7) | Ende 1.8 Grad / 4 Kontakte / 23.7 N | thumb_1 -14.8 Grad | aufrecht+frei NEIN
+TF-003-01 / TF-009-01 | 1.50 kg | mu 0.6 | x 0.115 y -0.054 | daumen_zuerst | finger_dann_daumen_kraftlos | Abstand 4.1 mm | Schliessen 9.3 mm / 2.1 Grad | Fn 35 N | Absinken -0.72 mm | Hub 199 mm | folgt ja | halten ja | Oeffnen Verschub 5.0 mm (max 5.0) | Ende 1.8 Grad / 4 Kontakte / 23.7 N | thumb_1 -15.7 Grad | aufrecht+frei NEIN
+TF-003-01 / TF-009-01 | 1.50 kg | mu 0.6 | x 0.115 y -0.060 | gleichzeitig | gleichzeitig | Abstand 6.5 mm | Schliessen 19.0 mm / 7.5 Grad | Fn 37 N | Absinken -0.10 mm | Hub 200 mm | folgt ja | halten ja | Oeffnen Verschub 13.1 mm (max 21.6) | Ende 4.4 Grad / 2 Kontakte / 2.2 N | thumb_1 -3.5 Grad | aufrecht+frei NEIN
+TF-003-01 / TF-009-01 | 1.50 kg | mu 0.6 | x 0.115 y -0.060 | gleichzeitig | daumen_zuerst | Abstand 6.5 mm | Schliessen 19.0 mm / 7.5 Grad | Fn 37 N | Absinken -0.10 mm | Hub 200 mm | folgt ja | halten ja | Oeffnen Verschub 11.5 mm (max 11.9) | Ende 2.1 Grad / 2 Kontakte / 3.4 N | thumb_1 -4.1 Grad | aufrecht+frei NEIN
+TF-003-01 / TF-009-01 | 1.50 kg | mu 0.6 | x 0.115 y -0.060 | gleichzeitig | finger_zuerst | Abstand 6.5 mm | Schliessen 19.0 mm / 7.5 Grad | Fn 37 N | Absinken -0.10 mm | Hub 200 mm | folgt ja | halten ja | Oeffnen Verschub 170.7 mm (max 171.1) | Ende 90.0 Grad / 0 Kontakte / 0.0 N | thumb_1 -0.0 Grad | aufrecht+frei NEIN
+TF-003-01 / TF-009-01 | 1.50 kg | mu 0.6 | x 0.115 y -0.060 | gleichzeitig | daumen_kraftlos | Abstand 6.5 mm | Schliessen 19.0 mm / 7.5 Grad | Fn 37 N | Absinken -0.10 mm | Hub 200 mm | folgt ja | halten ja | Oeffnen Verschub 20.9 mm (max 21.0) | Ende 9.1 Grad / 3 Kontakte / 15.4 N | thumb_1 -5.3 Grad | aufrecht+frei NEIN
+TF-003-01 / TF-009-01 | 1.50 kg | mu 0.6 | x 0.115 y -0.060 | gleichzeitig | finger_dann_daumen_kraftlos | Abstand 6.5 mm | Schliessen 19.0 mm / 7.5 Grad | Fn 37 N | Absinken -0.10 mm | Hub 200 mm | folgt ja | halten ja | Oeffnen Verschub 23.0 mm (max 23.0) | Ende 10.4 Grad / 4 Kontakte / 19.5 N | thumb_1 -3.5 Grad | aufrecht+frei NEIN
+TF-003-01 / TF-009-01 | 1.50 kg | mu 0.6 | x 0.115 y -0.060 | gestuft | gleichzeitig | Abstand 6.5 mm | Schliessen 19.7 mm / 7.7 Grad | Fn 34 N | Absinken -1.21 mm | Hub 201 mm | folgt ja | halten ja | Oeffnen Verschub 16.5 mm (max 26.1) | Ende 9.7 Grad / 1 Kontakte / 1.7 N | thumb_1 -1.9 Grad | aufrecht+frei NEIN
+TF-003-01 / TF-009-01 | 1.50 kg | mu 0.6 | x 0.115 y -0.060 | gestuft | daumen_zuerst | Abstand 6.5 mm | Schliessen 19.7 mm / 7.7 Grad | Fn 34 N | Absinken -1.21 mm | Hub 201 mm | folgt ja | halten ja | Oeffnen Verschub 15.2 mm (max 15.2) | Ende 7.9 Grad / 1 Kontakte / 2.6 N | thumb_1 -2.7 Grad | aufrecht+frei NEIN
+TF-003-01 / TF-009-01 | 1.50 kg | mu 0.6 | x 0.115 y -0.060 | gestuft | finger_zuerst | Abstand 6.5 mm | Schliessen 19.7 mm / 7.7 Grad | Fn 34 N | Absinken -1.21 mm | Hub 201 mm | folgt ja | halten ja | Oeffnen Verschub 164.8 mm (max 164.9) | Ende 90.0 Grad / 0 Kontakte / 0.0 N | thumb_1 -0.0 Grad | aufrecht+frei NEIN
+TF-003-01 / TF-009-01 | 1.50 kg | mu 0.6 | x 0.115 y -0.060 | gestuft | daumen_kraftlos | Abstand 6.5 mm | Schliessen 19.7 mm / 7.7 Grad | Fn 34 N | Absinken -1.21 mm | Hub 201 mm | folgt ja | halten ja | Oeffnen Verschub 25.9 mm (max 25.9) | Ende 13.6 Grad / 4 Kontakte / 21.9 N | thumb_1 -2.9 Grad | aufrecht+frei NEIN
+TF-003-01 / TF-009-01 | 1.50 kg | mu 0.6 | x 0.115 y -0.060 | gestuft | finger_dann_daumen_kraftlos | Abstand 6.5 mm | Schliessen 19.7 mm / 7.7 Grad | Fn 34 N | Absinken -1.21 mm | Hub 201 mm | folgt ja | halten ja | Oeffnen Verschub 28.8 mm (max 28.8) | Ende 14.9 Grad / 3 Kontakte / 22.6 N | thumb_1 -0.5 Grad | aufrecht+frei NEIN
+TF-003-01 / TF-009-01 | 1.50 kg | mu 0.6 | x 0.115 y -0.060 | daumen_zuerst | gleichzeitig | Abstand 6.5 mm | Schliessen 11.9 mm / 3.3 Grad | Fn 33 N | Absinken -0.44 mm | Hub 197 mm | folgt ja | halten ja | Oeffnen Verschub 14.8 mm (max 23.3) | Ende 6.7 Grad / 1 Kontakte / 2.5 N | thumb_1 -2.8 Grad | aufrecht+frei NEIN
+TF-003-01 / TF-009-01 | 1.50 kg | mu 0.6 | x 0.115 y -0.060 | daumen_zuerst | daumen_zuerst | Abstand 6.5 mm | Schliessen 11.9 mm / 3.3 Grad | Fn 33 N | Absinken -0.44 mm | Hub 197 mm | folgt ja | halten ja | Oeffnen Verschub 14.6 mm (max 14.6) | Ende 6.6 Grad / 1 Kontakte / 2.8 N | thumb_1 -2.9 Grad | aufrecht+frei NEIN
+TF-003-01 / TF-009-01 | 1.50 kg | mu 0.6 | x 0.115 y -0.060 | daumen_zuerst | finger_zuerst | Abstand 6.5 mm | Schliessen 11.9 mm / 3.3 Grad | Fn 33 N | Absinken -0.44 mm | Hub 197 mm | folgt ja | halten ja | Oeffnen Verschub 170.7 mm (max 171.8) | Ende 90.0 Grad / 0 Kontakte / 0.0 N | thumb_1 -0.0 Grad | aufrecht+frei NEIN
+TF-003-01 / TF-009-01 | 1.50 kg | mu 0.6 | x 0.115 y -0.060 | daumen_zuerst | daumen_kraftlos | Abstand 6.5 mm | Schliessen 11.9 mm / 3.3 Grad | Fn 33 N | Absinken -0.44 mm | Hub 197 mm | folgt ja | halten ja | Oeffnen Verschub 16.4 mm (max 16.4) | Ende 6.7 Grad / 3 Kontakte / 17.6 N | thumb_1 -9.8 Grad | aufrecht+frei NEIN
+TF-003-01 / TF-009-01 | 1.50 kg | mu 0.6 | x 0.115 y -0.060 | daumen_zuerst | finger_dann_daumen_kraftlos | Abstand 6.5 mm | Schliessen 11.9 mm / 3.3 Grad | Fn 33 N | Absinken -0.44 mm | Hub 197 mm | folgt ja | halten ja | Oeffnen Verschub 17.3 mm (max 17.3) | Ende 7.1 Grad / 3 Kontakte / 19.7 N | thumb_1 -8.9 Grad | aufrecht+frei NEIN
+TF-003-01 / TF-009-01 | 1.50 kg | mu 0.6 | x 0.115 y -0.066 | gleichzeitig | gleichzeitig | Abstand 6.6 mm | Schliessen 16.4 mm / 6.0 Grad | Fn 30 N | Absinken 0.45 mm | Hub 193 mm | folgt ja | halten ja | Oeffnen Verschub 181.9 mm (max 182.0) | Ende 90.0 Grad / 0 Kontakte / 0.0 N | thumb_1 -0.0 Grad | aufrecht+frei NEIN
+TF-003-01 / TF-009-01 | 1.50 kg | mu 0.6 | x 0.115 y -0.066 | gleichzeitig | daumen_zuerst | Abstand 6.6 mm | Schliessen 16.4 mm / 6.0 Grad | Fn 30 N | Absinken 0.45 mm | Hub 193 mm | folgt ja | halten ja | Oeffnen Verschub 23.8 mm (max 23.9) | Ende 10.4 Grad / 1 Kontakte / 1.7 N | thumb_1 -2.0 Grad | aufrecht+frei NEIN
+TF-003-01 / TF-009-01 | 1.50 kg | mu 0.6 | x 0.115 y -0.066 | gleichzeitig | finger_zuerst | Abstand 6.6 mm | Schliessen 16.4 mm / 6.0 Grad | Fn 30 N | Absinken 0.45 mm | Hub 193 mm | folgt ja | halten ja | Oeffnen Verschub 171.1 mm (max 171.3) | Ende 90.0 Grad / 0 Kontakte / 0.0 N | thumb_1 -0.0 Grad | aufrecht+frei NEIN
+TF-003-01 / TF-009-01 | 1.50 kg | mu 0.6 | x 0.115 y -0.066 | gleichzeitig | daumen_kraftlos | Abstand 6.6 mm | Schliessen 16.4 mm / 6.0 Grad | Fn 30 N | Absinken 0.45 mm | Hub 193 mm | folgt ja | halten ja | Oeffnen Verschub 41.0 mm (max 41.0) | Ende 17.6 Grad / 3 Kontakte / 14.7 N | thumb_1 0.6 Grad | aufrecht+frei NEIN
+TF-003-01 / TF-009-01 | 1.50 kg | mu 0.6 | x 0.115 y -0.066 | gleichzeitig | finger_dann_daumen_kraftlos | Abstand 6.6 mm | Schliessen 16.4 mm / 6.0 Grad | Fn 30 N | Absinken 0.45 mm | Hub 193 mm | folgt ja | halten ja | Oeffnen Verschub 44.3 mm (max 44.3) | Ende 19.2 Grad / 3 Kontakte / 14.1 N | thumb_1 2.4 Grad | aufrecht+frei NEIN
+TF-003-01 / TF-009-01 | 1.50 kg | mu 0.6 | x 0.115 y -0.066 | gestuft | gleichzeitig | Abstand 6.6 mm | Schliessen 20.9 mm / 7.9 Grad | Fn 28 N | Absinken 0.46 mm | Hub 193 mm | folgt ja | halten ja | Oeffnen Verschub 177.5 mm (max 177.6) | Ende 90.0 Grad / 0 Kontakte / 0.0 N | thumb_1 -0.0 Grad | aufrecht+frei NEIN
+TF-003-01 / TF-009-01 | 1.50 kg | mu 0.6 | x 0.115 y -0.066 | gestuft | daumen_zuerst | Abstand 6.6 mm | Schliessen 20.9 mm / 7.9 Grad | Fn 28 N | Absinken 0.46 mm | Hub 193 mm | folgt ja | halten ja | Oeffnen Verschub 24.7 mm (max 25.0) | Ende 11.6 Grad / 1 Kontakte / 1.2 N | thumb_1 -1.4 Grad | aufrecht+frei NEIN
+TF-003-01 / TF-009-01 | 1.50 kg | mu 0.6 | x 0.115 y -0.066 | gestuft | finger_zuerst | Abstand 6.6 mm | Schliessen 20.9 mm / 7.9 Grad | Fn 28 N | Absinken 0.46 mm | Hub 193 mm | folgt ja | halten ja | Oeffnen Verschub 171.1 mm (max 171.1) | Ende 90.0 Grad / 0 Kontakte / 0.0 N | thumb_1 -0.0 Grad | aufrecht+frei NEIN
+TF-003-01 / TF-009-01 | 1.50 kg | mu 0.6 | x 0.115 y -0.066 | gestuft | daumen_kraftlos | Abstand 6.6 mm | Schliessen 20.9 mm / 7.9 Grad | Fn 28 N | Absinken 0.46 mm | Hub 193 mm | folgt ja | halten ja | Oeffnen Verschub 39.7 mm (max 39.7) | Ende 17.4 Grad / 6 Kontakte / 22.0 N | thumb_1 1.2 Grad | aufrecht+frei NEIN
+TF-003-01 / TF-009-01 | 1.50 kg | mu 0.6 | x 0.115 y -0.066 | gestuft | finger_dann_daumen_kraftlos | Abstand 6.6 mm | Schliessen 20.9 mm / 7.9 Grad | Fn 28 N | Absinken 0.46 mm | Hub 193 mm | folgt ja | halten ja | Oeffnen Verschub 41.1 mm (max 41.1) | Ende 17.7 Grad / 5 Kontakte / 15.9 N | thumb_1 1.4 Grad | aufrecht+frei NEIN
+TF-003-01 / TF-009-01 | 1.50 kg | mu 0.6 | x 0.115 y -0.066 | daumen_zuerst | gleichzeitig | Abstand 6.6 mm | Schliessen 11.0 mm / 2.3 Grad | Fn 28 N | Absinken 0.07 mm | Hub 188 mm | folgt NEIN | halten NEIN | Oeffnen Verschub 175.4 mm (max 175.5) | Ende 90.0 Grad / 0 Kontakte / 0.0 N | thumb_1 -0.0 Grad | aufrecht+frei NEIN
+TF-003-01 / TF-009-01 | 1.50 kg | mu 0.6 | x 0.115 y -0.066 | daumen_zuerst | daumen_zuerst | Abstand 6.6 mm | Schliessen 11.0 mm / 2.3 Grad | Fn 28 N | Absinken 0.07 mm | Hub 188 mm | folgt NEIN | halten NEIN | Oeffnen Verschub 24.5 mm (max 24.8) | Ende 10.7 Grad / 1 Kontakte / 1.5 N | thumb_1 -1.7 Grad | aufrecht+frei NEIN
+TF-003-01 / TF-009-01 | 1.50 kg | mu 0.6 | x 0.115 y -0.066 | daumen_zuerst | finger_zuerst | Abstand 6.6 mm | Schliessen 11.0 mm / 2.3 Grad | Fn 28 N | Absinken 0.07 mm | Hub 188 mm | folgt NEIN | halten NEIN | Oeffnen Verschub 169.7 mm (max 170.6) | Ende 90.0 Grad / 0 Kontakte / 0.0 N | thumb_1 -0.0 Grad | aufrecht+frei NEIN
+TF-003-01 / TF-009-01 | 1.50 kg | mu 0.6 | x 0.115 y -0.066 | daumen_zuerst | daumen_kraftlos | Abstand 6.6 mm | Schliessen 11.0 mm / 2.3 Grad | Fn 28 N | Absinken 0.07 mm | Hub 188 mm | folgt NEIN | halten NEIN | Oeffnen Verschub 37.8 mm (max 37.8) | Ende 16.4 Grad / 4 Kontakte / 23.8 N | thumb_1 -0.1 Grad | aufrecht+frei NEIN
+TF-003-01 / TF-009-01 | 1.50 kg | mu 0.6 | x 0.115 y -0.066 | daumen_zuerst | finger_dann_daumen_kraftlos | Abstand 6.6 mm | Schliessen 11.0 mm / 2.3 Grad | Fn 28 N | Absinken 0.07 mm | Hub 188 mm | folgt NEIN | halten NEIN | Oeffnen Verschub 42.0 mm (max 42.0) | Ende 18.5 Grad / 5 Kontakte / 24.0 N | thumb_1 2.8 Grad | aufrecht+frei NEIN
+TF-003-01 / TF-009-01 | 1.50 kg | mu 0.6 | x 0.118 y -0.054 | gleichzeitig | gleichzeitig | Abstand 4.7 mm | Schliessen 14.7 mm / 5.5 Grad | Fn 36 N | Absinken -0.59 mm | Hub 200 mm | folgt ja | halten ja | Oeffnen Verschub 10.2 mm (max 16.5) | Ende 4.3 Grad / 2 Kontakte / 2.2 N | thumb_1 -2.9 Grad | aufrecht+frei NEIN
+TF-003-01 / TF-009-01 | 1.50 kg | mu 0.6 | x 0.118 y -0.054 | gleichzeitig | daumen_zuerst | Abstand 4.7 mm | Schliessen 14.7 mm / 5.5 Grad | Fn 36 N | Absinken -0.59 mm | Hub 200 mm | folgt ja | halten ja | Oeffnen Verschub 9.0 mm (max 9.1) | Ende 2.2 Grad / 2 Kontakte / 3.7 N | thumb_1 -3.5 Grad | aufrecht+frei NEIN
+TF-003-01 / TF-009-01 | 1.50 kg | mu 0.6 | x 0.118 y -0.054 | gleichzeitig | finger_zuerst | Abstand 4.7 mm | Schliessen 14.7 mm / 5.5 Grad | Fn 36 N | Absinken -0.59 mm | Hub 200 mm | folgt ja | halten ja | Oeffnen Verschub 9.5 mm (max 25.5) | Ende 2.9 Grad / 2 Kontakte / 3.4 N | thumb_1 -3.4 Grad | aufrecht+frei NEIN
+TF-003-01 / TF-009-01 | 1.50 kg | mu 0.6 | x 0.118 y -0.054 | gleichzeitig | daumen_kraftlos | Abstand 4.7 mm | Schliessen 14.7 mm / 5.5 Grad | Fn 36 N | Absinken -0.59 mm | Hub 200 mm | folgt ja | halten ja | Oeffnen Verschub 15.3 mm (max 15.4) | Ende 3.1 Grad / 3 Kontakte / 11.9 N | thumb_1 -7.6 Grad | aufrecht+frei NEIN
+TF-003-01 / TF-009-01 | 1.50 kg | mu 0.6 | x 0.118 y -0.054 | gleichzeitig | finger_dann_daumen_kraftlos | Abstand 4.7 mm | Schliessen 14.7 mm / 5.5 Grad | Fn 36 N | Absinken -0.59 mm | Hub 200 mm | folgt ja | halten ja | Oeffnen Verschub 8.5 mm (max 8.5) | Ende 2.5 Grad / 3 Kontakte / 17.2 N | thumb_1 -12.3 Grad | aufrecht+frei NEIN
+TF-003-01 / TF-009-01 | 1.50 kg | mu 0.6 | x 0.118 y -0.054 | gestuft | gleichzeitig | Abstand 4.7 mm | Schliessen 18.6 mm / 7.5 Grad | Fn 36 N | Absinken -0.38 mm | Hub 200 mm | folgt ja | halten ja | Oeffnen Verschub 10.3 mm (max 16.6) | Ende 4.3 Grad / 2 Kontakte / 2.2 N | thumb_1 -3.1 Grad | aufrecht+frei NEIN
+TF-003-01 / TF-009-01 | 1.50 kg | mu 0.6 | x 0.118 y -0.054 | gestuft | daumen_zuerst | Abstand 4.7 mm | Schliessen 18.6 mm / 7.5 Grad | Fn 36 N | Absinken -0.38 mm | Hub 200 mm | folgt ja | halten ja | Oeffnen Verschub 9.2 mm (max 9.4) | Ende 2.3 Grad / 2 Kontakte / 3.6 N | thumb_1 -3.5 Grad | aufrecht+frei NEIN
+TF-003-01 / TF-009-01 | 1.50 kg | mu 0.6 | x 0.118 y -0.054 | gestuft | finger_zuerst | Abstand 4.7 mm | Schliessen 18.6 mm / 7.5 Grad | Fn 36 N | Absinken -0.38 mm | Hub 200 mm | folgt ja | halten ja | Oeffnen Verschub 8.9 mm (max 27.6) | Ende 2.1 Grad / 2 Kontakte / 4.3 N | thumb_1 -3.8 Grad | aufrecht+frei NEIN
+TF-003-01 / TF-009-01 | 1.50 kg | mu 0.6 | x 0.118 y -0.054 | gestuft | daumen_kraftlos | Abstand 4.7 mm | Schliessen 18.6 mm / 7.5 Grad | Fn 36 N | Absinken -0.38 mm | Hub 200 mm | folgt ja | halten ja | Oeffnen Verschub 15.9 mm (max 15.9) | Ende 3.9 Grad / 4 Kontakte / 13.1 N | thumb_1 -7.1 Grad | aufrecht+frei NEIN
+TF-003-01 / TF-009-01 | 1.50 kg | mu 0.6 | x 0.118 y -0.054 | gestuft | finger_dann_daumen_kraftlos | Abstand 4.7 mm | Schliessen 18.6 mm / 7.5 Grad | Fn 36 N | Absinken -0.38 mm | Hub 200 mm | folgt ja | halten ja | Oeffnen Verschub 12.1 mm (max 12.1) | Ende 3.4 Grad / 3 Kontakte / 17.0 N | thumb_1 -9.3 Grad | aufrecht+frei NEIN
+TF-003-01 / TF-009-01 | 1.50 kg | mu 0.6 | x 0.118 y -0.054 | daumen_zuerst | gleichzeitig | Abstand 4.7 mm | Schliessen 12.0 mm / 4.5 Grad | Fn 36 N | Absinken -0.86 mm | Hub 198 mm | folgt ja | halten ja | Oeffnen Verschub 12.1 mm (max 19.3) | Ende 5.9 Grad / 1 Kontakte / 2.7 N | thumb_1 -2.7 Grad | aufrecht+frei NEIN
+TF-003-01 / TF-009-01 | 1.50 kg | mu 0.6 | x 0.118 y -0.054 | daumen_zuerst | daumen_zuerst | Abstand 4.7 mm | Schliessen 12.0 mm / 4.5 Grad | Fn 36 N | Absinken -0.86 mm | Hub 198 mm | folgt ja | halten ja | Oeffnen Verschub 12.5 mm (max 12.5) | Ende 6.2 Grad / 1 Kontakte / 2.8 N | thumb_1 -2.5 Grad | aufrecht+frei NEIN
+TF-003-01 / TF-009-01 | 1.50 kg | mu 0.6 | x 0.118 y -0.054 | daumen_zuerst | finger_zuerst | Abstand 4.7 mm | Schliessen 12.0 mm / 4.5 Grad | Fn 36 N | Absinken -0.86 mm | Hub 198 mm | folgt ja | halten ja | Oeffnen Verschub 11.9 mm (max 28.4) | Ende 4.9 Grad / 2 Kontakte / 2.8 N | thumb_1 -2.9 Grad | aufrecht+frei NEIN
+TF-003-01 / TF-009-01 | 1.50 kg | mu 0.6 | x 0.118 y -0.054 | daumen_zuerst | daumen_kraftlos | Abstand 4.7 mm | Schliessen 12.0 mm / 4.5 Grad | Fn 36 N | Absinken -0.86 mm | Hub 198 mm | folgt ja | halten ja | Oeffnen Verschub 10.6 mm (max 10.6) | Ende 4.0 Grad / 3 Kontakte / 21.0 N | thumb_1 -11.6 Grad | aufrecht+frei NEIN
+TF-003-01 / TF-009-01 | 1.50 kg | mu 0.6 | x 0.118 y -0.054 | daumen_zuerst | finger_dann_daumen_kraftlos | Abstand 4.7 mm | Schliessen 12.0 mm / 4.5 Grad | Fn 36 N | Absinken -0.86 mm | Hub 198 mm | folgt ja | halten ja | Oeffnen Verschub 10.5 mm (max 10.5) | Ende 4.4 Grad / 3 Kontakte / 21.4 N | thumb_1 -11.6 Grad | aufrecht+frei NEIN
+Reihung Stufe B (beste zuerst):
+  1. ((0.115, -0.054), 'daumen_zuerst', 'finger_dann_daumen_kraftlos')  bestanden False  Oeffnen-Verschub 5.0 mm  Ende 1.8 Grad / 4
+  2. ((0.115, -0.054), 'daumen_zuerst', 'daumen_kraftlos')  bestanden False  Oeffnen-Verschub 5.7 mm  Ende 1.8 Grad / 4
+  3. ((0.115, -0.054), 'gestuft', 'daumen_zuerst')  bestanden False  Oeffnen-Verschub 8.4 mm  Ende 1.5 Grad / 2
+  4. ((0.118, -0.054), 'gleichzeitig', 'finger_dann_daumen_kraftlos')  bestanden False  Oeffnen-Verschub 8.5 mm  Ende 2.5 Grad / 3
+  5. ((0.115, -0.054), 'gleichzeitig', 'daumen_zuerst')  bestanden False  Oeffnen-Verschub 8.6 mm  Ende 1.3 Grad / 2
+  6. ((0.118, -0.054), 'gestuft', 'finger_zuerst')  bestanden False  Oeffnen-Verschub 8.9 mm  Ende 2.1 Grad / 2
+  7. ((0.118, -0.054), 'gleichzeitig', 'daumen_zuerst')  bestanden False  Oeffnen-Verschub 9.0 mm  Ende 2.2 Grad / 2
+  8. ((0.118, -0.054), 'gestuft', 'daumen_zuerst')  bestanden False  Oeffnen-Verschub 9.2 mm  Ende 2.3 Grad / 2
+  9. ((0.118, -0.054), 'gleichzeitig', 'finger_zuerst')  bestanden False  Oeffnen-Verschub 9.5 mm  Ende 2.9 Grad / 2
+  10. ((0.115, -0.054), 'gestuft', 'finger_zuerst')  bestanden False  Oeffnen-Verschub 9.8 mm  Ende 3.1 Grad / 2
+  bestanden: 0 von 60
+Stufe C
+    Lauf  78 (2.4 s)
+    Lauf  79 (2.4 s)
+    Lauf  80 (2.2 s)
+    Lauf  81 (2.2 s)
+    Lauf  82 (2.2 s)
+    Lauf  83 (2.2 s)
+
+=== Stufe C ===
+TF-003-02 | 0.50 kg | mu 0.6 | x 0.115 y -0.054 | daumen_zuerst | finger_dann_daumen_kraftlos | Abstand 4.1 mm | Schliessen 23.8 mm / 1.7 Grad | Fn 32 N | Absinken -0.21 mm | Hub 202 mm | folgt ja | halten ja | Oeffnen Verschub 38.7 mm (max 38.7) | Ende 14.4 Grad / 4 Kontakte / 13.1 N | thumb_1 2.3 Grad | aufrecht+frei NEIN
+TF-003-02 | 0.50 kg | mu 0.6 | x 0.115 y -0.054 | daumen_zuerst | daumen_kraftlos | Abstand 4.1 mm | Schliessen 23.8 mm / 1.7 Grad | Fn 32 N | Absinken -0.21 mm | Hub 202 mm | folgt ja | halten ja | Oeffnen Verschub 39.6 mm (max 39.6) | Ende 11.0 Grad / 4 Kontakte / 12.6 N | thumb_1 3.5 Grad | aufrecht+frei NEIN
+TF-003-02 | 0.50 kg | mu 0.6 | x 0.115 y -0.054 | gestuft | daumen_zuerst | Abstand 4.1 mm | Schliessen 21.7 mm / 3.2 Grad | Fn 33 N | Absinken -1.04 mm | Hub 205 mm | folgt ja | halten ja | Oeffnen Verschub 15.8 mm (max 15.8) | Ende 0.0 Grad / 0 Kontakte / 0.0 N | thumb_1 -0.0 Grad | aufrecht+frei ja
+TF-003-02 | 0.50 kg | mu 0.6 | x 0.118 y -0.054 | gleichzeitig | finger_dann_daumen_kraftlos | Abstand 4.7 mm | Schliessen 19.5 mm / 7.7 Grad | Fn 35 N | Absinken -1.38 mm | Hub 207 mm | folgt ja | halten ja | Oeffnen Verschub 19.6 mm (max 19.6) | Ende 5.7 Grad / 4 Kontakte / 24.5 N | thumb_1 -3.6 Grad | aufrecht+frei NEIN
+TF-003-02 | 0.50 kg | mu 0.6 | x 0.115 y -0.054 | gleichzeitig | daumen_zuerst | Abstand 4.1 mm | Schliessen 14.7 mm / 5.8 Grad | Fn 36 N | Absinken -1.50 mm | Hub 205 mm | folgt ja | halten ja | Oeffnen Verschub 12.1 mm (max 12.1) | Ende 0.0 Grad / 0 Kontakte / 0.0 N | thumb_1 -0.0 Grad | aufrecht+frei ja
+TF-003-02 bisher | 0.50 kg | mu 0.6 | x 0.118 y -0.054 | gestuft | gleichzeitig | Abstand 4.7 mm | Schliessen 26.4 mm / 4.9 Grad | Fn 32 N | Absinken -1.15 mm | Hub 206 mm | folgt ja | halten ja | Oeffnen Verschub 26.2 mm (max 32.9) | Ende 0.0 Grad / 0 Kontakte / 0.0 N | thumb_1 -0.0 Grad | aufrecht+frei ja
+Stufe D
+    Lauf  84 (2.5 s)
+    Lauf  85 (2.5 s)
+    Lauf  86 (2.4 s)
+    Lauf  87 (2.6 s)
+    Lauf  88 (2.3 s)
+    Lauf  89 (2.5 s)
+    Lauf  90 (2.6 s)
+    Lauf  91 (1.9 s)
+    Lauf  92 (1.9 s)
+    Lauf  93 (1.9 s)
+    Lauf  94 (2.5 s)
+    Lauf  95 (2.4 s)
+    Lauf  96 (2.3 s)
+    Lauf  97 (2.5 s)
+    Lauf  98 (2.3 s)
+    Lauf  99 (2.5 s)
+    Lauf 100 (2.6 s)
+    Lauf 101 (2.0 s)
+    Lauf 102 (1.9 s)
+    Lauf 103 (1.9 s)
+    Lauf 104 (2.2 s)
+    Lauf 105 (2.2 s)
+    Lauf 106 (2.5 s)
+    Lauf 107 (2.6 s)
+    Lauf 108 (2.5 s)
+    Lauf 109 (2.7 s)
+    Lauf 110 (2.7 s)
+    Lauf 111 (2.0 s)
+    Lauf 112 (2.1 s)
+    Lauf 113 (2.1 s)
+    Lauf 114 (2.0 s)
+    Lauf 115 (2.2 s)
+    Lauf 116 (2.2 s)
+    Lauf 117 (2.5 s)
+    Lauf 118 (2.2 s)
+    Lauf 119 (2.3 s)
+    Lauf 120 (2.4 s)
+    Lauf 121 (1.8 s)
+    Lauf 122 (1.8 s)
+    Lauf 123 (1.9 s)
+
+=== Stufe D ===
+TF-001-04 | 0.25 kg | mu 0.6 | x 0.115 y -0.054 | daumen_zuerst | finger_dann_daumen_kraftlos | Abstand 4.1 mm | Schliessen 22.8 mm / 3.7 Grad | Fn 32 N | Absinken -0.78 mm | Hub 204 mm | folgt ja | halten ja | Oeffnen Verschub 64.6 mm (max 64.6) | Ende 11.5 Grad / 5 Kontakte / 8.4 N | thumb_1 17.0 Grad | aufrecht+frei NEIN
+TF-001-04 | 0.50 kg | mu 0.6 | x 0.115 y -0.054 | daumen_zuerst | finger_dann_daumen_kraftlos | Abstand 4.1 mm | Schliessen 23.8 mm / 1.7 Grad | Fn 32 N | Absinken -0.21 mm | Hub 202 mm | folgt ja | halten ja | Oeffnen Verschub 38.7 mm (max 38.7) | Ende 14.4 Grad / 4 Kontakte / 13.1 N | thumb_1 2.3 Grad | aufrecht+frei NEIN
+TF-001-04 | 0.75 kg | mu 0.6 | x 0.115 y -0.054 | daumen_zuerst | finger_dann_daumen_kraftlos | Abstand 4.1 mm | Schliessen 18.2 mm / 8.6 Grad | Fn 33 N | Absinken -2.95 mm | Hub 207 mm | folgt ja | halten ja | Oeffnen Verschub 15.1 mm (max 15.1) | Ende 3.7 Grad / 4 Kontakte / 26.3 N | thumb_1 -8.4 Grad | aufrecht+frei NEIN
+TF-001-04 | 1.00 kg | mu 0.6 | x 0.115 y -0.054 | daumen_zuerst | finger_dann_daumen_kraftlos | Abstand 4.1 mm | Schliessen 17.4 mm / 8.1 Grad | Fn 34 N | Absinken -2.41 mm | Hub 206 mm | folgt ja | halten ja | Oeffnen Verschub 9.1 mm (max 9.1) | Ende 3.0 Grad / 4 Kontakte / 25.0 N | thumb_1 -12.2 Grad | aufrecht+frei NEIN
+TF-001-04 | 1.25 kg | mu 0.6 | x 0.115 y -0.054 | daumen_zuerst | finger_dann_daumen_kraftlos | Abstand 4.1 mm | Schliessen 12.1 mm / 3.9 Grad | Fn 35 N | Absinken -1.82 mm | Hub 204 mm | folgt ja | halten ja | Oeffnen Verschub 31.4 mm (max 31.4) | Ende 9.4 Grad / 5 Kontakte / 12.2 N | thumb_1 4.5 Grad | aufrecht+frei NEIN
+TF-001-04 | 1.50 kg | mu 0.6 | x 0.115 y -0.054 | daumen_zuerst | finger_dann_daumen_kraftlos | Abstand 4.1 mm | Schliessen 9.3 mm / 2.1 Grad | Fn 35 N | Absinken -0.72 mm | Hub 199 mm | folgt ja | halten ja | Oeffnen Verschub 5.0 mm (max 5.0) | Ende 1.8 Grad / 4 Kontakte / 23.7 N | thumb_1 -15.7 Grad | aufrecht+frei NEIN
+TF-001-04 | 1.75 kg | mu 0.6 | x 0.115 y -0.054 | daumen_zuerst | finger_dann_daumen_kraftlos | Abstand 4.1 mm | Schliessen 8.5 mm / 1.7 Grad | Fn 36 N | Absinken -0.21 mm | Hub 196 mm | folgt ja | halten ja | Oeffnen Verschub 4.7 mm (max 4.8) | Ende 1.7 Grad / 4 Kontakte / 21.9 N | thumb_1 -16.4 Grad | aufrecht+frei NEIN
+TF-001-04 | 2.00 kg | mu 0.6 | x 0.115 y -0.054 | daumen_zuerst | finger_dann_daumen_kraftlos | Abstand 4.1 mm | Schliessen 8.2 mm / 1.8 Grad | Fn 36 N | Absinken 0.55 mm | Hub 191 mm | folgt ja | halten ja | Oeffnen Verschub 14.0 mm (max 14.0) | Ende 4.6 Grad / 2 Kontakte / 13.7 N | thumb_1 -9.7 Grad | aufrecht+frei NEIN
+TF-001-04 | 2.25 kg | mu 0.6 | x 0.115 y -0.054 | daumen_zuerst | finger_dann_daumen_kraftlos | Abstand 4.1 mm | Schliessen 8.1 mm / 1.7 Grad | Fn 39 N | Absinken 11.50 mm | Hub 111 mm | folgt NEIN | halten NEIN | Oeffnen Verschub 10.4 mm (max 10.4) | Ende 3.9 Grad / 3 Kontakte / 15.8 N | thumb_1 -13.3 Grad | aufrecht+frei NEIN
+TF-001-04 | 2.50 kg | mu 0.6 | x 0.115 y -0.054 | daumen_zuerst | finger_dann_daumen_kraftlos | Abstand 4.1 mm | Schliessen 7.4 mm / 1.5 Grad | Fn 0 N | Absinken 1.03 mm | Hub -0 mm | folgt NEIN | halten NEIN | Oeffnen Verschub 158.8 mm (max 158.8) | Ende 90.0 Grad / 0 Kontakte / 0.0 N | thumb_1 28.7 Grad | aufrecht+frei NEIN
+TF-001-04 | 2.75 kg | mu 0.6 | x 0.115 y -0.054 | daumen_zuerst | finger_dann_daumen_kraftlos | Abstand 4.1 mm | Schliessen 7.3 mm / 1.2 Grad | Fn 0 N | Absinken 0.73 mm | Hub -0 mm | folgt NEIN | halten NEIN | Oeffnen Verschub 155.8 mm (max 155.8) | Ende 90.0 Grad / 0 Kontakte / 0.0 N | thumb_1 28.7 Grad | aufrecht+frei NEIN
+TF-001-04 | 3.00 kg | mu 0.6 | x 0.115 y -0.054 | daumen_zuerst | finger_dann_daumen_kraftlos | Abstand 4.1 mm | Schliessen 7.3 mm / 1.3 Grad | Fn 0 N | Absinken 0.12 mm | Hub -0 mm | folgt NEIN | halten NEIN | Oeffnen Verschub 160.6 mm (max 160.6) | Ende 90.0 Grad / 0 Kontakte / 0.0 N | thumb_1 28.7 Grad | aufrecht+frei NEIN
+TF-001-04 | 0.25 kg | mu 0.6 | x 0.115 y -0.054 | daumen_zuerst | daumen_kraftlos | Abstand 4.1 mm | Schliessen 22.8 mm / 3.7 Grad | Fn 32 N | Absinken -0.78 mm | Hub 204 mm | folgt ja | halten ja | Oeffnen Verschub 45.8 mm (max 45.9) | Ende 0.8 Grad / 6 Kontakte / 14.6 N | thumb_1 10.0 Grad | aufrecht+frei NEIN
+TF-001-04 | 0.50 kg | mu 0.6 | x 0.115 y -0.054 | daumen_zuerst | daumen_kraftlos | Abstand 4.1 mm | Schliessen 23.8 mm / 1.7 Grad | Fn 32 N | Absinken -0.21 mm | Hub 202 mm | folgt ja | halten ja | Oeffnen Verschub 39.6 mm (max 39.6) | Ende 11.0 Grad / 4 Kontakte / 12.6 N | thumb_1 3.5 Grad | aufrecht+frei NEIN
+TF-001-04 | 0.75 kg | mu 0.6 | x 0.115 y -0.054 | daumen_zuerst | daumen_kraftlos | Abstand 4.1 mm | Schliessen 18.2 mm / 8.6 Grad | Fn 33 N | Absinken -2.95 mm | Hub 207 mm | folgt ja | halten ja | Oeffnen Verschub 15.4 mm (max 15.4) | Ende 4.0 Grad / 3 Kontakte / 21.7 N | thumb_1 -8.2 Grad | aufrecht+frei NEIN
+TF-001-04 | 1.00 kg | mu 0.6 | x 0.115 y -0.054 | daumen_zuerst | daumen_kraftlos | Abstand 4.1 mm | Schliessen 17.4 mm / 8.1 Grad | Fn 34 N | Absinken -2.41 mm | Hub 206 mm | folgt ja | halten ja | Oeffnen Verschub 9.8 mm (max 9.8) | Ende 3.1 Grad / 4 Kontakte / 24.9 N | thumb_1 -11.5 Grad | aufrecht+frei NEIN
+TF-001-04 | 1.25 kg | mu 0.6 | x 0.115 y -0.054 | daumen_zuerst | daumen_kraftlos | Abstand 4.1 mm | Schliessen 12.1 mm / 3.9 Grad | Fn 35 N | Absinken -1.82 mm | Hub 204 mm | folgt ja | halten ja | Oeffnen Verschub 29.5 mm (max 29.5) | Ende 11.0 Grad / 4 Kontakte / 15.2 N | thumb_1 3.5 Grad | aufrecht+frei NEIN
+TF-001-04 | 1.50 kg | mu 0.6 | x 0.115 y -0.054 | daumen_zuerst | daumen_kraftlos | Abstand 4.1 mm | Schliessen 9.3 mm / 2.1 Grad | Fn 35 N | Absinken -0.72 mm | Hub 199 mm | folgt ja | halten ja | Oeffnen Verschub 5.7 mm (max 5.7) | Ende 1.8 Grad / 4 Kontakte / 23.7 N | thumb_1 -14.8 Grad | aufrecht+frei NEIN
+TF-001-04 | 1.75 kg | mu 0.6 | x 0.115 y -0.054 | daumen_zuerst | daumen_kraftlos | Abstand 4.1 mm | Schliessen 8.5 mm / 1.7 Grad | Fn 36 N | Absinken -0.21 mm | Hub 196 mm | folgt ja | halten ja | Oeffnen Verschub 5.8 mm (max 5.8) | Ende 1.6 Grad / 4 Kontakte / 22.0 N | thumb_1 -15.4 Grad | aufrecht+frei NEIN
+TF-001-04 | 2.00 kg | mu 0.6 | x 0.115 y -0.054 | daumen_zuerst | daumen_kraftlos | Abstand 4.1 mm | Schliessen 8.2 mm / 1.8 Grad | Fn 36 N | Absinken 0.55 mm | Hub 191 mm | folgt ja | halten ja | Oeffnen Verschub 13.2 mm (max 13.2) | Ende 3.6 Grad / 3 Kontakte / 14.0 N | thumb_1 -10.9 Grad | aufrecht+frei NEIN
+TF-001-04 | 2.25 kg | mu 0.6 | x 0.115 y -0.054 | daumen_zuerst | daumen_kraftlos | Abstand 4.1 mm | Schliessen 8.1 mm / 1.7 Grad | Fn 39 N | Absinken 11.50 mm | Hub 111 mm | folgt NEIN | halten NEIN | Oeffnen Verschub 9.1 mm (max 9.1) | Ende 3.0 Grad / 4 Kontakte / 11.7 N | thumb_1 -14.9 Grad | aufrecht+frei NEIN
+TF-001-04 | 2.50 kg | mu 0.6 | x 0.115 y -0.054 | daumen_zuerst | daumen_kraftlos | Abstand 4.1 mm | Schliessen 7.4 mm / 1.5 Grad | Fn 0 N | Absinken 1.03 mm | Hub -0 mm | folgt NEIN | halten NEIN | Oeffnen Verschub 163.1 mm (max 163.2) | Ende 90.0 Grad / 0 Kontakte / 0.0 N | thumb_1 28.7 Grad | aufrecht+frei NEIN
+TF-001-04 | 2.75 kg | mu 0.6 | x 0.115 y -0.054 | daumen_zuerst | daumen_kraftlos | Abstand 4.1 mm | Schliessen 7.3 mm / 1.2 Grad | Fn 0 N | Absinken 0.73 mm | Hub -0 mm | folgt NEIN | halten NEIN | Oeffnen Verschub 161.6 mm (max 161.6) | Ende 90.0 Grad / 0 Kontakte / 0.0 N | thumb_1 28.7 Grad | aufrecht+frei NEIN
+TF-001-04 | 3.00 kg | mu 0.6 | x 0.115 y -0.054 | daumen_zuerst | daumen_kraftlos | Abstand 4.1 mm | Schliessen 7.3 mm / 1.3 Grad | Fn 0 N | Absinken 0.12 mm | Hub -0 mm | folgt NEIN | halten NEIN | Oeffnen Verschub 163.4 mm (max 163.4) | Ende 90.0 Grad / 0 Kontakte / 0.0 N | thumb_1 28.7 Grad | aufrecht+frei NEIN
+TF-001-04 | 0.25 kg | mu 0.6 | x 0.115 y -0.054 | gestuft | daumen_zuerst | Abstand 4.1 mm | Schliessen 22.1 mm / 1.2 Grad | Fn 33 N | Absinken -0.04 mm | Hub 203 mm | folgt ja | halten ja | Oeffnen Verschub 16.8 mm (max 16.8) | Ende 0.0 Grad / 0 Kontakte / 0.0 N | thumb_1 -0.0 Grad | aufrecht+frei ja
+TF-001-04 | 0.50 kg | mu 0.6 | x 0.115 y -0.054 | gestuft | daumen_zuerst | Abstand 4.1 mm | Schliessen 21.7 mm / 3.2 Grad | Fn 33 N | Absinken -1.04 mm | Hub 205 mm | folgt ja | halten ja | Oeffnen Verschub 15.8 mm (max 15.8) | Ende 0.0 Grad / 0 Kontakte / 0.0 N | thumb_1 -0.0 Grad | aufrecht+frei ja
+TF-001-04 | 0.75 kg | mu 0.6 | x 0.115 y -0.054 | gestuft | daumen_zuerst | Abstand 4.1 mm | Schliessen 17.9 mm / 5.0 Grad | Fn 35 N | Absinken -1.52 mm | Hub 205 mm | folgt ja | halten ja | Oeffnen Verschub 12.0 mm (max 12.0) | Ende 0.0 Grad / 2 Kontakte / 0.8 N | thumb_1 -0.1 Grad | aufrecht+frei NEIN
+TF-001-04 | 1.00 kg | mu 0.6 | x 0.115 y -0.054 | gestuft | daumen_zuerst | Abstand 4.1 mm | Schliessen 16.9 mm / 5.5 Grad | Fn 35 N | Absinken -1.30 mm | Hub 205 mm | folgt ja | halten ja | Oeffnen Verschub 12.0 mm (max 12.0) | Ende 0.0 Grad / 2 Kontakte / 0.2 N | thumb_1 -0.1 Grad | aufrecht+frei NEIN
+TF-001-04 | 1.25 kg | mu 0.6 | x 0.115 y -0.054 | gestuft | daumen_zuerst | Abstand 4.1 mm | Schliessen 16.7 mm / 5.5 Grad | Fn 35 N | Absinken -1.82 mm | Hub 205 mm | folgt ja | halten ja | Oeffnen Verschub 10.8 mm (max 10.8) | Ende 0.1 Grad / 2 Kontakte / 1.4 N | thumb_1 -1.1 Grad | aufrecht+frei NEIN
+TF-001-04 | 1.50 kg | mu 0.6 | x 0.115 y -0.054 | gestuft | daumen_zuerst | Abstand 4.1 mm | Schliessen 15.0 mm / 5.3 Grad | Fn 35 N | Absinken -1.11 mm | Hub 203 mm | folgt ja | halten ja | Oeffnen Verschub 8.4 mm (max 9.2) | Ende 1.5 Grad / 2 Kontakte / 3.8 N | thumb_1 -4.6 Grad | aufrecht+frei NEIN
+TF-001-04 | 1.75 kg | mu 0.6 | x 0.115 y -0.054 | gestuft | daumen_zuerst | Abstand 4.1 mm | Schliessen 13.8 mm / 5.0 Grad | Fn 36 N | Absinken -0.45 mm | Hub 202 mm | folgt ja | halten ja | Oeffnen Verschub 8.9 mm (max 9.0) | Ende 1.7 Grad / 2 Kontakte / 4.1 N | thumb_1 -3.9 Grad | aufrecht+frei NEIN
+TF-001-04 | 2.00 kg | mu 0.6 | x 0.115 y -0.054 | gestuft | daumen_zuerst | Abstand 4.1 mm | Schliessen 13.3 mm / 4.9 Grad | Fn 37 N | Absinken 0.50 mm | Hub 197 mm | folgt ja | halten ja | Oeffnen Verschub 10.3 mm (max 10.4) | Ende 5.2 Grad / 2 Kontakte / 3.9 N | thumb_1 -3.6 Grad | aufrecht+frei NEIN
+TF-001-04 | 2.25 kg | mu 0.6 | x 0.115 y -0.054 | gestuft | daumen_zuerst | Abstand 4.1 mm | Schliessen 12.5 mm / 4.7 Grad | Fn 39 N | Absinken 8.14 mm | Hub 152 mm | folgt NEIN | halten NEIN | Oeffnen Verschub 10.7 mm (max 10.8) | Ende 4.7 Grad / 2 Kontakte / 4.4 N | thumb_1 -4.3 Grad | aufrecht+frei NEIN
+TF-001-04 | 2.50 kg | mu 0.6 | x 0.115 y -0.054 | gestuft | daumen_zuerst | Abstand 4.1 mm | Schliessen 12.0 mm / 4.2 Grad | Fn 0 N | Absinken 0.79 mm | Hub -0 mm | folgt NEIN | halten NEIN | Oeffnen Verschub 157.5 mm (max 157.6) | Ende 90.0 Grad / 0 Kontakte / 0.0 N | thumb_1 -0.0 Grad | aufrecht+frei NEIN
+TF-001-04 | 2.75 kg | mu 0.6 | x 0.115 y -0.054 | gestuft | daumen_zuerst | Abstand 4.1 mm | Schliessen 11.6 mm / 3.9 Grad | Fn 0 N | Absinken 0.67 mm | Hub -0 mm | folgt NEIN | halten NEIN | Oeffnen Verschub 8.0 mm (max 16.0) | Ende 5.7 Grad / 2 Kontakte / 5.1 N | thumb_1 -5.1 Grad | aufrecht+frei NEIN
+TF-001-04 | 3.00 kg | mu 0.6 | x 0.115 y -0.054 | gestuft | daumen_zuerst | Abstand 4.1 mm | Schliessen 11.1 mm / 3.7 Grad | Fn 0 N | Absinken 1.50 mm | Hub -0 mm | folgt NEIN | halten NEIN | Oeffnen Verschub 8.1 mm (max 11.9) | Ende 2.5 Grad / 2 Kontakte / 7.4 N | thumb_1 -6.0 Grad | aufrecht+frei NEIN
+TF-001-04 bisher | 0.25 kg | mu 0.6 | x 0.118 y -0.054 | gestuft | gleichzeitig | Abstand 4.7 mm | Schliessen 26.3 mm / 2.5 Grad | Fn 32 N | Absinken -0.08 mm | Hub 204 mm | folgt ja | halten ja | Oeffnen Verschub 32.9 mm (max 35.5) | Ende 0.0 Grad / 0 Kontakte / 0.0 N | thumb_1 -0.0 Grad | aufrecht+frei ja
+TF-001-04 bisher | 0.50 kg | mu 0.6 | x 0.118 y -0.054 | gestuft | gleichzeitig | Abstand 4.7 mm | Schliessen 26.4 mm / 4.9 Grad | Fn 32 N | Absinken -1.15 mm | Hub 206 mm | folgt ja | halten ja | Oeffnen Verschub 26.2 mm (max 32.9) | Ende 0.0 Grad / 0 Kontakte / 0.0 N | thumb_1 -0.0 Grad | aufrecht+frei ja
+TF-001-04 bisher | 0.75 kg | mu 0.6 | x 0.118 y -0.054 | gestuft | gleichzeitig | Abstand 4.7 mm | Schliessen 21.6 mm / 7.0 Grad | Fn 34 N | Absinken -2.38 mm | Hub 206 mm | folgt ja | halten ja | Oeffnen Verschub 17.4 mm (max 21.3) | Ende 0.0 Grad / 0 Kontakte / 0.0 N | thumb_1 -0.0 Grad | aufrecht+frei ja
+TF-001-04 bisher | 1.00 kg | mu 0.6 | x 0.118 y -0.054 | gestuft | gleichzeitig | Abstand 4.7 mm | Schliessen 20.6 mm / 7.3 Grad | Fn 34 N | Absinken -1.49 mm | Hub 206 mm | folgt ja | halten ja | Oeffnen Verschub 14.8 mm (max 19.0) | Ende 0.1 Grad / 2 Kontakte / 1.0 N | thumb_1 -1.3 Grad | aufrecht+frei NEIN
+TF-001-04 bisher | 1.25 kg | mu 0.6 | x 0.118 y -0.054 | gestuft | gleichzeitig | Abstand 4.7 mm | Schliessen 19.3 mm / 7.7 Grad | Fn 34 N | Absinken -2.25 mm | Hub 206 mm | folgt ja | halten ja | Oeffnen Verschub 10.7 mm (max 17.4) | Ende 2.4 Grad / 2 Kontakte / 3.1 N | thumb_1 -3.2 Grad | aufrecht+frei NEIN
+TF-001-04 bisher | 1.50 kg | mu 0.6 | x 0.118 y -0.054 | gestuft | gleichzeitig | Abstand 4.7 mm | Schliessen 18.6 mm / 7.5 Grad | Fn 36 N | Absinken -0.38 mm | Hub 200 mm | folgt ja | halten ja | Oeffnen Verschub 10.3 mm (max 16.6) | Ende 4.3 Grad / 2 Kontakte / 2.2 N | thumb_1 -3.1 Grad | aufrecht+frei NEIN
+TF-001-04 bisher | 1.75 kg | mu 0.6 | x 0.118 y -0.054 | gestuft | gleichzeitig | Abstand 4.7 mm | Schliessen 17.8 mm / 7.1 Grad | Fn 36 N | Absinken -0.33 mm | Hub 199 mm | folgt ja | halten ja | Oeffnen Verschub 12.1 mm (max 19.4) | Ende 6.5 Grad / 1 Kontakte / 3.0 N | thumb_1 -3.0 Grad | aufrecht+frei NEIN
+TF-001-04 bisher | 2.00 kg | mu 0.6 | x 0.118 y -0.054 | gestuft | gleichzeitig | Abstand 4.7 mm | Schliessen 17.1 mm / 6.9 Grad | Fn 36 N | Absinken 0.40 mm | Hub 194 mm | folgt ja | halten ja | Oeffnen Verschub 11.3 mm (max 18.2) | Ende 5.3 Grad / 2 Kontakte / 3.8 N | thumb_1 -3.8 Grad | aufrecht+frei NEIN
+TF-001-04 bisher | 2.25 kg | mu 0.6 | x 0.118 y -0.054 | gestuft | gleichzeitig | Abstand 4.7 mm | Schliessen 16.4 mm / 6.7 Grad | Fn 39 N | Absinken 8.02 mm | Hub 112 mm | folgt NEIN | halten NEIN | Oeffnen Verschub 12.4 mm (max 19.5) | Ende 6.0 Grad / 2 Kontakte / 3.9 N | thumb_1 -4.1 Grad | aufrecht+frei NEIN
+TF-001-04 bisher | 2.50 kg | mu 0.6 | x 0.118 y -0.054 | gestuft | gleichzeitig | Abstand 4.7 mm | Schliessen 15.6 mm / 6.3 Grad | Fn 0 N | Absinken 0.55 mm | Hub -0 mm | folgt NEIN | halten NEIN | Oeffnen Verschub 162.2 mm (max 162.2) | Ende 90.0 Grad / 0 Kontakte / 0.0 N | thumb_1 -0.0 Grad | aufrecht+frei NEIN
+TF-001-04 bisher | 2.75 kg | mu 0.6 | x 0.118 y -0.054 | gestuft | gleichzeitig | Abstand 4.7 mm | Schliessen 14.8 mm / 5.9 Grad | Fn 0 N | Absinken 0.63 mm | Hub -0 mm | folgt NEIN | halten NEIN | Oeffnen Verschub 168.3 mm (max 168.3) | Ende 90.0 Grad / 0 Kontakte / 0.0 N | thumb_1 -0.0 Grad | aufrecht+frei NEIN
+TF-001-04 bisher | 3.00 kg | mu 0.6 | x 0.118 y -0.054 | gestuft | gleichzeitig | Abstand 4.7 mm | Schliessen 14.2 mm / 5.6 Grad | Fn 0 N | Absinken 1.62 mm | Hub -0 mm | folgt NEIN | halten NEIN | Oeffnen Verschub 162.0 mm (max 162.0) | Ende 90.0 Grad / 0 Kontakte / 0.0 N | thumb_1 -0.0 Grad | aufrecht+frei NEIN
+TF-009-06 (0,49 Nm):
+  ((0.115, -0.054), 'daumen_zuerst', 'finger_dann_daumen_kraftlos'): hoechste Masse gehoben und gehalten 2.0 kg, erstes Versagen Heben 2.25 kg, erste Masse Hand nicht frei 0.25 kg
+  ((0.115, -0.054), 'daumen_zuerst', 'daumen_kraftlos'): hoechste Masse gehoben und gehalten 2.0 kg, erstes Versagen Heben 2.25 kg, erste Masse Hand nicht frei 0.25 kg
+  ((0.115, -0.054), 'gestuft', 'daumen_zuerst'): hoechste Masse gehoben und gehalten 2.0 kg, erstes Versagen Heben 2.25 kg, erste Masse Hand nicht frei 0.75 kg
+  ((0.118, -0.054), 'gestuft', 'gleichzeitig'): hoechste Masse gehoben und gehalten 2.0 kg, erstes Versagen Heben 2.25 kg, erste Masse Hand nicht frei 1.0 kg
+Stufe E
+    Lauf 124 (1.9 s)
+    Lauf 125 (2.3 s)
+    Lauf 126 (2.2 s)
+    Lauf 127 (2.5 s)
+    Lauf 128 (2.2 s)
+    Lauf 129 (1.3 s)
+    Lauf 130 (1.3 s)
+    Lauf 131 (2.3 s)
+    Lauf 132 (2.6 s)
+    Lauf 133 (1.9 s)
+    Lauf 134 (2.0 s)
+    Lauf 135 (1.9 s)
+    Lauf 136 (1.3 s)
+    Lauf 137 (1.8 s)
+    Lauf 138 (2.3 s)
+    Lauf 139 (2.3 s)
+    Lauf 140 (2.4 s)
+    Lauf 141 (1.9 s)
+    Lauf 142 (1.2 s)
+    Lauf 143 (2.0 s)
+    Lauf 144 (2.1 s)
+    Lauf 145 (2.2 s)
+    Lauf 146 (1.8 s)
+    Lauf 147 (1.9 s)
+    Lauf 148 (1.9 s)
+    Lauf 149 (1.8 s)
+
+=== Stufe E ===
+TF-006-02 | 1.50 kg | mu 0.3 | x 0.115 y -0.054 | daumen_zuerst | finger_dann_daumen_kraftlos | Abstand 4.1 mm | Schliessen 17.5 mm / 0.3 Grad | Fn 0 N | Absinken 1.90 mm | Hub -0 mm | folgt NEIN | halten NEIN | Oeffnen Verschub 404.5 mm (max 405.1) | Ende 90.0 Grad / 0 Kontakte / 0.0 N | thumb_1 28.7 Grad | aufrecht+frei NEIN
+TF-006-03 | 1.50 kg | mu 0.5 | x 0.115 y -0.054 | daumen_zuerst | finger_dann_daumen_kraftlos | Abstand 4.1 mm | Schliessen 16.2 mm / 7.6 Grad | Fn 36 N | Absinken -0.01 mm | Hub 198 mm | folgt ja | halten ja | Oeffnen Verschub 13.8 mm (max 13.8) | Ende 6.4 Grad / 4 Kontakte / 24.8 N | thumb_1 -9.1 Grad | aufrecht+frei NEIN
+TF-006-04 | 1.50 kg | mu 0.8 | x 0.115 y -0.054 | daumen_zuerst | finger_dann_daumen_kraftlos | Abstand 4.1 mm | Schliessen 9.0 mm / 1.1 Grad | Fn 35 N | Absinken -0.97 mm | Hub 200 mm | folgt ja | halten ja | Oeffnen Verschub 13.4 mm (max 13.4) | Ende 4.6 Grad / 4 Kontakte / 12.6 N | thumb_1 -9.9 Grad | aufrecht+frei NEIN
+TF-007-01 seitlich +1 cm | 1.50 kg | mu 0.6 | x 0.115 y -0.044 | daumen_zuerst | finger_dann_daumen_kraftlos | Abstand -5.7 mm | Schliessen 10.6 mm / 3.8 Grad | Fn 35 N | Absinken -1.15 mm | Hub 200 mm | folgt ja | halten ja | Oeffnen Verschub 6.1 mm (max 6.1) | Ende 2.1 Grad / 4 Kontakte / 23.5 N | thumb_1 -14.9 Grad | aufrecht+frei NEIN
+TF-007-01 seitlich -1 cm | 1.50 kg | mu 0.6 | x 0.115 y -0.064 | daumen_zuerst | finger_dann_daumen_kraftlos | Abstand 6.5 mm | Schliessen 13.0 mm / 3.2 Grad | Fn 30 N | Absinken 0.10 mm | Hub 193 mm | folgt ja | halten ja | Oeffnen Verschub 38.5 mm (max 38.5) | Ende 16.7 Grad / 4 Kontakte / 23.5 N | thumb_1 1.5 Grad | aufrecht+frei NEIN
+TF-007-01 seitlich +2 cm | 1.50 kg | mu 0.6 | x 0.115 y -0.034 | daumen_zuerst | finger_dann_daumen_kraftlos | Abstand -15.4 mm | Schliessen 178.3 mm / 90.0 Grad | Fn 0 N | Absinken 0.00 mm | Hub -90 mm | folgt NEIN | halten NEIN | Oeffnen Verschub 3.5 mm (max 3.5) | Ende 90.0 Grad / 0 Kontakte / 0.0 N | thumb_1 28.7 Grad | aufrecht+frei NEIN
+TF-007-01 seitlich -2 cm | 1.50 kg | mu 0.6 | x 0.115 y -0.074 | daumen_zuerst | finger_dann_daumen_kraftlos | Abstand 7.4 mm | Schliessen 217.7 mm / 90.0 Grad | Fn 0 N | Absinken -0.00 mm | Hub -90 mm | folgt NEIN | halten NEIN | Oeffnen Verschub 484.2 mm (max 485.5) | Ende 90.0 Grad / 0 Kontakte / 0.0 N | thumb_1 28.7 Grad | aufrecht+frei NEIN
+TF-007-02 vor/zurueck +1 cm | 1.50 kg | mu 0.6 | x 0.125 y -0.054 | daumen_zuerst | finger_dann_daumen_kraftlos | Abstand 6.8 mm | Schliessen 24.9 mm / 9.4 Grad | Fn 36 N | Absinken -0.92 mm | Hub 199 mm | folgt ja | halten ja | Oeffnen Verschub 13.4 mm (max 13.4) | Ende 7.2 Grad / 3 Kontakte / 23.4 N | thumb_1 -10.2 Grad | aufrecht+frei NEIN
+TF-007-02 vor/zurueck -1 cm | 1.50 kg | mu 0.6 | x 0.105 y -0.054 | daumen_zuerst | finger_dann_daumen_kraftlos | Abstand -3.5 mm | Schliessen 3.6 mm / 0.7 Grad | Fn 37 N | Absinken -1.64 mm | Hub 201 mm | folgt ja | halten ja | Oeffnen Verschub 15.8 mm (max 15.8) | Ende 5.1 Grad / 3 Kontakte / 16.0 N | thumb_1 -6.9 Grad | aufrecht+frei NEIN
+TF-007-03 mu 0,3 Versatz x +1 y +0 cm | 1.50 kg | mu 0.3 | x 0.125 y -0.054 | daumen_zuerst | finger_dann_daumen_kraftlos | Abstand 6.8 mm | Schliessen 29.8 mm / 0.1 Grad | Fn 0 N | Absinken 1.66 mm | Hub -0 mm | folgt NEIN | halten NEIN | Oeffnen Verschub 514.2 mm (max 515.0) | Ende 90.0 Grad / 0 Kontakte / 0.0 N | thumb_1 28.7 Grad | aufrecht+frei NEIN
+TF-007-03 mu 0,3 Versatz x -1 y +0 cm | 1.50 kg | mu 0.3 | x 0.105 y -0.054 | daumen_zuerst | finger_dann_daumen_kraftlos | Abstand -3.5 mm | Schliessen 7.7 mm / 0.2 Grad | Fn 0 N | Absinken 1.05 mm | Hub -0 mm | folgt NEIN | halten NEIN | Oeffnen Verschub 342.5 mm (max 343.1) | Ende 90.0 Grad / 0 Kontakte / 0.0 N | thumb_1 28.7 Grad | aufrecht+frei NEIN
+TF-007-03 mu 0,3 Versatz x +0 y +1 cm | 1.50 kg | mu 0.3 | x 0.115 y -0.044 | daumen_zuerst | finger_dann_daumen_kraftlos | Abstand -5.7 mm | Schliessen 18.8 mm / 0.1 Grad | Fn 0 N | Absinken 1.35 mm | Hub -0 mm | folgt NEIN | halten NEIN | Oeffnen Verschub 222.4 mm (max 222.8) | Ende 90.0 Grad / 0 Kontakte / 0.0 N | thumb_1 28.7 Grad | aufrecht+frei NEIN
+TF-007-03 mu 0,3 Versatz x +0 y -1 cm | 1.50 kg | mu 0.3 | x 0.115 y -0.064 | daumen_zuerst | finger_dann_daumen_kraftlos | Abstand 6.5 mm | Schliessen 189.9 mm / 90.0 Grad | Fn 0 N | Absinken 0.00 mm | Hub -90 mm | folgt NEIN | halten NEIN | Oeffnen Verschub 134.2 mm (max 134.4) | Ende 90.0 Grad / 0 Kontakte / 0.0 N | thumb_1 28.7 Grad | aufrecht+frei NEIN
+TF-006-02 bisher | 1.50 kg | mu 0.3 | x 0.118 y -0.054 | gestuft | gleichzeitig | Abstand 4.7 mm | Schliessen 21.7 mm / 0.1 Grad | Fn 0 N | Absinken 0.86 mm | Hub -0 mm | folgt NEIN | halten NEIN | Oeffnen Verschub 72.4 mm (max 72.6) | Ende 90.0 Grad / 0 Kontakte / 0.0 N | thumb_1 -0.0 Grad | aufrecht+frei NEIN
+TF-006-03 bisher | 1.50 kg | mu 0.5 | x 0.118 y -0.054 | gestuft | gleichzeitig | Abstand 4.7 mm | Schliessen 19.1 mm / 7.7 Grad | Fn 37 N | Absinken -0.02 mm | Hub 197 mm | folgt ja | halten ja | Oeffnen Verschub 12.7 mm (max 20.2) | Ende 6.4 Grad / 1 Kontakte / 2.6 N | thumb_1 -2.6 Grad | aufrecht+frei NEIN
+TF-006-04 bisher | 1.50 kg | mu 0.8 | x 0.118 y -0.054 | gestuft | gleichzeitig | Abstand 4.7 mm | Schliessen 16.7 mm / 6.4 Grad | Fn 34 N | Absinken -2.11 mm | Hub 206 mm | folgt ja | halten ja | Oeffnen Verschub 10.6 mm (max 17.4) | Ende 2.1 Grad / 2 Kontakte / 3.9 N | thumb_1 -3.9 Grad | aufrecht+frei NEIN
+TF-007-01 seitlich +1 cm bisher | 1.50 kg | mu 0.6 | x 0.118 y -0.044 | gestuft | gleichzeitig | Abstand -5.0 mm | Schliessen 21.2 mm / 9.0 Grad | Fn 35 N | Absinken -1.21 mm | Hub 204 mm | folgt ja | halten ja | Oeffnen Verschub 11.1 mm (max 17.6) | Ende 4.7 Grad / 2 Kontakte / 3.2 N | thumb_1 -3.0 Grad | aufrecht+frei NEIN
+TF-007-01 seitlich -1 cm bisher | 1.50 kg | mu 0.6 | x 0.118 y -0.064 | gestuft | gleichzeitig | Abstand 9.5 mm | Schliessen 25.1 mm / 9.7 Grad | Fn 29 N | Absinken 0.34 mm | Hub 195 mm | folgt ja | halten ja | Oeffnen Verschub 187.3 mm (max 187.5) | Ende 90.0 Grad / 0 Kontakte / 0.0 N | thumb_1 -0.0 Grad | aufrecht+frei NEIN
+TF-007-01 seitlich +2 cm bisher | 1.50 kg | mu 0.6 | x 0.118 y -0.034 | gestuft | gleichzeitig | Abstand -14.4 mm | Schliessen 179.3 mm / 90.0 Grad | Fn 0 N | Absinken 0.00 mm | Hub -90 mm | folgt NEIN | halten NEIN | Oeffnen Verschub 2.4 mm (max 2.4) | Ende 90.0 Grad / 0 Kontakte / 0.0 N | thumb_1 -0.0 Grad | aufrecht+frei NEIN
+TF-007-01 seitlich -2 cm bisher | 1.50 kg | mu 0.6 | x 0.118 y -0.074 | gestuft | gleichzeitig | Abstand 10.4 mm | Schliessen 32.8 mm / 12.4 Grad | Fn 26 N | Absinken 0.92 mm | Hub 165 mm | folgt NEIN | halten NEIN | Oeffnen Verschub 201.0 mm (max 201.2) | Ende 90.0 Grad / 0 Kontakte / 0.0 N | thumb_1 -0.0 Grad | aufrecht+frei NEIN
+TF-007-02 vor/zurueck +1 cm bisher | 1.50 kg | mu 0.6 | x 0.128 y -0.054 | gestuft | gleichzeitig | Abstand 7.9 mm | Schliessen 32.7 mm / 13.8 Grad | Fn 33 N | Absinken -0.09 mm | Hub 196 mm | folgt ja | halten ja | Oeffnen Verschub 20.8 mm (max 31.6) | Ende 10.3 Grad / 1 Kontakte / 1.5 N | thumb_1 -1.7 Grad | aufrecht+frei NEIN
+TF-007-02 vor/zurueck -1 cm bisher | 1.50 kg | mu 0.6 | x 0.108 y -0.054 | gestuft | gleichzeitig | Abstand -0.5 mm | Schliessen 12.6 mm / 0.7 Grad | Fn 34 N | Absinken -0.03 mm | Hub 202 mm | folgt ja | halten ja | Oeffnen Verschub 11.6 mm (max 18.5) | Ende 4.8 Grad / 2 Kontakte / 2.9 N | thumb_1 -3.1 Grad | aufrecht+frei NEIN
+TF-007-03 mu 0,3 Versatz x +1 y +0 cm bisher | 1.50 kg | mu 0.3 | x 0.128 y -0.054 | gestuft | gleichzeitig | Abstand 7.9 mm | Schliessen 33.8 mm / 7.0 Grad | Fn 0 N | Absinken 2.70 mm | Hub -0 mm | folgt NEIN | halten NEIN | Oeffnen Verschub 558.8 mm (max 559.9) | Ende 90.0 Grad / 0 Kontakte / 0.0 N | thumb_1 -0.0 Grad | aufrecht+frei NEIN
+TF-007-03 mu 0,3 Versatz x -1 y +0 cm bisher | 1.50 kg | mu 0.3 | x 0.108 y -0.054 | gestuft | gleichzeitig | Abstand -0.5 mm | Schliessen 12.2 mm / 0.1 Grad | Fn 0 N | Absinken 1.01 mm | Hub -0 mm | folgt NEIN | halten NEIN | Oeffnen Verschub 48.8 mm (max 48.9) | Ende 90.0 Grad / 0 Kontakte / 0.0 N | thumb_1 -0.0 Grad | aufrecht+frei NEIN
+TF-007-03 mu 0,3 Versatz x +0 y +1 cm bisher | 1.50 kg | mu 0.3 | x 0.118 y -0.044 | gestuft | gleichzeitig | Abstand -5.0 mm | Schliessen 22.2 mm / 0.1 Grad | Fn 0 N | Absinken 0.59 mm | Hub -0 mm | folgt NEIN | halten NEIN | Oeffnen Verschub 486.5 mm (max 487.5) | Ende 90.0 Grad / 0 Kontakte / 0.0 N | thumb_1 -0.0 Grad | aufrecht+frei NEIN
+TF-007-03 mu 0,3 Versatz x +0 y -1 cm bisher | 1.50 kg | mu 0.3 | x 0.118 y -0.064 | gestuft | gleichzeitig | Abstand 9.5 mm | Schliessen 29.4 mm / 5.8 Grad | Fn 0 N | Absinken 2.83 mm | Hub -0 mm | folgt NEIN | halten NEIN | Oeffnen Verschub 1033.1 mm (max 1035.2) | Ende 90.0 Grad / 0 Kontakte / 0.0 N | thumb_1 -0.0 Grad | aufrecht+frei NEIN
+Stufe F
+    Lauf 150 (2.6 s)
+    Lauf 151 (2.4 s)
+
+=== Stufe F ===
+TF-003-05 | 1.50 kg | mu 0.6 | x 0.115 y -0.054 | daumen_zuerst | finger_dann_daumen_kraftlos | Abstand 4.1 mm | Schliessen 9.3 mm / 2.1 Grad | Fn 35 N | Absinken -0.72 mm | Hub 199 mm | folgt ja | halten ja | Oeffnen Verschub 5.0 mm (max 171.4) | Ende 1.8 Grad / 4 Kontakte / 23.7 N | thumb_1 -15.7 Grad | aufrecht+frei NEIN | nach Wegheben: Verschub 189.8 mm, Kipp 90.0, Kontakte 0, NEIN
+TF-003-05 bisher | 1.50 kg | mu 0.6 | x 0.118 y -0.054 | gestuft | gleichzeitig | Abstand 4.7 mm | Schliessen 18.6 mm / 7.5 Grad | Fn 36 N | Absinken -0.38 mm | Hub 200 mm | folgt ja | halten ja | Oeffnen Verschub 10.3 mm (max 16.6) | Ende 4.3 Grad / 2 Kontakte / 2.2 N | thumb_1 -3.1 Grad | aufrecht+frei NEIN | nach Wegheben: Verschub 2.9 mm, Kipp 1.5, Kontakte 2, NEIN
+
+Laeufe gesamt: 151. JSON: ergebnisse/stufe3b/stufe3b.json
