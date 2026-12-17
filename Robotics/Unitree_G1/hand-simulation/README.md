@@ -48,3 +48,9 @@ Lifting test with a cylinder: at the real hand torque of 0.49 Nm, lifting fails 
 ## Folder content
 
 - `docs/`: the four documents (PDF)
+- `src/`: the bridge (`g1_dex3_bruecke.py`), the scene (`g1_dex3_szene.py`) and the test programs (`g1_dex3_test_szene.py`, `g1_dex3_test.py`)
+- `results/`: raw data and logs of the test series (`stufe3/`: first series, `stufe3b/`: re-test of setting the object down)
+
+## Running the code
+
+The scripts need MuJoCo, the Unitree Python SDK (`unitree_sdk2py`) and the robot model `g1_29dof_with_hand.xml` from the Unitree model repository. The default model path in `g1_dex3_bruecke.py` is `~/unitree_ros_models/robots/g1_description/g1_29dof_with_hand.xml` and has to be adapted to the local setup. The comments at the top of each script list the start commands. The documents and script comments are in German.
