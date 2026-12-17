@@ -71,6 +71,18 @@ Automated verification of the G1 goal navigation, derived from 11 requirements w
 
 Details: [Robotics/Unitree_G1/testing](Robotics/Unitree_G1/testing)
 
+---
+
+*Project no.7* : **Humanoid Hand Simulation – Unitree G1 Dex3-1**
+
+Simulation of a humanoid hand in MuJoCo, controlled through the same DDS topics as the real hand:
+
+- Python bridge between DDS control programs and the MuJoCo model
+- Chain from use cases to requirements, architecture, verification plan, tests and report
+- 74 test cases traceable to requirements; first results documented together with assumptions and limits
+
+Details: [Robotics/Unitree_G1/hand-simulation](Robotics/Unitree_G1/hand-simulation)
+
 
 
 
