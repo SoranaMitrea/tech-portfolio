@@ -61,7 +61,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -125,7 +126,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": false
+    "offen_frei": false,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -189,7 +191,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": false
+    "offen_frei": false,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -253,7 +256,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": false
+    "offen_frei": false,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -317,7 +321,8 @@
     "folgt": false,
     "halten_ok": false,
     "absetzen_ok": false,
-    "offen_frei": false
+    "offen_frei": false,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -381,7 +386,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -445,7 +451,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -509,7 +516,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -573,7 +581,8 @@
     "folgt": false,
     "halten_ok": false,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -637,7 +646,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -701,7 +711,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -765,7 +776,8 @@
     "folgt": false,
     "halten_ok": false,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -829,7 +841,8 @@
     "folgt": false,
     "halten_ok": false,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -893,7 +906,8 @@
     "folgt": false,
     "halten_ok": false,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -957,7 +971,8 @@
     "folgt": false,
     "halten_ok": false,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -1021,7 +1036,8 @@
     "folgt": false,
     "halten_ok": false,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -1085,7 +1101,8 @@
     "folgt": false,
     "halten_ok": false,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -1149,7 +1166,8 @@
     "folgt": false,
     "halten_ok": false,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -1213,7 +1231,8 @@
     "folgt": false,
     "halten_ok": false,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -1277,7 +1296,8 @@
     "folgt": false,
     "halten_ok": false,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -1341,7 +1361,8 @@
     "folgt": false,
     "halten_ok": false,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ]
  ],
@@ -1407,7 +1428,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -1471,7 +1493,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -1535,7 +1558,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -1558,19 +1582,19 @@
     "tischkontakte_oben": 0,
     "gefallen": false,
     "offen_kontakte_max": 0,
-    "oeffnen_verschub_mm": 24.081274811652484,
-    "oeffnen_verschub_max_mm": 24.241436112866015,
-    "oeffnen_kipp_max_grad": 8.01284513323453,
-    "ende_kraft_hand_N": 15.779057268934054,
-    "ende_thumb1_grad": -0.9961358355578822,
-    "ende_xy_verschub_mm": 7.877452540725551,
-    "ende_kipp_grad": 7.939586622117937,
-    "ende_kontakte_hand": 4,
-    "ende_kontakte_tisch": 1,
-    "ende_tischkraft_N": 20.357120446919605,
-    "ende_dz_mm": 3.1867123825110033,
+    "oeffnen_verschub_mm": 3.849547684776138,
+    "oeffnen_verschub_max_mm": 4.58857297260284,
+    "oeffnen_kipp_max_grad": 3.2657557405465036,
+    "ende_kraft_hand_N": 2.12563439982114,
+    "ende_thumb1_grad": -42.025476264023865,
+    "ende_xy_verschub_mm": 14.386415818505158,
+    "ende_kipp_grad": 0.1437305291681552,
+    "ende_kontakte_hand": 1,
+    "ende_kontakte_tisch": 4,
+    "ende_tischkraft_N": 15.339799430031213,
+    "ende_dz_mm": -0.34272697334825075,
     "tau_max_Nm": [
-     0.13538456543545016,
+     0.080560924480824,
      0.49,
      0.360717147624938,
      0.49,
@@ -1599,7 +1623,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": true
    }
   ],
   [
@@ -1622,19 +1647,19 @@
     "tischkontakte_oben": 0,
     "gefallen": false,
     "offen_kontakte_max": 0,
-    "oeffnen_verschub_mm": 22.779661465009145,
-    "oeffnen_verschub_max_mm": 22.869313603695424,
-    "oeffnen_kipp_max_grad": 6.128607985319545,
-    "ende_kraft_hand_N": 11.001548273932482,
-    "ende_thumb1_grad": -1.8556564475365525,
-    "ende_xy_verschub_mm": 6.779840583852018,
-    "ende_kipp_grad": 6.090491816088278,
-    "ende_kontakte_hand": 2,
-    "ende_kontakte_tisch": 1,
-    "ende_tischkraft_N": 19.097767989541115,
-    "ende_dz_mm": 2.5300810910160454,
+    "oeffnen_verschub_mm": 3.593947745788469,
+    "oeffnen_verschub_max_mm": 11.902050439682318,
+    "oeffnen_kipp_max_grad": 4.894420060464661,
+    "ende_kraft_hand_N": 0.9964660326148645,
+    "ende_thumb1_grad": -42.00603574452484,
+    "ende_xy_verschub_mm": 15.927665422492247,
+    "ende_kipp_grad": 0.0688601673632728,
+    "ende_kontakte_hand": 1,
+    "ende_kontakte_tisch": 4,
+    "ende_tischkraft_N": 12.549485152363546,
+    "ende_dz_mm": -0.189657454154335,
     "tau_max_Nm": [
-     0.09166549563288266,
+     0.080560924480824,
      0.49,
      0.360717147624938,
      0.49,
@@ -1663,7 +1688,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": true
    }
   ],
   [
@@ -1727,7 +1753,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -1791,7 +1818,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -1855,7 +1883,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -1878,17 +1907,17 @@
     "tischkontakte_oben": 0,
     "gefallen": false,
     "offen_kontakte_max": 0,
-    "oeffnen_verschub_mm": 19.8076233968723,
-    "oeffnen_verschub_max_mm": 19.870342532460956,
-    "oeffnen_kipp_max_grad": 5.640009843379558,
-    "ende_kraft_hand_N": 12.849098284673538,
-    "ende_thumb1_grad": -4.8557751815146935,
-    "ende_xy_verschub_mm": 4.292294601540646,
-    "ende_kipp_grad": 5.622545706619176,
-    "ende_kontakte_hand": 4,
-    "ende_kontakte_tisch": 1,
-    "ende_tischkraft_N": 19.33985567815069,
-    "ende_dz_mm": 2.361340563524106,
+    "oeffnen_verschub_mm": 4.253826670374304,
+    "oeffnen_verschub_max_mm": 4.598840380696379,
+    "oeffnen_kipp_max_grad": 3.37242135280571,
+    "ende_kraft_hand_N": 2.2644286325396625,
+    "ende_thumb1_grad": -42.09610301846352,
+    "ende_xy_verschub_mm": 13.952340999424107,
+    "ende_kipp_grad": 0.23021666290118484,
+    "ende_kontakte_hand": 1,
+    "ende_kontakte_tisch": 4,
+    "ende_tischkraft_N": 16.56161148408151,
+    "ende_dz_mm": 0.035229041805084904,
     "tau_max_Nm": [
      0.10541613816478106,
      0.49,
@@ -1896,7 +1925,7 @@
      0.49,
      0.33550495065985664,
      0.49,
-     0.33970510747676325
+     0.39084647643033876
     ],
     "grenze_Nm": [
      0.49,
@@ -1919,7 +1948,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": true
    }
   ],
   [
@@ -1942,17 +1972,17 @@
     "tischkontakte_oben": 0,
     "gefallen": false,
     "offen_kontakte_max": 0,
-    "oeffnen_verschub_mm": 15.815336778584612,
-    "oeffnen_verschub_max_mm": 15.817553519689387,
-    "oeffnen_kipp_max_grad": 4.9540703523314535,
-    "ende_kraft_hand_N": 18.375665662054836,
-    "ende_thumb1_grad": -6.801319994486306,
-    "ende_xy_verschub_mm": 4.771434423540243,
-    "ende_kipp_grad": 4.949869053734904,
-    "ende_kontakte_hand": 4,
-    "ende_kontakte_tisch": 2,
-    "ende_tischkraft_N": 21.957956179820727,
-    "ende_dz_mm": 2.1902400345062967,
+    "oeffnen_verschub_mm": 3.5684093658828018,
+    "oeffnen_verschub_max_mm": 11.707788316367228,
+    "oeffnen_kipp_max_grad": 4.6320312695161645,
+    "ende_kraft_hand_N": 0.9457500386460319,
+    "ende_thumb1_grad": -42.00030369302475,
+    "ende_xy_verschub_mm": 15.31324666274746,
+    "ende_kipp_grad": 0.034731941958411054,
+    "ende_kontakte_hand": 1,
+    "ende_kontakte_tisch": 4,
+    "ende_tischkraft_N": 14.311828442863622,
+    "ende_dz_mm": -0.1476188092338626,
     "tau_max_Nm": [
      0.10541613816478106,
      0.49,
@@ -1983,7 +2013,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": true
    }
   ],
   [
@@ -2047,7 +2078,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -2111,7 +2143,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -2175,7 +2208,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -2198,17 +2232,17 @@
     "tischkontakte_oben": 0,
     "gefallen": false,
     "offen_kontakte_max": 0,
-    "oeffnen_verschub_mm": 5.729259399318499,
-    "oeffnen_verschub_max_mm": 5.7343431171231245,
-    "oeffnen_kipp_max_grad": 1.7917013711030698,
-    "ende_kraft_hand_N": 23.674096358041076,
-    "ende_thumb1_grad": -14.81166711480039,
-    "ende_xy_verschub_mm": 13.107964466787568,
-    "ende_kipp_grad": 1.7794477291809634,
-    "ende_kontakte_hand": 4,
+    "oeffnen_verschub_mm": 3.5137712873000275,
+    "oeffnen_verschub_max_mm": 3.515478323654515,
+    "oeffnen_kipp_max_grad": 1.7902230509431865,
+    "ende_kraft_hand_N": 1.3742828847026736,
+    "ende_thumb1_grad": -41.96203792130433,
+    "ende_xy_verschub_mm": 15.584801548884446,
+    "ende_kipp_grad": 0.07672083830457106,
+    "ende_kontakte_hand": 1,
     "ende_kontakte_tisch": 4,
-    "ende_tischkraft_N": 21.980444039906917,
-    "ende_dz_mm": 0.7550233202354706,
+    "ende_tischkraft_N": 20.026524521375073,
+    "ende_dz_mm": -0.00017301487598153642,
     "tau_max_Nm": [
      0.08555502858780022,
      0.49,
@@ -2239,7 +2273,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": true
    }
   ],
   [
@@ -2262,17 +2297,17 @@
     "tischkontakte_oben": 0,
     "gefallen": false,
     "offen_kontakte_max": 0,
-    "oeffnen_verschub_mm": 4.985994720025967,
-    "oeffnen_verschub_max_mm": 4.986760897696036,
-    "oeffnen_kipp_max_grad": 1.8318397056588733,
-    "ende_kraft_hand_N": 23.739549336886625,
-    "ende_thumb1_grad": -15.663790890436385,
-    "ende_xy_verschub_mm": 13.828269548441366,
-    "ende_kipp_grad": 1.8303926950041742,
-    "ende_kontakte_hand": 4,
+    "oeffnen_verschub_mm": 3.2826193039307143,
+    "oeffnen_verschub_max_mm": 4.5377300431685645,
+    "oeffnen_kipp_max_grad": 1.8284686318788637,
+    "ende_kraft_hand_N": 1.6376476025384836,
+    "ende_thumb1_grad": -42.011256938494896,
+    "ende_xy_verschub_mm": 15.789125276494165,
+    "ende_kipp_grad": 0.1405534554410538,
+    "ende_kontakte_hand": 1,
     "ende_kontakte_tisch": 4,
-    "ende_tischkraft_N": 24.201049748170988,
-    "ende_dz_mm": 0.7618115329912634,
+    "ende_tischkraft_N": 16.723204948236457,
+    "ende_dz_mm": -0.14982108314420817,
     "tau_max_Nm": [
      0.08555502858780022,
      0.49,
@@ -2303,7 +2338,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": true
    }
   ],
   [
@@ -2367,7 +2403,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -2431,7 +2468,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -2495,7 +2533,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -2518,25 +2557,25 @@
     "tischkontakte_oben": 0,
     "gefallen": false,
     "offen_kontakte_max": 0,
-    "oeffnen_verschub_mm": 20.93283110172015,
-    "oeffnen_verschub_max_mm": 20.952542843714618,
-    "oeffnen_kipp_max_grad": 9.156967205194844,
-    "ende_kraft_hand_N": 15.40461730501918,
-    "ende_thumb1_grad": -5.311025909581454,
-    "ende_xy_verschub_mm": 10.421623485969155,
-    "ende_kipp_grad": 9.148386688636993,
-    "ende_kontakte_hand": 3,
-    "ende_kontakte_tisch": 1,
-    "ende_tischkraft_N": 21.162411753894798,
-    "ende_dz_mm": 3.4740958821256607,
+    "oeffnen_verschub_mm": 3.6765090134783525,
+    "oeffnen_verschub_max_mm": 4.706069928203263,
+    "oeffnen_kipp_max_grad": 2.1175614038503534,
+    "ende_kraft_hand_N": 1.499227208461325,
+    "ende_thumb1_grad": -42.049229685397215,
+    "ende_xy_verschub_mm": 19.456656659987537,
+    "ende_kipp_grad": 0.13440651047595537,
+    "ende_kontakte_hand": 1,
+    "ende_kontakte_tisch": 4,
+    "ende_tischkraft_N": 15.522717258189434,
+    "ende_dz_mm": -0.23748037195137073,
     "tau_max_Nm": [
-     0.09531612509736419,
+     0.06800975389828584,
      0.49,
-     0.308449059049886,
+     0.24023880804093747,
      0.49,
-     0.31050338859413457,
+     0.3151463710216202,
      0.49,
-     0.33591287725968416
+     0.34823502161796405
     ],
     "grenze_Nm": [
      0.49,
@@ -2559,7 +2598,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": true
    }
   ],
   [
@@ -2582,21 +2622,21 @@
     "tischkontakte_oben": 0,
     "gefallen": false,
     "offen_kontakte_max": 0,
-    "oeffnen_verschub_mm": 22.98440788140323,
-    "oeffnen_verschub_max_mm": 22.985620905823623,
-    "oeffnen_kipp_max_grad": 10.378730408753796,
-    "ende_kraft_hand_N": 19.48047830210409,
-    "ende_thumb1_grad": -3.494766112875638,
-    "ende_xy_verschub_mm": 11.143695143852492,
-    "ende_kipp_grad": 10.378634518105903,
-    "ende_kontakte_hand": 4,
-    "ende_kontakte_tisch": 1,
-    "ende_tischkraft_N": 23.002443024283387,
-    "ende_dz_mm": 3.7621235003737485,
+    "oeffnen_verschub_mm": 3.492472406507626,
+    "oeffnen_verschub_max_mm": 19.129913218375332,
+    "oeffnen_kipp_max_grad": 8.64844878087376,
+    "ende_kraft_hand_N": 1.8863198769203238,
+    "ende_thumb1_grad": -42.02669447044445,
+    "ende_xy_verschub_mm": 19.027231196838756,
+    "ende_kipp_grad": 0.12837295428173898,
+    "ende_kontakte_hand": 1,
+    "ende_kontakte_tisch": 4,
+    "ende_tischkraft_N": 16.159934242939077,
+    "ende_dz_mm": -0.21914575354597954,
     "tau_max_Nm": [
-     0.11090856596129006,
+     0.1045911815777199,
      0.49,
-     0.327148999000855,
+     0.3015350014325579,
      0.49,
      0.31050338859413457,
      0.49,
@@ -2623,7 +2663,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": true
    }
   ],
   [
@@ -2687,7 +2728,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -2751,7 +2793,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -2815,7 +2858,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -2838,25 +2882,25 @@
     "tischkontakte_oben": 0,
     "gefallen": false,
     "offen_kontakte_max": 0,
-    "oeffnen_verschub_mm": 25.92089251130805,
-    "oeffnen_verschub_max_mm": 25.92517815287795,
-    "oeffnen_kipp_max_grad": 13.571320393910058,
-    "ende_kraft_hand_N": 21.850816704698083,
-    "ende_thumb1_grad": -2.900169326921221,
-    "ende_xy_verschub_mm": 11.634001594934182,
-    "ende_kipp_grad": 13.569401651837023,
-    "ende_kontakte_hand": 4,
-    "ende_kontakte_tisch": 1,
-    "ende_tischkraft_N": 26.64569810086803,
-    "ende_dz_mm": 4.1770198157466965,
+    "oeffnen_verschub_mm": 5.530841534022184,
+    "oeffnen_verschub_max_mm": 5.5526500828198895,
+    "oeffnen_kipp_max_grad": 2.330668168709838,
+    "ende_kraft_hand_N": 1.4332150598760078,
+    "ende_thumb1_grad": -42.22539833615258,
+    "ende_xy_verschub_mm": 23.933809644973454,
+    "ende_kipp_grad": 0.011219532800163946,
+    "ende_kontakte_hand": 1,
+    "ende_kontakte_tisch": 4,
+    "ende_tischkraft_N": 19.4950780271684,
+    "ende_dz_mm": -0.18144896318483816,
     "tau_max_Nm": [
-     0.13884747742507914,
+     0.11469004635043677,
      0.49,
-     0.3414369204399502,
+     0.24279155513405715,
      0.49,
-     0.32752329870527036,
+     0.342024996296264,
      0.49,
-     0.31800963906727786
+     0.3716644759241886
     ],
     "grenze_Nm": [
      0.49,
@@ -2879,7 +2923,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": true
    }
   ],
   [
@@ -2902,21 +2947,21 @@
     "tischkontakte_oben": 0,
     "gefallen": false,
     "offen_kontakte_max": 0,
-    "oeffnen_verschub_mm": 28.764286569874436,
-    "oeffnen_verschub_max_mm": 28.766400599380486,
-    "oeffnen_kipp_max_grad": 14.923441472389587,
-    "ende_kraft_hand_N": 22.64302166863643,
-    "ende_thumb1_grad": -0.4890405447847389,
-    "ende_xy_verschub_mm": 13.411399475338452,
-    "ende_kipp_grad": 14.89687513761996,
-    "ende_kontakte_hand": 3,
-    "ende_kontakte_tisch": 1,
-    "ende_tischkraft_N": 26.581828580117918,
-    "ende_dz_mm": 4.248144855869551,
+    "oeffnen_verschub_mm": 3.6131253392057707,
+    "oeffnen_verschub_max_mm": 27.7246355009425,
+    "oeffnen_kipp_max_grad": 14.879419156104568,
+    "ende_kraft_hand_N": 1.989233364136703,
+    "ende_thumb1_grad": -42.063742064564416,
+    "ende_xy_verschub_mm": 23.39553213893816,
+    "ende_kipp_grad": 0.11219927948426617,
+    "ende_kontakte_hand": 1,
+    "ende_kontakte_tisch": 4,
+    "ende_tischkraft_N": 18.36092420555074,
+    "ende_dz_mm": 0.017809839519156156,
     "tau_max_Nm": [
      0.15273674502097404,
      0.49,
-     0.36257162693547096,
+     0.3527060333249594,
      0.49,
      0.32752329870527036,
      0.49,
@@ -2943,7 +2988,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": true
    }
   ],
   [
@@ -3007,7 +3053,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -3071,7 +3118,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -3135,7 +3183,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -3158,17 +3207,17 @@
     "tischkontakte_oben": 0,
     "gefallen": false,
     "offen_kontakte_max": 0,
-    "oeffnen_verschub_mm": 16.365662582905898,
-    "oeffnen_verschub_max_mm": 16.36774746047312,
-    "oeffnen_kipp_max_grad": 6.748094392758684,
-    "ende_kraft_hand_N": 17.593656638371684,
-    "ende_thumb1_grad": -9.790388858828143,
-    "ende_xy_verschub_mm": 11.616488436247048,
-    "ende_kipp_grad": 6.74178925131874,
-    "ende_kontakte_hand": 3,
-    "ende_kontakte_tisch": 1,
-    "ende_tischkraft_N": 22.47049697507174,
-    "ende_dz_mm": 2.742472348128411,
+    "oeffnen_verschub_mm": 3.8614817096266045,
+    "oeffnen_verschub_max_mm": 3.8614817096266045,
+    "oeffnen_kipp_max_grad": 1.074497272015395,
+    "ende_kraft_hand_N": 1.5952551054609165,
+    "ende_thumb1_grad": -42.072270010861644,
+    "ende_xy_verschub_mm": 20.69659174188888,
+    "ende_kipp_grad": 0.134627956641123,
+    "ende_kontakte_hand": 1,
+    "ende_kontakte_tisch": 4,
+    "ende_tischkraft_N": 12.924280066375347,
+    "ende_dz_mm": -0.27569846991970515,
     "tau_max_Nm": [
      0.12288392796994657,
      0.49,
@@ -3199,7 +3248,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": true
    }
   ],
   [
@@ -3222,17 +3272,17 @@
     "tischkontakte_oben": 0,
     "gefallen": false,
     "offen_kontakte_max": 0,
-    "oeffnen_verschub_mm": 17.319130284536687,
-    "oeffnen_verschub_max_mm": 17.320611628332824,
-    "oeffnen_kipp_max_grad": 7.074258708455926,
-    "ende_kraft_hand_N": 19.69173635476475,
-    "ende_thumb1_grad": -8.860924272271376,
-    "ende_xy_verschub_mm": 11.303790526796298,
-    "ende_kipp_grad": 7.074008966987646,
-    "ende_kontakte_hand": 3,
-    "ende_kontakte_tisch": 1,
-    "ende_tischkraft_N": 22.97974414430839,
-    "ende_dz_mm": 2.8538150313122124,
+    "oeffnen_verschub_mm": 3.3164533683304955,
+    "oeffnen_verschub_max_mm": 16.213357396272684,
+    "oeffnen_kipp_max_grad": 7.00308874828731,
+    "ende_kraft_hand_N": 1.8646022306563022,
+    "ende_thumb1_grad": -41.68638394373786,
+    "ende_xy_verschub_mm": 19.294503255488948,
+    "ende_kipp_grad": 0.2529707979354905,
+    "ende_kontakte_hand": 1,
+    "ende_kontakte_tisch": 4,
+    "ende_tischkraft_N": 14.997440702414446,
+    "ende_dz_mm": -0.12045603120580672,
     "tau_max_Nm": [
      0.12288392796994657,
      0.49,
@@ -3263,7 +3313,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": true
    }
   ],
   [
@@ -3327,7 +3378,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -3391,7 +3443,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -3455,7 +3508,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -3478,21 +3532,21 @@
     "tischkontakte_oben": 0,
     "gefallen": false,
     "offen_kontakte_max": 0,
-    "oeffnen_verschub_mm": 41.0064078373231,
-    "oeffnen_verschub_max_mm": 41.00733475843792,
-    "oeffnen_kipp_max_grad": 17.654330753585675,
-    "ende_kraft_hand_N": 14.656910722271876,
-    "ende_thumb1_grad": 0.6243524148481278,
-    "ende_xy_verschub_mm": 21.703861169345714,
-    "ende_kipp_grad": 17.633720755145106,
-    "ende_kontakte_hand": 3,
-    "ende_kontakte_tisch": 1,
-    "ende_tischkraft_N": 21.510429969105036,
-    "ende_dz_mm": 4.239337765887474,
+    "oeffnen_verschub_mm": 3.962088519785168,
+    "oeffnen_verschub_max_mm": 3.9739107571171615,
+    "oeffnen_kipp_max_grad": 1.071963741156896,
+    "ende_kraft_hand_N": 1.5310589845088953,
+    "ende_thumb1_grad": -42.11151404340738,
+    "ende_xy_verschub_mm": 27.450587657258076,
+    "ende_kipp_grad": 0.09417797632222659,
+    "ende_kontakte_hand": 1,
+    "ende_kontakte_tisch": 4,
+    "ende_tischkraft_N": 13.593655665333284,
+    "ende_dz_mm": -0.22896456409915444,
     "tau_max_Nm": [
-     0.18327394049540643,
+     0.15047111656931525,
      0.49,
-     0.2882554987547711,
+     0.24332532862968892,
      0.49,
      0.31741723295892943,
      0.49,
@@ -3519,7 +3573,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": true
    }
   ],
   [
@@ -3542,21 +3597,21 @@
     "tischkontakte_oben": 0,
     "gefallen": false,
     "offen_kontakte_max": 0,
-    "oeffnen_verschub_mm": 44.277487546062005,
-    "oeffnen_verschub_max_mm": 44.28398114452344,
-    "oeffnen_kipp_max_grad": 19.200168098874588,
-    "ende_kraft_hand_N": 14.05959902696862,
-    "ende_thumb1_grad": 2.4138503805614766,
-    "ende_xy_verschub_mm": 23.450330973257536,
-    "ende_kipp_grad": 19.19871945774604,
-    "ende_kontakte_hand": 3,
-    "ende_kontakte_tisch": 1,
-    "ende_tischkraft_N": 18.689921068364242,
-    "ende_dz_mm": 4.120488042190007,
+    "oeffnen_verschub_mm": 170.09146201921894,
+    "oeffnen_verschub_max_mm": 170.89055187884475,
+    "oeffnen_kipp_max_grad": 92.79840769366984,
+    "ende_kraft_hand_N": 0.0,
+    "ende_thumb1_grad": -41.78746075701819,
+    "ende_xy_verschub_mm": 142.0831321319751,
+    "ende_kipp_grad": 90.00000000000003,
+    "ende_kontakte_hand": 0,
+    "ende_kontakte_tisch": 2,
+    "ende_tischkraft_N": 14.715000000000735,
+    "ende_dz_mm": -90.20723489614602,
     "tau_max_Nm": [
      0.17515635384555048,
      0.49,
-     0.31358958294948164,
+     0.31307091694850514,
      0.49,
      0.31741723295892943,
      0.49,
@@ -3583,7 +3638,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": true
    }
   ],
   [
@@ -3647,7 +3703,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -3711,7 +3768,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -3775,7 +3833,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -3798,21 +3857,21 @@
     "tischkontakte_oben": 0,
     "gefallen": false,
     "offen_kontakte_max": 0,
-    "oeffnen_verschub_mm": 39.667890432401485,
-    "oeffnen_verschub_max_mm": 39.66933428608606,
-    "oeffnen_kipp_max_grad": 17.412590194176968,
-    "ende_kraft_hand_N": 22.006059992609405,
-    "ende_thumb1_grad": 1.2002185207460867,
-    "ende_xy_verschub_mm": 20.95435060412491,
-    "ende_kipp_grad": 17.411774508636626,
-    "ende_kontakte_hand": 6,
-    "ende_kontakte_tisch": 1,
-    "ende_tischkraft_N": 24.597963040369862,
-    "ende_dz_mm": 4.2298277410329765,
+    "oeffnen_verschub_mm": 3.929008380950069,
+    "oeffnen_verschub_max_mm": 3.9427970254769864,
+    "oeffnen_kipp_max_grad": 0.5911593116249196,
+    "ende_kraft_hand_N": 1.3288108400269585,
+    "ende_thumb1_grad": -42.171612440261626,
+    "ende_xy_verschub_mm": 27.52659423870855,
+    "ende_kipp_grad": 0.08526621485326519,
+    "ende_kontakte_hand": 1,
+    "ende_kontakte_tisch": 4,
+    "ende_tischkraft_N": 15.600480352313369,
+    "ende_dz_mm": -0.12395726372094185,
     "tau_max_Nm": [
-     0.16017968040954436,
+     0.15950620467183424,
      0.49,
-     0.36257533693969424,
+     0.26314925319771804,
      0.49,
      0.31581009251164804,
      0.49,
@@ -3839,7 +3898,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": true
    }
   ],
   [
@@ -3862,17 +3922,17 @@
     "tischkontakte_oben": 0,
     "gefallen": false,
     "offen_kontakte_max": 0,
-    "oeffnen_verschub_mm": 41.08079661469369,
-    "oeffnen_verschub_max_mm": 41.081929411420305,
-    "oeffnen_kipp_max_grad": 17.945418069492458,
-    "ende_kraft_hand_N": 15.877669161995346,
-    "ende_thumb1_grad": 1.4330325224077491,
-    "ende_xy_verschub_mm": 21.868588133960884,
-    "ende_kipp_grad": 17.743317112897852,
-    "ende_kontakte_hand": 5,
-    "ende_kontakte_tisch": 1,
-    "ende_tischkraft_N": 22.319575334442934,
-    "ende_dz_mm": 4.2311559338363836,
+    "oeffnen_verschub_mm": 171.89214770629553,
+    "oeffnen_verschub_max_mm": 171.90579678717666,
+    "oeffnen_kipp_max_grad": 92.45645919640492,
+    "ende_kraft_hand_N": 0.0,
+    "ende_thumb1_grad": -41.787462010593146,
+    "ende_xy_verschub_mm": 142.92478983141913,
+    "ende_kipp_grad": 90.00000000000003,
+    "ende_kontakte_hand": 0,
+    "ende_kontakte_tisch": 2,
+    "ende_tischkraft_N": 14.715000000001153,
+    "ende_dz_mm": -90.20723494038351,
     "tau_max_Nm": [
      0.1766164231972426,
      0.49,
@@ -3903,7 +3963,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": true
    }
   ],
   [
@@ -3967,7 +4028,8 @@
     "folgt": false,
     "halten_ok": false,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -4031,7 +4093,8 @@
     "folgt": false,
     "halten_ok": false,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -4095,7 +4158,8 @@
     "folgt": false,
     "halten_ok": false,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -4118,21 +4182,21 @@
     "tischkontakte_oben": 0,
     "gefallen": false,
     "offen_kontakte_max": 0,
-    "oeffnen_verschub_mm": 37.846988846957736,
-    "oeffnen_verschub_max_mm": 37.849602619688945,
-    "oeffnen_kipp_max_grad": 16.414550203190668,
-    "ende_kraft_hand_N": 23.848772652902447,
-    "ende_thumb1_grad": -0.08093543211070921,
-    "ende_xy_verschub_mm": 19.184263892935835,
-    "ende_kipp_grad": 16.369536406347542,
-    "ende_kontakte_hand": 4,
-    "ende_kontakte_tisch": 1,
-    "ende_tischkraft_N": 27.079148929003942,
-    "ende_dz_mm": 4.247186112782186,
+    "oeffnen_verschub_mm": 4.070520601686895,
+    "oeffnen_verschub_max_mm": 4.139809666392214,
+    "oeffnen_kipp_max_grad": 1.4357161472322002,
+    "ende_kraft_hand_N": 2.1991612799367406,
+    "ende_thumb1_grad": -42.155643466011504,
+    "ende_xy_verschub_mm": 26.86751636115696,
+    "ende_kipp_grad": 0.15357244754171895,
+    "ende_kontakte_hand": 1,
+    "ende_kontakte_tisch": 4,
+    "ende_tischkraft_N": 18.20207262248597,
+    "ende_dz_mm": -0.2183245439563164,
     "tau_max_Nm": [
      0.1969852774177846,
      0.49,
-     0.38979627027028796,
+     0.3232286361950168,
      0.49,
      0.3145840088376372,
      0.49,
@@ -4159,7 +4223,8 @@
     "folgt": false,
     "halten_ok": false,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": true
    }
   ],
   [
@@ -4182,21 +4247,21 @@
     "tischkontakte_oben": 0,
     "gefallen": false,
     "offen_kontakte_max": 0,
-    "oeffnen_verschub_mm": 41.983032254729856,
-    "oeffnen_verschub_max_mm": 41.98540056828955,
-    "oeffnen_kipp_max_grad": 18.53067240393431,
-    "ende_kraft_hand_N": 23.956032982058886,
-    "ende_thumb1_grad": 2.7690705602284313,
-    "ende_xy_verschub_mm": 21.958194338138526,
-    "ende_kipp_grad": 18.52926191375864,
-    "ende_kontakte_hand": 5,
-    "ende_kontakte_tisch": 1,
-    "ende_tischkraft_N": 23.5924483225183,
-    "ende_dz_mm": 4.139372990896173,
+    "oeffnen_verschub_mm": 169.62578220389375,
+    "oeffnen_verschub_max_mm": 170.94720329072007,
+    "oeffnen_kipp_max_grad": 93.34641557378191,
+    "ende_kraft_hand_N": 0.0,
+    "ende_thumb1_grad": -41.78746099696167,
+    "ende_xy_verschub_mm": 140.88866835637137,
+    "ende_kipp_grad": 89.99999999999999,
+    "ende_kontakte_hand": 0,
+    "ende_kontakte_tisch": 2,
+    "ende_tischkraft_N": 14.715000000000169,
+    "ende_dz_mm": -90.20723484876936,
     "tau_max_Nm": [
      0.1969852774177846,
      0.49,
-     0.3850473791673616,
+     0.3825589981044885,
      0.49,
      0.3145840088376372,
      0.49,
@@ -4223,7 +4288,8 @@
     "folgt": false,
     "halten_ok": false,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": true
    }
   ],
   [
@@ -4287,7 +4353,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -4351,7 +4418,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -4415,7 +4483,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -4438,17 +4507,17 @@
     "tischkontakte_oben": 0,
     "gefallen": false,
     "offen_kontakte_max": 0,
-    "oeffnen_verschub_mm": 15.342935387551789,
-    "oeffnen_verschub_max_mm": 15.352786823315837,
-    "oeffnen_kipp_max_grad": 3.0929195286264304,
-    "ende_kraft_hand_N": 11.94111087266517,
-    "ende_thumb1_grad": -7.647831661812475,
-    "ende_xy_verschub_mm": 6.71141285744732,
-    "ende_kipp_grad": 3.088827673571398,
-    "ende_kontakte_hand": 3,
-    "ende_kontakte_tisch": 3,
-    "ende_tischkraft_N": 17.027883395713925,
-    "ende_dz_mm": 1.4442634249974828,
+    "oeffnen_verschub_mm": 3.4081896036212327,
+    "oeffnen_verschub_max_mm": 3.506239381489935,
+    "oeffnen_kipp_max_grad": 1.3930559672295377,
+    "ende_kraft_hand_N": 1.571559668734051,
+    "ende_thumb1_grad": -41.98117638583936,
+    "ende_xy_verschub_mm": 19.268809839592027,
+    "ende_kipp_grad": 0.1225431467213555,
+    "ende_kontakte_hand": 1,
+    "ende_kontakte_tisch": 4,
+    "ende_tischkraft_N": 16.87348674841231,
+    "ende_dz_mm": -0.19837528067856436,
     "tau_max_Nm": [
      0.0886658867526353,
      0.49,
@@ -4479,7 +4548,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": true
    }
   ],
   [
@@ -4502,17 +4572,17 @@
     "tischkontakte_oben": 0,
     "gefallen": false,
     "offen_kontakte_max": 0,
-    "oeffnen_verschub_mm": 8.482281942744756,
-    "oeffnen_verschub_max_mm": 8.482520926529052,
-    "oeffnen_kipp_max_grad": 2.458947842534392,
-    "ende_kraft_hand_N": 17.191666863160698,
-    "ende_thumb1_grad": -12.276392867877435,
-    "ende_xy_verschub_mm": 12.946773392413162,
-    "ende_kipp_grad": 2.455621726713782,
-    "ende_kontakte_hand": 3,
+    "oeffnen_verschub_mm": 4.019727405223946,
+    "oeffnen_verschub_max_mm": 7.906738528807533,
+    "oeffnen_kipp_max_grad": 2.4240925582410013,
+    "ende_kraft_hand_N": 1.706108784996228,
+    "ende_thumb1_grad": -42.03857267455211,
+    "ende_xy_verschub_mm": 17.099004869423666,
+    "ende_kipp_grad": 0.04747051180993607,
+    "ende_kontakte_hand": 1,
     "ende_kontakte_tisch": 4,
-    "ende_tischkraft_N": 20.585818957355244,
-    "ende_dz_mm": 1.0867689198004182,
+    "ende_tischkraft_N": 19.657444711321627,
+    "ende_dz_mm": -0.05318926620556663,
     "tau_max_Nm": [
      0.0886658867526353,
      0.49,
@@ -4543,7 +4613,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": true
    }
   ],
   [
@@ -4607,7 +4678,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -4671,7 +4743,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -4735,7 +4808,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -4758,17 +4832,17 @@
     "tischkontakte_oben": 0,
     "gefallen": false,
     "offen_kontakte_max": 0,
-    "oeffnen_verschub_mm": 15.882704209517048,
-    "oeffnen_verschub_max_mm": 15.896781624395322,
-    "oeffnen_kipp_max_grad": 3.8559766010537446,
-    "ende_kraft_hand_N": 13.056232680707481,
-    "ende_thumb1_grad": -7.073607941492963,
-    "ende_xy_verschub_mm": 6.376745336048488,
-    "ende_kipp_grad": 3.851960635269237,
-    "ende_kontakte_hand": 4,
-    "ende_kontakte_tisch": 3,
-    "ende_tischkraft_N": 19.578297862169837,
-    "ende_dz_mm": 1.7465038928645704,
+    "oeffnen_verschub_mm": 3.803592079891497,
+    "oeffnen_verschub_max_mm": 3.8197175785428654,
+    "oeffnen_kipp_max_grad": 1.307782522525795,
+    "ende_kraft_hand_N": 1.2141196496758266,
+    "ende_thumb1_grad": -42.00004241160774,
+    "ende_xy_verschub_mm": 19.18293256515695,
+    "ende_kipp_grad": 0.11492939678869384,
+    "ende_kontakte_hand": 1,
+    "ende_kontakte_tisch": 4,
+    "ende_tischkraft_N": 14.246143854178294,
+    "ende_dz_mm": -0.12470085601323788,
     "tau_max_Nm": [
      0.13675121427314424,
      0.49,
@@ -4799,7 +4873,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": true
    }
   ],
   [
@@ -4822,21 +4897,21 @@
     "tischkontakte_oben": 0,
     "gefallen": false,
     "offen_kontakte_max": 0,
-    "oeffnen_verschub_mm": 12.126817109000033,
-    "oeffnen_verschub_max_mm": 12.129947626250514,
-    "oeffnen_kipp_max_grad": 3.410037791714825,
-    "ende_kraft_hand_N": 16.95048767993845,
-    "ende_thumb1_grad": -9.260216444161236,
-    "ende_xy_verschub_mm": 9.6368890808606,
-    "ende_kipp_grad": 3.4078566257447007,
-    "ende_kontakte_hand": 3,
-    "ende_kontakte_tisch": 3,
-    "ende_tischkraft_N": 20.881718267970854,
-    "ende_dz_mm": 1.5228820551770328,
+    "oeffnen_verschub_mm": 5.070015226587884,
+    "oeffnen_verschub_max_mm": 10.75794540865555,
+    "oeffnen_kipp_max_grad": 3.2347013036281784,
+    "ende_kraft_hand_N": 0.6882497120392447,
+    "ende_thumb1_grad": -42.01137206988741,
+    "ende_xy_verschub_mm": 15.946033263621997,
+    "ende_kipp_grad": 0.03205144828059582,
+    "ende_kontakte_hand": 1,
+    "ende_kontakte_tisch": 4,
+    "ende_tischkraft_N": 15.94818841983292,
+    "ende_dz_mm": -0.13706121079237743,
     "tau_max_Nm": [
      0.13675121427314424,
      0.49,
-     0.2909958100905219,
+     0.2826092726348729,
      0.49,
      0.30952209053813734,
      0.49,
@@ -4863,7 +4938,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": true
    }
   ],
   [
@@ -4927,7 +5003,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -4991,7 +5068,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -5055,7 +5133,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -5078,17 +5157,17 @@
     "tischkontakte_oben": 0,
     "gefallen": false,
     "offen_kontakte_max": 0,
-    "oeffnen_verschub_mm": 10.612888010797606,
-    "oeffnen_verschub_max_mm": 10.613793330291912,
-    "oeffnen_kipp_max_grad": 3.958391985112082,
-    "ende_kraft_hand_N": 21.011963949082627,
-    "ende_thumb1_grad": -11.608941947536394,
-    "ende_xy_verschub_mm": 12.629940185178793,
-    "ende_kipp_grad": 3.9583232706014013,
-    "ende_kontakte_hand": 3,
-    "ende_kontakte_tisch": 3,
-    "ende_tischkraft_N": 22.334149339062595,
-    "ende_dz_mm": 1.7610338407497705,
+    "oeffnen_verschub_mm": 4.131230188697667,
+    "oeffnen_verschub_max_mm": 4.196455509429131,
+    "oeffnen_kipp_max_grad": 1.193610282990421,
+    "ende_kraft_hand_N": 1.3862439914214784,
+    "ende_thumb1_grad": -42.03030377029638,
+    "ende_xy_verschub_mm": 20.56544960072172,
+    "ende_kipp_grad": 0.1272235656011105,
+    "ende_kontakte_hand": 1,
+    "ende_kontakte_tisch": 4,
+    "ende_tischkraft_N": 14.633541114676095,
+    "ende_dz_mm": -0.03928797880037305,
     "tau_max_Nm": [
      0.09876830372573005,
      0.49,
@@ -5119,7 +5198,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": true
    }
   ],
   [
@@ -5142,17 +5222,17 @@
     "tischkontakte_oben": 0,
     "gefallen": false,
     "offen_kontakte_max": 0,
-    "oeffnen_verschub_mm": 10.53452199360616,
-    "oeffnen_verschub_max_mm": 10.535074564915082,
-    "oeffnen_kipp_max_grad": 4.3942560021646395,
-    "ende_kraft_hand_N": 21.43689748432329,
-    "ende_thumb1_grad": -11.583436082115295,
-    "ende_xy_verschub_mm": 12.70464280659777,
-    "ende_kipp_grad": 4.382222574091527,
-    "ende_kontakte_hand": 3,
-    "ende_kontakte_tisch": 2,
-    "ende_tischkraft_N": 21.768391961109927,
-    "ende_dz_mm": 1.9481963480622033,
+    "oeffnen_verschub_mm": 3.420426764844888,
+    "oeffnen_verschub_max_mm": 10.372218192730347,
+    "oeffnen_kipp_max_grad": 4.376204231638286,
+    "ende_kraft_hand_N": 3.019004823317714,
+    "ende_thumb1_grad": -41.713214986606744,
+    "ende_xy_verschub_mm": 19.51597184628569,
+    "ende_kipp_grad": 0.2859200120638027,
+    "ende_kontakte_hand": 1,
+    "ende_kontakte_tisch": 4,
+    "ende_tischkraft_N": 16.712814160938674,
+    "ende_dz_mm": -0.2112629252376541,
     "tau_max_Nm": [
      0.09876830372573005,
      0.49,
@@ -5183,7 +5263,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": true
    }
   ]
  ],
@@ -5208,17 +5289,17 @@
     "tischkontakte_oben": 0,
     "gefallen": false,
     "offen_kontakte_max": 0,
-    "oeffnen_verschub_mm": 38.72149425911579,
-    "oeffnen_verschub_max_mm": 38.72627896116769,
-    "oeffnen_kipp_max_grad": 14.391162238210255,
-    "ende_kraft_hand_N": 13.083460906792792,
-    "ende_thumb1_grad": 2.262181313522479,
-    "ende_xy_verschub_mm": 14.364584272102089,
-    "ende_kipp_grad": 14.370875356555189,
-    "ende_kontakte_hand": 4,
-    "ende_kontakte_tisch": 1,
-    "ende_tischkraft_N": 10.59465141663253,
-    "ende_dz_mm": 4.179494175612031,
+    "oeffnen_verschub_mm": 9.962520696074295,
+    "oeffnen_verschub_max_mm": 36.718953275334634,
+    "oeffnen_kipp_max_grad": 13.805961718786566,
+    "ende_kraft_hand_N": 0.0,
+    "ende_thumb1_grad": -41.78750333098529,
+    "ende_xy_verschub_mm": 17.471611584147695,
+    "ende_kipp_grad": 0.02036058059630888,
+    "ende_kontakte_hand": 0,
+    "ende_kontakte_tisch": 4,
+    "ende_tischkraft_N": 4.886148780720402,
+    "ende_dz_mm": -0.10774829941362363,
     "tau_max_Nm": [
      0.1878720611277394,
      0.49,
@@ -5248,8 +5329,9 @@
     "grenze": "0,49",
     "folgt": true,
     "halten_ok": true,
-    "absetzen_ok": false,
-    "offen_frei": true
+    "absetzen_ok": true,
+    "offen_frei": true,
+    "neu_gerechnet": true
    }
   ],
   [
@@ -5272,25 +5354,25 @@
     "tischkontakte_oben": 0,
     "gefallen": false,
     "offen_kontakte_max": 0,
-    "oeffnen_verschub_mm": 39.647034018523996,
-    "oeffnen_verschub_max_mm": 39.648314493761475,
-    "oeffnen_kipp_max_grad": 11.071205997067596,
-    "ende_kraft_hand_N": 12.649989826970833,
-    "ende_thumb1_grad": 3.539231470989971,
-    "ende_xy_verschub_mm": 15.307888502669135,
-    "ende_kipp_grad": 11.044176349617683,
-    "ende_kontakte_hand": 4,
-    "ende_kontakte_tisch": 1,
-    "ende_tischkraft_N": 10.118129291015904,
-    "ende_dz_mm": 3.8115724069262003,
+    "oeffnen_verschub_mm": 11.259921987024528,
+    "oeffnen_verschub_max_mm": 11.271845391528341,
+    "oeffnen_kipp_max_grad": 1.9549409860689106,
+    "ende_kraft_hand_N": 0.0,
+    "ende_thumb1_grad": -41.78711407281805,
+    "ende_xy_verschub_mm": 20.439849921615192,
+    "ende_kipp_grad": 0.01676866815529289,
+    "ende_kontakte_hand": 0,
+    "ende_kontakte_tisch": 4,
+    "ende_tischkraft_N": 4.9012084349433955,
+    "ende_dz_mm": -0.11664657576837545,
     "tau_max_Nm": [
-     0.1764126106686707,
+     0.0786974732144366,
      0.49,
      0.3586479617866795,
      0.49,
-     0.3091037477844466,
+     0.33622704074711185,
      0.49,
-     0.2980910084789358
+     0.34602651101808807
     ],
     "grenze_Nm": [
      0.49,
@@ -5312,8 +5394,9 @@
     "grenze": "0,49",
     "folgt": true,
     "halten_ok": true,
-    "absetzen_ok": false,
-    "offen_frei": true
+    "absetzen_ok": true,
+    "offen_frei": true,
+    "neu_gerechnet": true
    }
   ],
   [
@@ -5377,7 +5460,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": true,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -5400,17 +5484,17 @@
     "tischkontakte_oben": 0,
     "gefallen": false,
     "offen_kontakte_max": 0,
-    "oeffnen_verschub_mm": 19.603389507174796,
-    "oeffnen_verschub_max_mm": 19.60437380022881,
-    "oeffnen_kipp_max_grad": 5.789977383016999,
-    "ende_kraft_hand_N": 24.49401042035408,
-    "ende_thumb1_grad": -3.6442805347504494,
-    "ende_xy_verschub_mm": 5.5538408670473,
-    "ende_kipp_grad": 5.748671104011841,
-    "ende_kontakte_hand": 4,
-    "ende_kontakte_tisch": 1,
-    "ende_tischkraft_N": 13.498863081101721,
-    "ende_dz_mm": 2.1942169933013567,
+    "oeffnen_verschub_mm": 7.591243578874083,
+    "oeffnen_verschub_max_mm": 18.66230211092796,
+    "oeffnen_kipp_max_grad": 5.474329806703568,
+    "ende_kraft_hand_N": 0.0,
+    "ende_thumb1_grad": -41.787455178823926,
+    "ende_xy_verschub_mm": 15.003116411197334,
+    "ende_kipp_grad": 0.012966372771386927,
+    "ende_kontakte_hand": 0,
+    "ende_kontakte_tisch": 4,
+    "ende_tischkraft_N": 4.904071071537322,
+    "ende_dz_mm": -0.10840422082281087,
     "tau_max_Nm": [
      0.09775737740971153,
      0.49,
@@ -5440,8 +5524,9 @@
     "grenze": "0,49",
     "folgt": true,
     "halten_ok": true,
-    "absetzen_ok": false,
-    "offen_frei": true
+    "absetzen_ok": true,
+    "offen_frei": true,
+    "neu_gerechnet": true
    }
   ],
   [
@@ -5505,7 +5590,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": true,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -5569,7 +5655,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": true,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ]
  ],
@@ -5594,19 +5681,19 @@
     "tischkontakte_oben": 0,
     "gefallen": false,
     "offen_kontakte_max": 0,
-    "oeffnen_verschub_mm": 64.5952887231864,
-    "oeffnen_verschub_max_mm": 64.62334697080468,
-    "oeffnen_kipp_max_grad": 11.48085022582338,
-    "ende_kraft_hand_N": 8.356000906880993,
-    "ende_thumb1_grad": 17.018492584831655,
-    "ende_xy_verschub_mm": 39.522468274121806,
-    "ende_kipp_grad": 11.458114807236822,
-    "ende_kontakte_hand": 5,
-    "ende_kontakte_tisch": 1,
-    "ende_tischkraft_N": 3.8643379250153194,
-    "ende_dz_mm": 3.948128247242444,
+    "oeffnen_verschub_mm": 50.68415765359615,
+    "oeffnen_verschub_max_mm": 50.68415765359615,
+    "oeffnen_kipp_max_grad": 2.73488543768173,
+    "ende_kraft_hand_N": 0.0,
+    "ende_thumb1_grad": 53.40698731024987,
+    "ende_xy_verschub_mm": 25.83527530066118,
+    "ende_kipp_grad": 0.12101333191246605,
+    "ende_kontakte_hand": 0,
+    "ende_kontakte_tisch": 3,
+    "ende_tischkraft_N": 2.6783849740538432,
+    "ende_dz_mm": 0.03514384943992255,
     "tau_max_Nm": [
-     0.1390758677749789,
+     0.08022372053409929,
      0.49,
      0.33857890308184263,
      0.49,
@@ -5634,8 +5721,9 @@
     "grenze": "0,49",
     "folgt": true,
     "halten_ok": true,
-    "absetzen_ok": false,
-    "offen_frei": true
+    "absetzen_ok": true,
+    "offen_frei": true,
+    "neu_gerechnet": true
    }
   ],
   [
@@ -5658,17 +5746,17 @@
     "tischkontakte_oben": 0,
     "gefallen": false,
     "offen_kontakte_max": 0,
-    "oeffnen_verschub_mm": 38.72149425911579,
-    "oeffnen_verschub_max_mm": 38.72627896116769,
-    "oeffnen_kipp_max_grad": 14.391162238210255,
-    "ende_kraft_hand_N": 13.083460906792792,
-    "ende_thumb1_grad": 2.262181313522479,
-    "ende_xy_verschub_mm": 14.364584272102089,
-    "ende_kipp_grad": 14.370875356555189,
-    "ende_kontakte_hand": 4,
-    "ende_kontakte_tisch": 1,
-    "ende_tischkraft_N": 10.59465141663253,
-    "ende_dz_mm": 4.179494175612031,
+    "oeffnen_verschub_mm": 9.962520696074295,
+    "oeffnen_verschub_max_mm": 36.718953275334634,
+    "oeffnen_kipp_max_grad": 13.805961718786566,
+    "ende_kraft_hand_N": 0.0,
+    "ende_thumb1_grad": -41.78750333098529,
+    "ende_xy_verschub_mm": 17.471611584147695,
+    "ende_kipp_grad": 0.02036058059630888,
+    "ende_kontakte_hand": 0,
+    "ende_kontakte_tisch": 4,
+    "ende_tischkraft_N": 4.886148780720402,
+    "ende_dz_mm": -0.10774829941362363,
     "tau_max_Nm": [
      0.1878720611277394,
      0.49,
@@ -5698,8 +5786,9 @@
     "grenze": "0,49",
     "folgt": true,
     "halten_ok": true,
-    "absetzen_ok": false,
-    "offen_frei": true
+    "absetzen_ok": true,
+    "offen_frei": true,
+    "neu_gerechnet": true
    }
   ],
   [
@@ -5722,17 +5811,17 @@
     "tischkontakte_oben": 0,
     "gefallen": false,
     "offen_kontakte_max": 0,
-    "oeffnen_verschub_mm": 15.114701228334335,
-    "oeffnen_verschub_max_mm": 15.115088848018775,
-    "oeffnen_kipp_max_grad": 3.735783653385684,
-    "ende_kraft_hand_N": 26.33876426960374,
-    "ende_thumb1_grad": -8.358487647088081,
-    "ende_xy_verschub_mm": 6.87557359384888,
-    "ende_kipp_grad": 3.735724474158718,
-    "ende_kontakte_hand": 4,
-    "ende_kontakte_tisch": 3,
-    "ende_tischkraft_N": 19.95349141316892,
-    "ende_dz_mm": 1.5462660547118645,
+    "oeffnen_verschub_mm": 8.820373016214747,
+    "oeffnen_verschub_max_mm": 13.953039953084925,
+    "oeffnen_kipp_max_grad": 2.844426289526073,
+    "ende_kraft_hand_N": 0.0,
+    "ende_thumb1_grad": -41.78745889647545,
+    "ende_xy_verschub_mm": 12.117994574586671,
+    "ende_kipp_grad": 0.01841726337863877,
+    "ende_kontakte_hand": 0,
+    "ende_kontakte_tisch": 4,
+    "ende_tischkraft_N": 7.358936042829615,
+    "ende_dz_mm": -0.10869709615768386,
     "tau_max_Nm": [
      0.09053082873174646,
      0.49,
@@ -5762,8 +5851,9 @@
     "grenze": "0,49",
     "folgt": true,
     "halten_ok": true,
-    "absetzen_ok": false,
-    "offen_frei": true
+    "absetzen_ok": true,
+    "offen_frei": true,
+    "neu_gerechnet": true
    }
   ],
   [
@@ -5786,17 +5876,17 @@
     "tischkontakte_oben": 0,
     "gefallen": false,
     "offen_kontakte_max": 0,
-    "oeffnen_verschub_mm": 9.073047405118855,
-    "oeffnen_verschub_max_mm": 9.082262149266416,
-    "oeffnen_kipp_max_grad": 3.002065687674863,
-    "ende_kraft_hand_N": 25.011558513073563,
-    "ende_thumb1_grad": -12.201233371490723,
-    "ende_xy_verschub_mm": 10.488582529130426,
-    "ende_kipp_grad": 2.9922875016978088,
-    "ende_kontakte_hand": 4,
-    "ende_kontakte_tisch": 3,
-    "ende_tischkraft_N": 21.810635972401833,
-    "ende_dz_mm": 1.266376156641158,
+    "oeffnen_verschub_mm": 4.259656284208138,
+    "oeffnen_verschub_max_mm": 8.121177784576567,
+    "oeffnen_kipp_max_grad": 2.9091891607989626,
+    "ende_kraft_hand_N": 1.2229416946701872,
+    "ende_thumb1_grad": -42.022795663469026,
+    "ende_xy_verschub_mm": 14.651580260849379,
+    "ende_kipp_grad": 0.1463940184039767,
+    "ende_kontakte_hand": 1,
+    "ende_kontakte_tisch": 4,
+    "ende_tischkraft_N": 12.032380147983154,
+    "ende_dz_mm": -0.0556271730082214,
     "tau_max_Nm": [
      0.11470520958394834,
      0.49,
@@ -5827,7 +5917,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": true
    }
   ],
   [
@@ -5850,19 +5941,19 @@
     "tischkontakte_oben": 0,
     "gefallen": false,
     "offen_kontakte_max": 0,
-    "oeffnen_verschub_mm": 31.422697408469922,
-    "oeffnen_verschub_max_mm": 31.435712759533676,
-    "oeffnen_kipp_max_grad": 9.499070093654659,
-    "ende_kraft_hand_N": 12.154357558571792,
-    "ende_thumb1_grad": 4.480713668219702,
-    "ende_xy_verschub_mm": 15.264498359373682,
-    "ende_kipp_grad": 9.429954475811595,
-    "ende_kontakte_hand": 5,
-    "ende_kontakte_tisch": 1,
-    "ende_tischkraft_N": 17.911592910798188,
-    "ende_dz_mm": 3.560052327279739,
+    "oeffnen_verschub_mm": 5.400013463193626,
+    "oeffnen_verschub_max_mm": 13.063190845931182,
+    "oeffnen_kipp_max_grad": 3.9913222836449886,
+    "ende_kraft_hand_N": 0.0,
+    "ende_thumb1_grad": -41.787459014717925,
+    "ende_xy_verschub_mm": 12.97069088095467,
+    "ende_kipp_grad": 0.01890887124648089,
+    "ende_kontakte_hand": 0,
+    "ende_kontakte_tisch": 4,
+    "ende_tischkraft_N": 12.261614086589882,
+    "ende_dz_mm": -0.10882930025324367,
     "tau_max_Nm": [
-     0.1846723087989357,
+     0.08782882406172518,
      0.49,
      0.4037298880970875,
      0.49,
@@ -5890,8 +5981,9 @@
     "grenze": "0,49",
     "folgt": true,
     "halten_ok": true,
-    "absetzen_ok": false,
-    "offen_frei": true
+    "absetzen_ok": true,
+    "offen_frei": true,
+    "neu_gerechnet": true
    }
   ],
   [
@@ -5914,17 +6006,17 @@
     "tischkontakte_oben": 0,
     "gefallen": false,
     "offen_kontakte_max": 0,
-    "oeffnen_verschub_mm": 4.985994720025967,
-    "oeffnen_verschub_max_mm": 4.986760897696036,
-    "oeffnen_kipp_max_grad": 1.8318397056588733,
-    "ende_kraft_hand_N": 23.739549336886625,
-    "ende_thumb1_grad": -15.663790890436385,
-    "ende_xy_verschub_mm": 13.828269548441366,
-    "ende_kipp_grad": 1.8303926950041742,
-    "ende_kontakte_hand": 4,
+    "oeffnen_verschub_mm": 3.2826193039307143,
+    "oeffnen_verschub_max_mm": 4.5377300431685645,
+    "oeffnen_kipp_max_grad": 1.8284686318788637,
+    "ende_kraft_hand_N": 1.6376476025384836,
+    "ende_thumb1_grad": -42.011256938494896,
+    "ende_xy_verschub_mm": 15.789125276494165,
+    "ende_kipp_grad": 0.1405534554410538,
+    "ende_kontakte_hand": 1,
     "ende_kontakte_tisch": 4,
-    "ende_tischkraft_N": 24.201049748170988,
-    "ende_dz_mm": 0.7618115329912634,
+    "ende_tischkraft_N": 16.723204948236457,
+    "ende_dz_mm": -0.14982108314420817,
     "tau_max_Nm": [
      0.08555502858780022,
      0.49,
@@ -5955,7 +6047,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": true
    }
   ],
   [
@@ -5978,17 +6071,17 @@
     "tischkontakte_oben": 0,
     "gefallen": false,
     "offen_kontakte_max": 0,
-    "oeffnen_verschub_mm": 4.728668290132477,
+    "oeffnen_verschub_mm": 3.3638427530928428,
     "oeffnen_verschub_max_mm": 4.824729475524036,
-    "oeffnen_kipp_max_grad": 1.6828566247250507,
-    "ende_kraft_hand_N": 21.87522038355857,
-    "ende_thumb1_grad": -16.418275937483237,
-    "ende_xy_verschub_mm": 14.394603803390336,
-    "ende_kipp_grad": 1.6738756660243252,
-    "ende_kontakte_hand": 4,
+    "oeffnen_kipp_max_grad": 1.6827611615837852,
+    "ende_kraft_hand_N": 3.0366951283909582,
+    "ende_thumb1_grad": -41.89712805773247,
+    "ende_xy_verschub_mm": 15.891383240983288,
+    "ende_kipp_grad": 0.11886499356084405,
+    "ende_kontakte_hand": 2,
     "ende_kontakte_tisch": 4,
-    "ende_tischkraft_N": 26.33184937335427,
-    "ende_dz_mm": 0.6885426744843715,
+    "ende_tischkraft_N": 16.70688305161477,
+    "ende_dz_mm": -0.004667529071356036,
     "tau_max_Nm": [
      0.09259765007768683,
      0.49,
@@ -6019,7 +6112,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": true
    }
   ],
   [
@@ -6042,17 +6136,17 @@
     "tischkontakte_oben": 0,
     "gefallen": false,
     "offen_kontakte_max": 0,
-    "oeffnen_verschub_mm": 14.035377819617937,
-    "oeffnen_verschub_max_mm": 14.041493717334209,
-    "oeffnen_kipp_max_grad": 4.641513017932775,
-    "ende_kraft_hand_N": 13.698617944100011,
-    "ende_thumb1_grad": -9.69842534200591,
-    "ende_xy_verschub_mm": 7.361670689557462,
-    "ende_kipp_grad": 4.635126542390218,
-    "ende_kontakte_hand": 2,
-    "ende_kontakte_tisch": 3,
-    "ende_tischkraft_N": 25.19456849096987,
-    "ende_dz_mm": 2.100574539502298,
+    "oeffnen_verschub_mm": 3.6990449212487215,
+    "oeffnen_verschub_max_mm": 12.675625881021563,
+    "oeffnen_kipp_max_grad": 4.516645652063605,
+    "ende_kraft_hand_N": 2.593566950645045,
+    "ende_thumb1_grad": -41.72668183265227,
+    "ende_xy_verschub_mm": 16.436001927557594,
+    "ende_kipp_grad": 0.16257409848367063,
+    "ende_kontakte_hand": 1,
+    "ende_kontakte_tisch": 4,
+    "ende_tischkraft_N": 19.679369893905466,
+    "ende_dz_mm": -0.1782213608786387,
     "tau_max_Nm": [
      0.09959610805651312,
      0.49,
@@ -6083,7 +6177,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": true
    }
   ],
   [
@@ -6106,17 +6201,17 @@
     "tischkontakte_oben": 0,
     "gefallen": true,
     "offen_kontakte_max": 0,
-    "oeffnen_verschub_mm": 10.355653225871125,
-    "oeffnen_verschub_max_mm": 10.356343616837703,
+    "oeffnen_verschub_mm": 3.045928653126693,
+    "oeffnen_verschub_max_mm": 9.931367997288366,
     "oeffnen_kipp_max_grad": 3.914910006328933,
-    "ende_kraft_hand_N": 15.795956522204651,
-    "ende_thumb1_grad": -13.348580217589195,
-    "ende_xy_verschub_mm": 10.62263948556206,
-    "ende_kipp_grad": 3.894986625609081,
-    "ende_kontakte_hand": 3,
-    "ende_kontakte_tisch": 2,
-    "ende_tischkraft_N": 27.21774851525292,
-    "ende_dz_mm": 1.7778056285666644,
+    "ende_kraft_hand_N": 2.8935332327369476,
+    "ende_thumb1_grad": -41.67007882478515,
+    "ende_xy_verschub_mm": 17.257551365311258,
+    "ende_kipp_grad": 0.17904425852790154,
+    "ende_kontakte_hand": 1,
+    "ende_kontakte_tisch": 4,
+    "ende_tischkraft_N": 22.487807225499186,
+    "ende_dz_mm": -0.17065694943008136,
     "tau_max_Nm": [
      0.1319447392722628,
      0.49,
@@ -6147,7 +6242,8 @@
     "folgt": false,
     "halten_ok": false,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": true
    }
   ],
   [
@@ -6170,16 +6266,16 @@
     "tischkontakte_oben": 4,
     "gefallen": true,
     "offen_kontakte_max": 0,
-    "oeffnen_verschub_mm": 158.78297916206657,
-    "oeffnen_verschub_max_mm": 158.81270906112502,
+    "oeffnen_verschub_mm": 158.78297916206665,
+    "oeffnen_verschub_max_mm": 158.81270906112508,
     "oeffnen_kipp_max_grad": 92.659042911652,
     "ende_kraft_hand_N": 0.0,
-    "ende_thumb1_grad": 28.65394857123474,
-    "ende_xy_verschub_mm": 162.4390644045131,
-    "ende_kipp_grad": 90.00000000000003,
+    "ende_thumb1_grad": 60.17118489301374,
+    "ende_xy_verschub_mm": 162.43906440451315,
+    "ende_kipp_grad": 90.00000000000001,
     "ende_kontakte_hand": 0,
     "ende_kontakte_tisch": 2,
-    "ende_tischkraft_N": 24.52500000017111,
+    "ende_tischkraft_N": 24.525000000170813,
     "ende_dz_mm": -90.20723220493288,
     "tau_max_Nm": [
      0.49,
@@ -6211,7 +6307,8 @@
     "folgt": false,
     "halten_ok": false,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": true
    }
   ],
   [
@@ -6234,16 +6331,16 @@
     "tischkontakte_oben": 4,
     "gefallen": true,
     "offen_kontakte_max": 0,
-    "oeffnen_verschub_mm": 155.8003923690884,
-    "oeffnen_verschub_max_mm": 155.81240751367375,
+    "oeffnen_verschub_mm": 155.80039236908846,
+    "oeffnen_verschub_max_mm": 155.8124075136738,
     "oeffnen_kipp_max_grad": 93.38315379494667,
     "ende_kraft_hand_N": 0.0,
-    "ende_thumb1_grad": 28.653948571234743,
-    "ende_xy_verschub_mm": 156.25623158002023,
-    "ende_kipp_grad": 89.99999999999996,
+    "ende_thumb1_grad": 60.17118489301374,
+    "ende_xy_verschub_mm": 156.25623158002028,
+    "ende_kipp_grad": 89.99999999999997,
     "ende_kontakte_hand": 0,
     "ende_kontakte_tisch": 2,
-    "ende_tischkraft_N": 26.977500000039917,
+    "ende_tischkraft_N": 26.977500000039964,
     "ende_dz_mm": -90.20723445610356,
     "tau_max_Nm": [
      0.49,
@@ -6275,7 +6372,8 @@
     "folgt": false,
     "halten_ok": false,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": true
    }
   ],
   [
@@ -6298,17 +6396,17 @@
     "tischkontakte_oben": 4,
     "gefallen": true,
     "offen_kontakte_max": 0,
-    "oeffnen_verschub_mm": 160.59122382011728,
-    "oeffnen_verschub_max_mm": 160.60622760083058,
+    "oeffnen_verschub_mm": 160.59122382011697,
+    "oeffnen_verschub_max_mm": 160.60622760083024,
     "oeffnen_kipp_max_grad": 93.09897352686696,
     "ende_kraft_hand_N": 0.0,
-    "ende_thumb1_grad": 28.65394857123474,
-    "ende_xy_verschub_mm": 157.9640165193002,
-    "ende_kipp_grad": 90.00000000000001,
+    "ende_thumb1_grad": 60.17118489301374,
+    "ende_xy_verschub_mm": 157.96401651929986,
+    "ende_kipp_grad": 90.0,
     "ende_kontakte_hand": 0,
     "ende_kontakte_tisch": 2,
-    "ende_tischkraft_N": 29.430000000074262,
-    "ende_dz_mm": -90.20723439527889,
+    "ende_tischkraft_N": 29.430000000074344,
+    "ende_dz_mm": -90.20723439527877,
     "tau_max_Nm": [
      0.49,
      0.49,
@@ -6339,7 +6437,8 @@
     "folgt": false,
     "halten_ok": false,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": true
    }
   ],
   [
@@ -6362,25 +6461,25 @@
     "tischkontakte_oben": 0,
     "gefallen": false,
     "offen_kontakte_max": 0,
-    "oeffnen_verschub_mm": 45.84279461903861,
-    "oeffnen_verschub_max_mm": 45.8562844345404,
-    "oeffnen_kipp_max_grad": 1.2818087454736373,
-    "ende_kraft_hand_N": 14.560084143184866,
-    "ende_thumb1_grad": 9.986364306005568,
-    "ende_xy_verschub_mm": 21.67158029963201,
-    "ende_kipp_grad": 0.8223537965856684,
-    "ende_kontakte_hand": 6,
-    "ende_kontakte_tisch": 0,
-    "ende_tischkraft_N": 0.0,
-    "ende_dz_mm": 4.433821139451122,
+    "oeffnen_verschub_mm": 14.304350727023534,
+    "oeffnen_verschub_max_mm": 15.893099785858608,
+    "oeffnen_kipp_max_grad": 7.864701086632653,
+    "ende_kraft_hand_N": 0.43924690905048003,
+    "ende_thumb1_grad": -41.89505282587917,
+    "ende_xy_verschub_mm": 10.925409529798655,
+    "ende_kipp_grad": 6.728385241041092,
+    "ende_kontakte_hand": 1,
+    "ende_kontakte_tisch": 1,
+    "ende_tischkraft_N": 2.4322930414483683,
+    "ende_dz_mm": 2.8741623452563925,
     "tau_max_Nm": [
-     0.11892516505645843,
+     0.0680234619947631,
      0.49,
-     0.3572952820343795,
+     0.32606384669962746,
      0.49,
-     0.29696257122473396,
+     0.3429582775028522,
      0.49,
-     0.30073094485322266
+     0.32040884106656126
     ],
     "grenze_Nm": [
      0.49,
@@ -6403,7 +6502,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": true
    }
   ],
   [
@@ -6426,25 +6526,25 @@
     "tischkontakte_oben": 0,
     "gefallen": false,
     "offen_kontakte_max": 0,
-    "oeffnen_verschub_mm": 39.647034018523996,
-    "oeffnen_verschub_max_mm": 39.648314493761475,
-    "oeffnen_kipp_max_grad": 11.071205997067596,
-    "ende_kraft_hand_N": 12.649989826970833,
-    "ende_thumb1_grad": 3.539231470989971,
-    "ende_xy_verschub_mm": 15.307888502669135,
-    "ende_kipp_grad": 11.044176349617683,
-    "ende_kontakte_hand": 4,
-    "ende_kontakte_tisch": 1,
-    "ende_tischkraft_N": 10.118129291015904,
-    "ende_dz_mm": 3.8115724069262003,
+    "oeffnen_verschub_mm": 11.259921987024528,
+    "oeffnen_verschub_max_mm": 11.271845391528341,
+    "oeffnen_kipp_max_grad": 1.9549409860689106,
+    "ende_kraft_hand_N": 0.0,
+    "ende_thumb1_grad": -41.78711407281805,
+    "ende_xy_verschub_mm": 20.439849921615192,
+    "ende_kipp_grad": 0.01676866815529289,
+    "ende_kontakte_hand": 0,
+    "ende_kontakte_tisch": 4,
+    "ende_tischkraft_N": 4.9012084349433955,
+    "ende_dz_mm": -0.11664657576837545,
     "tau_max_Nm": [
-     0.1764126106686707,
+     0.0786974732144366,
      0.49,
      0.3586479617866795,
      0.49,
-     0.3091037477844466,
+     0.33622704074711185,
      0.49,
-     0.2980910084789358
+     0.34602651101808807
     ],
     "grenze_Nm": [
      0.49,
@@ -6466,8 +6566,9 @@
     "grenze": "0,49",
     "folgt": true,
     "halten_ok": true,
-    "absetzen_ok": false,
-    "offen_frei": true
+    "absetzen_ok": true,
+    "offen_frei": true,
+    "neu_gerechnet": true
    }
   ],
   [
@@ -6490,25 +6591,25 @@
     "tischkontakte_oben": 0,
     "gefallen": false,
     "offen_kontakte_max": 0,
-    "oeffnen_verschub_mm": 15.438441657268617,
-    "oeffnen_verschub_max_mm": 15.440203510920332,
-    "oeffnen_kipp_max_grad": 4.021889962479363,
-    "ende_kraft_hand_N": 21.725882569305938,
-    "ende_thumb1_grad": -8.246493147320125,
-    "ende_xy_verschub_mm": 6.945466750042866,
-    "ende_kipp_grad": 4.01976646024718,
-    "ende_kontakte_hand": 3,
+    "oeffnen_verschub_mm": 8.367117436749748,
+    "oeffnen_verschub_max_mm": 9.621761813156697,
+    "oeffnen_kipp_max_grad": 9.351662382931341,
+    "ende_kraft_hand_N": 2.5684735016701365,
+    "ende_thumb1_grad": -41.964416160016974,
+    "ende_xy_verschub_mm": 12.83294681608809,
+    "ende_kipp_grad": 0.414593387376599,
+    "ende_kontakte_hand": 2,
     "ende_kontakte_tisch": 4,
-    "ende_tischkraft_N": 15.806565322376803,
-    "ende_dz_mm": 1.702737416109601,
+    "ende_tischkraft_N": 8.17097186767665,
+    "ende_dz_mm": 0.059611600703668444,
     "tau_max_Nm": [
      0.09053082873174646,
      0.49,
-     0.3675319812144479,
+     0.3403642585316634,
      0.49,
-     0.3047130327904393,
+     0.35727602341134984,
      0.49,
-     0.300562342446868
+     0.4009391580390679
     ],
     "grenze_Nm": [
      0.49,
@@ -6531,7 +6632,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": true
    }
   ],
   [
@@ -6554,25 +6656,25 @@
     "tischkontakte_oben": 0,
     "gefallen": false,
     "offen_kontakte_max": 0,
-    "oeffnen_verschub_mm": 9.752824111708891,
-    "oeffnen_verschub_max_mm": 9.756215055099064,
-    "oeffnen_kipp_max_grad": 3.1362524153243476,
-    "ende_kraft_hand_N": 24.887753545452163,
-    "ende_thumb1_grad": -11.502819371105556,
-    "ende_xy_verschub_mm": 9.922164890577886,
-    "ende_kipp_grad": 3.1140416738427086,
-    "ende_kontakte_hand": 4,
-    "ende_kontakte_tisch": 3,
-    "ende_tischkraft_N": 20.259973514153607,
-    "ende_dz_mm": 1.3284232341592705,
+    "oeffnen_verschub_mm": 7.057767926518436,
+    "oeffnen_verschub_max_mm": 8.260393854107937,
+    "oeffnen_kipp_max_grad": 7.001475552373242,
+    "ende_kraft_hand_N": 0.27950409018227923,
+    "ende_thumb1_grad": -41.834400800761216,
+    "ende_xy_verschub_mm": 12.129432705779834,
+    "ende_kipp_grad": 0.029015957496143663,
+    "ende_kontakte_hand": 1,
+    "ende_kontakte_tisch": 4,
+    "ende_tischkraft_N": 10.618800190493758,
+    "ende_dz_mm": -0.14139110051458736,
     "tau_max_Nm": [
      0.11470520958394834,
      0.49,
      0.343161558273836,
      0.49,
-     0.29928714570454756,
+     0.34507121865536594,
      0.49,
-     0.3006500207859099
+     0.4106054007899174
     ],
     "grenze_Nm": [
      0.49,
@@ -6595,7 +6697,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": true
    }
   ],
   [
@@ -6618,25 +6721,25 @@
     "tischkontakte_oben": 0,
     "gefallen": false,
     "offen_kontakte_max": 0,
-    "oeffnen_verschub_mm": 29.510950778426913,
-    "oeffnen_verschub_max_mm": 29.523810900696585,
-    "oeffnen_kipp_max_grad": 11.034470670172661,
-    "ende_kraft_hand_N": 15.157919650547948,
-    "ende_thumb1_grad": 3.5353989362932716,
-    "ende_xy_verschub_mm": 13.464653651985246,
-    "ende_kipp_grad": 11.028809001360745,
-    "ende_kontakte_hand": 4,
-    "ende_kontakte_tisch": 1,
-    "ende_tischkraft_N": 20.43197102864854,
-    "ende_dz_mm": 3.8537100785211997,
+    "oeffnen_verschub_mm": 4.143435123844277,
+    "oeffnen_verschub_max_mm": 5.498439677391801,
+    "oeffnen_kipp_max_grad": 4.137439215701121,
+    "ende_kraft_hand_N": 2.3753133203258785,
+    "ende_thumb1_grad": -41.743349561760404,
+    "ende_xy_verschub_mm": 13.914201959454498,
+    "ende_kipp_grad": 0.22962741521737212,
+    "ende_kontakte_hand": 1,
+    "ende_kontakte_tisch": 4,
+    "ende_tischkraft_N": 17.006465215607783,
+    "ende_dz_mm": -0.08470143370675753,
     "tau_max_Nm": [
-     0.18768800939716002,
+     0.08782882406172518,
      0.49,
      0.4037298880970875,
      0.49,
      0.36333204080297116,
      0.49,
-     0.34519216441318823
+     0.413079673957488
     ],
     "grenze_Nm": [
      0.49,
@@ -6659,7 +6762,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": true
    }
   ],
   [
@@ -6682,17 +6786,17 @@
     "tischkontakte_oben": 0,
     "gefallen": false,
     "offen_kontakte_max": 0,
-    "oeffnen_verschub_mm": 5.729259399318499,
-    "oeffnen_verschub_max_mm": 5.7343431171231245,
-    "oeffnen_kipp_max_grad": 1.7917013711030698,
-    "ende_kraft_hand_N": 23.674096358041076,
-    "ende_thumb1_grad": -14.81166711480039,
-    "ende_xy_verschub_mm": 13.107964466787568,
-    "ende_kipp_grad": 1.7794477291809634,
-    "ende_kontakte_hand": 4,
+    "oeffnen_verschub_mm": 3.5137712873000275,
+    "oeffnen_verschub_max_mm": 3.515478323654515,
+    "oeffnen_kipp_max_grad": 1.7902230509431865,
+    "ende_kraft_hand_N": 1.3742828847026736,
+    "ende_thumb1_grad": -41.96203792130433,
+    "ende_xy_verschub_mm": 15.584801548884446,
+    "ende_kipp_grad": 0.07672083830457106,
+    "ende_kontakte_hand": 1,
     "ende_kontakte_tisch": 4,
-    "ende_tischkraft_N": 21.980444039906917,
-    "ende_dz_mm": 0.7550233202354706,
+    "ende_tischkraft_N": 20.026524521375073,
+    "ende_dz_mm": -0.00017301487598153642,
     "tau_max_Nm": [
      0.08555502858780022,
      0.49,
@@ -6723,7 +6827,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": true
    }
   ],
   [
@@ -6746,17 +6851,17 @@
     "tischkontakte_oben": 0,
     "gefallen": false,
     "offen_kontakte_max": 0,
-    "oeffnen_verschub_mm": 5.766136582628559,
-    "oeffnen_verschub_max_mm": 5.7664016678985845,
-    "oeffnen_kipp_max_grad": 1.5646602639128828,
-    "ende_kraft_hand_N": 22.03286933914063,
-    "ende_thumb1_grad": -15.448319742846277,
-    "ende_xy_verschub_mm": 13.410078542459965,
-    "ende_kipp_grad": 1.5646335240607951,
-    "ende_kontakte_hand": 4,
+    "oeffnen_verschub_mm": 3.126464259598706,
+    "oeffnen_verschub_max_mm": 3.126464259598706,
+    "oeffnen_kipp_max_grad": 1.4631549872625131,
+    "ende_kraft_hand_N": 1.4330738544142125,
+    "ende_thumb1_grad": -42.03965889018808,
+    "ende_xy_verschub_mm": 16.833547685988204,
+    "ende_kipp_grad": 0.10992574100635968,
+    "ende_kontakte_hand": 1,
     "ende_kontakte_tisch": 4,
-    "ende_tischkraft_N": 26.039376605761788,
-    "ende_dz_mm": 0.6376550583016005,
+    "ende_tischkraft_N": 20.218414344002422,
+    "ende_dz_mm": -0.05064507603580459,
     "tau_max_Nm": [
      0.09259765007768683,
      0.49,
@@ -6787,7 +6892,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": true
    }
   ],
   [
@@ -6810,17 +6916,17 @@
     "tischkontakte_oben": 0,
     "gefallen": false,
     "offen_kontakte_max": 0,
-    "oeffnen_verschub_mm": 13.174344134611792,
-    "oeffnen_verschub_max_mm": 13.177013431295775,
-    "oeffnen_kipp_max_grad": 3.589408443330687,
-    "ende_kraft_hand_N": 14.02809760394966,
-    "ende_thumb1_grad": -10.914244593929121,
-    "ende_xy_verschub_mm": 7.966487097662225,
-    "ende_kipp_grad": 3.5724717375563184,
-    "ende_kontakte_hand": 3,
-    "ende_kontakte_tisch": 3,
-    "ende_tischkraft_N": 23.451842813538732,
-    "ende_dz_mm": 1.657079576303011,
+    "oeffnen_verschub_mm": 2.9403081578432975,
+    "oeffnen_verschub_max_mm": 3.0041587250704485,
+    "oeffnen_kipp_max_grad": 1.0054020034929683,
+    "ende_kraft_hand_N": 1.452502426989416,
+    "ende_thumb1_grad": -42.044327432466574,
+    "ende_xy_verschub_mm": 19.193649807517684,
+    "ende_kipp_grad": 0.09921070092331513,
+    "ende_kontakte_hand": 1,
+    "ende_kontakte_tisch": 4,
+    "ende_tischkraft_N": 20.618141552191787,
+    "ende_dz_mm": -0.10810651913761848,
     "tau_max_Nm": [
      0.09959610805651312,
      0.49,
@@ -6851,7 +6957,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": true
    }
   ],
   [
@@ -6874,17 +6981,17 @@
     "tischkontakte_oben": 0,
     "gefallen": true,
     "offen_kontakte_max": 0,
-    "oeffnen_verschub_mm": 9.136163146667798,
-    "oeffnen_verschub_max_mm": 9.140026805976964,
-    "oeffnen_kipp_max_grad": 3.0965523210108463,
-    "ende_kraft_hand_N": 11.734491423847711,
-    "ende_thumb1_grad": -14.86174686878276,
-    "ende_xy_verschub_mm": 11.578067187757313,
-    "ende_kipp_grad": 3.046184753761743,
-    "ende_kontakte_hand": 4,
-    "ende_kontakte_tisch": 3,
-    "ende_tischkraft_N": 24.229330518789126,
-    "ende_dz_mm": 1.44484350961116,
+    "oeffnen_verschub_mm": 2.719966450263722,
+    "oeffnen_verschub_max_mm": 2.7527211306614516,
+    "oeffnen_kipp_max_grad": 0.9894421703680799,
+    "ende_kraft_hand_N": 3.1427645494626884,
+    "ende_thumb1_grad": -41.83151393260192,
+    "ende_xy_verschub_mm": 19.113557731536,
+    "ende_kipp_grad": 0.11647840217602727,
+    "ende_kontakte_hand": 2,
+    "ende_kontakte_tisch": 4,
+    "ende_tischkraft_N": 19.00764722880338,
+    "ende_dz_mm": -0.0158356600284959,
     "tau_max_Nm": [
      0.1319447392722628,
      0.49,
@@ -6915,7 +7022,8 @@
     "folgt": false,
     "halten_ok": false,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": true
    }
   ],
   [
@@ -6938,17 +7046,17 @@
     "tischkontakte_oben": 4,
     "gefallen": true,
     "offen_kontakte_max": 0,
-    "oeffnen_verschub_mm": 163.12227793675564,
-    "oeffnen_verschub_max_mm": 163.17828179471925,
-    "oeffnen_kipp_max_grad": 92.7167549029088,
-    "ende_kraft_hand_N": 0.0,
-    "ende_thumb1_grad": 28.653948571235,
-    "ende_xy_verschub_mm": 167.275133745726,
-    "ende_kipp_grad": 89.99999999999997,
-    "ende_kontakte_hand": 0,
-    "ende_kontakte_tisch": 2,
-    "ende_tischkraft_N": 24.525000000476098,
-    "ende_dz_mm": -90.20725945269226,
+    "oeffnen_verschub_mm": 10.45072788353428,
+    "oeffnen_verschub_max_mm": 12.166717064801098,
+    "oeffnen_kipp_max_grad": 13.582703956162163,
+    "ende_kraft_hand_N": 1.0574747051425468,
+    "ende_thumb1_grad": 48.45588690370369,
+    "ende_xy_verschub_mm": 11.075406538959449,
+    "ende_kipp_grad": 13.5205953193116,
+    "ende_kontakte_hand": 1,
+    "ende_kontakte_tisch": 1,
+    "ende_tischkraft_N": 25.159336565427413,
+    "ende_dz_mm": 4.344574714890359,
     "tau_max_Nm": [
      0.49,
      0.49,
@@ -6979,7 +7087,8 @@
     "folgt": false,
     "halten_ok": false,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": true
    }
   ],
   [
@@ -7002,17 +7111,17 @@
     "tischkontakte_oben": 4,
     "gefallen": true,
     "offen_kontakte_max": 0,
-    "oeffnen_verschub_mm": 161.59331699293352,
-    "oeffnen_verschub_max_mm": 161.6376175697404,
-    "oeffnen_kipp_max_grad": 92.77660456068868,
-    "ende_kraft_hand_N": 0.0,
-    "ende_thumb1_grad": 28.653948571235006,
-    "ende_xy_verschub_mm": 162.49048406447307,
-    "ende_kipp_grad": 90.00000000000001,
-    "ende_kontakte_hand": 0,
-    "ende_kontakte_tisch": 2,
-    "ende_tischkraft_N": 26.97750000026843,
-    "ende_dz_mm": -90.20723409477304,
+    "oeffnen_verschub_mm": 12.402582164798858,
+    "oeffnen_verschub_max_mm": 12.795787683676814,
+    "oeffnen_kipp_max_grad": 12.121437168506205,
+    "ende_kraft_hand_N": 1.71899717115339,
+    "ende_thumb1_grad": 58.76928992970603,
+    "ende_xy_verschub_mm": 10.804277653082877,
+    "ende_kipp_grad": 11.961760548572672,
+    "ende_kontakte_hand": 1,
+    "ende_kontakte_tisch": 1,
+    "ende_tischkraft_N": 27.859983741486392,
+    "ende_dz_mm": 4.157118505271784,
     "tau_max_Nm": [
      0.49,
      0.49,
@@ -7043,7 +7152,8 @@
     "folgt": false,
     "halten_ok": false,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": true
    }
   ],
   [
@@ -7066,17 +7176,17 @@
     "tischkontakte_oben": 4,
     "gefallen": true,
     "offen_kontakte_max": 0,
-    "oeffnen_verschub_mm": 163.4064599653652,
-    "oeffnen_verschub_max_mm": 163.44092878930772,
-    "oeffnen_kipp_max_grad": 93.14384049035894,
-    "ende_kraft_hand_N": 0.0,
-    "ende_thumb1_grad": 28.653948571235006,
-    "ende_xy_verschub_mm": 160.8201535813269,
-    "ende_kipp_grad": 90.0,
-    "ende_kontakte_hand": 0,
-    "ende_kontakte_tisch": 2,
-    "ende_tischkraft_N": 29.430000000030258,
-    "ende_dz_mm": -90.20723471761183,
+    "oeffnen_verschub_mm": 11.167077148388993,
+    "oeffnen_verschub_max_mm": 11.172632131678963,
+    "oeffnen_kipp_max_grad": 10.629833918119587,
+    "ende_kraft_hand_N": 3.331055532430299,
+    "ende_thumb1_grad": 60.07238836034448,
+    "ende_xy_verschub_mm": 9.717569641735071,
+    "ende_kipp_grad": 10.614591680600313,
+    "ende_kontakte_hand": 2,
+    "ende_kontakte_tisch": 1,
+    "ende_tischkraft_N": 31.136272132369857,
+    "ende_dz_mm": 3.9117939606549967,
     "tau_max_Nm": [
      0.49,
      0.49,
@@ -7107,7 +7217,8 @@
     "folgt": false,
     "halten_ok": false,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": true
    }
   ],
   [
@@ -7171,7 +7282,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": true,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -7235,7 +7347,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": true,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -7299,7 +7412,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -7363,7 +7477,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -7427,7 +7542,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -7491,7 +7607,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -7555,7 +7672,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -7619,7 +7737,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -7683,7 +7802,8 @@
     "folgt": false,
     "halten_ok": false,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -7747,7 +7867,8 @@
     "folgt": false,
     "halten_ok": false,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -7811,7 +7932,8 @@
     "folgt": false,
     "halten_ok": false,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -7875,7 +7997,8 @@
     "folgt": false,
     "halten_ok": false,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -7939,7 +8062,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": true,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -8003,7 +8127,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": true,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -8067,7 +8192,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": true,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -8131,7 +8257,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -8195,7 +8322,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -8259,7 +8387,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -8323,7 +8452,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -8387,7 +8517,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -8451,7 +8582,8 @@
     "folgt": false,
     "halten_ok": false,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -8515,7 +8647,8 @@
     "folgt": false,
     "halten_ok": false,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -8579,7 +8712,8 @@
     "folgt": false,
     "halten_ok": false,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -8643,7 +8777,8 @@
     "folgt": false,
     "halten_ok": false,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ]
  ],
@@ -8668,17 +8803,17 @@
     "tischkontakte_oben": 4,
     "gefallen": true,
     "offen_kontakte_max": 0,
-    "oeffnen_verschub_mm": 404.4718046710195,
-    "oeffnen_verschub_max_mm": 405.1448026821212,
+    "oeffnen_verschub_mm": 404.4718046713436,
+    "oeffnen_verschub_max_mm": 405.1448026824526,
     "oeffnen_kipp_max_grad": 90.000000047483,
     "ende_kraft_hand_N": 0.0,
-    "ende_thumb1_grad": 28.653948571234743,
-    "ende_xy_verschub_mm": 752.2901526595767,
-    "ende_kipp_grad": 90.00000000162815,
+    "ende_thumb1_grad": 60.17118489301374,
+    "ende_xy_verschub_mm": 752.2901526613947,
+    "ende_kipp_grad": 89.99999999927257,
     "ende_kontakte_hand": 0,
     "ende_kontakte_tisch": 0,
     "ende_tischkraft_N": 0.0,
-    "ende_dz_mm": -853.4302347788682,
+    "ende_dz_mm": -853.4302347788683,
     "tau_max_Nm": [
      0.49,
      0.49,
@@ -8709,7 +8844,8 @@
     "folgt": false,
     "halten_ok": false,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": true
    }
   ],
   [
@@ -8732,17 +8868,17 @@
     "tischkontakte_oben": 0,
     "gefallen": false,
     "offen_kontakte_max": 0,
-    "oeffnen_verschub_mm": 13.767566782622108,
-    "oeffnen_verschub_max_mm": 13.768443753804375,
-    "oeffnen_kipp_max_grad": 6.37744298564542,
-    "ende_kraft_hand_N": 24.829638983452156,
-    "ende_thumb1_grad": -9.08619530265667,
-    "ende_xy_verschub_mm": 7.058105395074606,
-    "ende_kipp_grad": 6.369966647849919,
-    "ende_kontakte_hand": 4,
-    "ende_kontakte_tisch": 1,
-    "ende_tischkraft_N": 24.526316720263196,
-    "ende_dz_mm": 2.590593739050129,
+    "oeffnen_verschub_mm": 2.002308156976441,
+    "oeffnen_verschub_max_mm": 12.993229470441522,
+    "oeffnen_kipp_max_grad": 6.137765877343032,
+    "ende_kraft_hand_N": 3.0208311462773847,
+    "ende_thumb1_grad": -41.59343372939175,
+    "ende_xy_verschub_mm": 17.931480416351974,
+    "ende_kipp_grad": 0.2405580435608521,
+    "ende_kontakte_hand": 1,
+    "ende_kontakte_tisch": 4,
+    "ende_tischkraft_N": 15.435930907888464,
+    "ende_dz_mm": -0.2525528576697855,
     "tau_max_Nm": [
      0.10140400052831185,
      0.49,
@@ -8773,7 +8909,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": true
    }
   ],
   [
@@ -8796,17 +8933,17 @@
     "tischkontakte_oben": 0,
     "gefallen": false,
     "offen_kontakte_max": 0,
-    "oeffnen_verschub_mm": 13.38950662880733,
-    "oeffnen_verschub_max_mm": 13.403100626856123,
-    "oeffnen_kipp_max_grad": 4.649521299474572,
-    "ende_kraft_hand_N": 12.611305849505131,
-    "ende_thumb1_grad": -9.855833039569548,
-    "ende_xy_verschub_mm": 6.088647580990834,
-    "ende_kipp_grad": 4.562336669358606,
-    "ende_kontakte_hand": 4,
-    "ende_kontakte_tisch": 3,
-    "ende_tischkraft_N": 16.428526466834505,
-    "ende_dz_mm": 2.0933399646064776,
+    "oeffnen_verschub_mm": 5.139448021953359,
+    "oeffnen_verschub_max_mm": 12.801011032272877,
+    "oeffnen_kipp_max_grad": 4.627837474903614,
+    "ende_kraft_hand_N": 3.9003757083776516,
+    "ende_thumb1_grad": -41.924574836497655,
+    "ende_xy_verschub_mm": 13.55334847699629,
+    "ende_kipp_grad": 0.04572104628464716,
+    "ende_kontakte_hand": 1,
+    "ende_kontakte_tisch": 0,
+    "ende_tischkraft_N": 0.0,
+    "ende_dz_mm": 0.0015739612776455303,
     "tau_max_Nm": [
      0.11862310726783587,
      0.49,
@@ -8837,7 +8974,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": true
    }
   ],
   [
@@ -8860,17 +8998,17 @@
     "tischkontakte_oben": 0,
     "gefallen": false,
     "offen_kontakte_max": 2,
-    "oeffnen_verschub_mm": 6.109644598938356,
-    "oeffnen_verschub_max_mm": 6.110215445157794,
-    "oeffnen_kipp_max_grad": 2.1517451916838097,
-    "ende_kraft_hand_N": 23.49391665196782,
-    "ende_thumb1_grad": -14.883551250855648,
-    "ende_xy_verschub_mm": 14.464223808531928,
-    "ende_kipp_grad": 2.132339036535336,
-    "ende_kontakte_hand": 4,
+    "oeffnen_verschub_mm": 3.0704998466706885,
+    "oeffnen_verschub_max_mm": 5.0119873649103335,
+    "oeffnen_kipp_max_grad": 2.133657824875277,
+    "ende_kraft_hand_N": 3.1109707733642296,
+    "ende_thumb1_grad": -41.72246764659044,
+    "ende_xy_verschub_mm": 19.057107541495505,
+    "ende_kipp_grad": 0.24483364447111755,
+    "ende_kontakte_hand": 1,
     "ende_kontakte_tisch": 4,
-    "ende_tischkraft_N": 24.146397179268888,
-    "ende_dz_mm": 0.9097138324110077,
+    "ende_tischkraft_N": 14.305262333901435,
+    "ende_dz_mm": -0.11063097014085699,
     "tau_max_Nm": [
      0.08849999427757416,
      0.49,
@@ -8901,7 +9039,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": false
+    "offen_frei": false,
+    "neu_gerechnet": true
    }
   ],
   [
@@ -8924,21 +9063,21 @@
     "tischkontakte_oben": 0,
     "gefallen": false,
     "offen_kontakte_max": 0,
-    "oeffnen_verschub_mm": 38.514482759980446,
-    "oeffnen_verschub_max_mm": 38.51556578232255,
-    "oeffnen_kipp_max_grad": 16.724584310869073,
-    "ende_kraft_hand_N": 23.53811792476506,
-    "ende_thumb1_grad": 1.4544805855525087,
-    "ende_xy_verschub_mm": 18.9499678373014,
-    "ende_kipp_grad": 16.660013858746844,
-    "ende_kontakte_hand": 4,
-    "ende_kontakte_tisch": 1,
-    "ende_tischkraft_N": 27.017516559176208,
-    "ende_dz_mm": 4.240228496482201,
+    "oeffnen_verschub_mm": 171.3278215722253,
+    "oeffnen_verschub_max_mm": 171.33814830087042,
+    "oeffnen_kipp_max_grad": 92.6227319522503,
+    "ende_kraft_hand_N": 0.0,
+    "ende_thumb1_grad": -41.787461289759754,
+    "ende_xy_verschub_mm": 143.17964627395475,
+    "ende_kipp_grad": 89.99999999999996,
+    "ende_kontakte_hand": 0,
+    "ende_kontakte_tisch": 2,
+    "ende_tischkraft_N": 14.715000000001496,
+    "ende_dz_mm": -90.20723491896653,
     "tau_max_Nm": [
      0.1665215728522106,
      0.49,
-     0.37197353718326887,
+     0.3686286490281683,
      0.49,
      0.32842140897386757,
      0.49,
@@ -8965,7 +9104,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": true
    }
   ],
   [
@@ -8988,16 +9128,16 @@
     "tischkontakte_oben": 2,
     "gefallen": true,
     "offen_kontakte_max": 6,
-    "oeffnen_verschub_mm": 3.4712856783838224,
-    "oeffnen_verschub_max_mm": 3.477984714707821,
-    "oeffnen_kipp_max_grad": 90.00000000000013,
+    "oeffnen_verschub_mm": 3.4712856783819506,
+    "oeffnen_verschub_max_mm": 3.4779847147059493,
+    "oeffnen_kipp_max_grad": 90.00000000000011,
     "ende_kraft_hand_N": 0.0,
-    "ende_thumb1_grad": 28.653948571234743,
-    "ende_xy_verschub_mm": 178.48519865832972,
-    "ende_kipp_grad": 90.00000000000004,
+    "ende_thumb1_grad": 60.17118489301374,
+    "ende_xy_verschub_mm": 178.48519865833066,
+    "ende_kipp_grad": 90.00000000000006,
     "ende_kontakte_hand": 0,
     "ende_kontakte_tisch": 2,
-    "ende_tischkraft_N": 14.714999999999163,
+    "ende_tischkraft_N": 14.714999999999044,
     "ende_dz_mm": -90.20723490092419,
     "tau_max_Nm": [
      0.01637875378220058,
@@ -9029,7 +9169,8 @@
     "folgt": false,
     "halten_ok": false,
     "absetzen_ok": false,
-    "offen_frei": false
+    "offen_frei": false,
+    "neu_gerechnet": true
    }
   ],
   [
@@ -9052,17 +9193,17 @@
     "tischkontakte_oben": 2,
     "gefallen": true,
     "offen_kontakte_max": 0,
-    "oeffnen_verschub_mm": 484.2387607529622,
-    "oeffnen_verschub_max_mm": 485.4667483675971,
-    "oeffnen_kipp_max_grad": 95.20677862601376,
+    "oeffnen_verschub_mm": 484.2387607520129,
+    "oeffnen_verschub_max_mm": 485.46674836665943,
+    "oeffnen_kipp_max_grad": 95.2067786259846,
     "ende_kraft_hand_N": 0.0,
-    "ende_thumb1_grad": 28.65394857123474,
-    "ende_xy_verschub_mm": 920.7053505193792,
-    "ende_kipp_grad": 89.99999999870471,
+    "ende_thumb1_grad": 60.171184893015656,
+    "ende_xy_verschub_mm": 920.7053505186802,
+    "ende_kipp_grad": 89.99999999873455,
     "ende_kontakte_hand": 0,
     "ende_kontakte_tisch": 0,
     "ende_tischkraft_N": 0.0,
-    "ende_dz_mm": -853.4292347788684,
+    "ende_dz_mm": -853.4292347788682,
     "tau_max_Nm": [
      0.09880328430295018,
      0.40050511790531595,
@@ -9093,7 +9234,8 @@
     "folgt": false,
     "halten_ok": false,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": true
    }
   ],
   [
@@ -9116,17 +9258,17 @@
     "tischkontakte_oben": 0,
     "gefallen": false,
     "offen_kontakte_max": 0,
-    "oeffnen_verschub_mm": 13.399050897994703,
-    "oeffnen_verschub_max_mm": 13.400363944181011,
-    "oeffnen_kipp_max_grad": 7.219917596196179,
-    "ende_kraft_hand_N": 23.394086241208406,
-    "ende_thumb1_grad": -10.160801327046665,
-    "ende_xy_verschub_mm": 17.843691768825117,
-    "ende_kipp_grad": 7.219901292065989,
-    "ende_kontakte_hand": 3,
-    "ende_kontakte_tisch": 1,
-    "ende_tischkraft_N": 25.402987079792158,
-    "ende_dz_mm": 2.8696092662012784,
+    "oeffnen_verschub_mm": 1.9367644010189626,
+    "oeffnen_verschub_max_mm": 12.707944121966841,
+    "oeffnen_kipp_max_grad": 7.193950203321481,
+    "ende_kraft_hand_N": 2.1830408844840377,
+    "ende_thumb1_grad": -41.67762452943543,
+    "ende_xy_verschub_mm": 30.320120345978737,
+    "ende_kipp_grad": 0.15119526786270465,
+    "ende_kontakte_hand": 1,
+    "ende_kontakte_tisch": 4,
+    "ende_tischkraft_N": 14.955212274215654,
+    "ende_dz_mm": -0.12294748312802195,
     "tau_max_Nm": [
      0.13334181640511247,
      0.49,
@@ -9157,7 +9299,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": true
    }
   ],
   [
@@ -9180,17 +9323,17 @@
     "tischkontakte_oben": 0,
     "gefallen": false,
     "offen_kontakte_max": 4,
-    "oeffnen_verschub_mm": 15.828129418246732,
-    "oeffnen_verschub_max_mm": 15.835657095525708,
-    "oeffnen_kipp_max_grad": 5.07591156226697,
-    "ende_kraft_hand_N": 15.979190624525103,
-    "ende_thumb1_grad": -6.86668727445224,
-    "ende_xy_verschub_mm": 8.63645797464475,
-    "ende_kipp_grad": 5.072275736189291,
-    "ende_kontakte_hand": 3,
-    "ende_kontakte_tisch": 2,
-    "ende_tischkraft_N": 20.531237171176688,
-    "ende_dz_mm": 2.2377290387258775,
+    "oeffnen_verschub_mm": 3.5330443783458585,
+    "oeffnen_verschub_max_mm": 12.534178928783534,
+    "oeffnen_kipp_max_grad": 4.8050129345889525,
+    "ende_kraft_hand_N": 1.370881094897096,
+    "ende_thumb1_grad": -42.03135299857176,
+    "ende_xy_verschub_mm": 5.058177150097332,
+    "ende_kipp_grad": 0.11049052436194282,
+    "ende_kontakte_hand": 1,
+    "ende_kontakte_tisch": 4,
+    "ende_tischkraft_N": 16.73460967829495,
+    "ende_dz_mm": -0.24495570429738933,
     "tau_max_Nm": [
      0.08015324769072939,
      0.49,
@@ -9221,7 +9364,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": false
+    "offen_frei": false,
+    "neu_gerechnet": true
    }
   ],
   [
@@ -9244,13 +9388,13 @@
     "tischkontakte_oben": 4,
     "gefallen": true,
     "offen_kontakte_max": 0,
-    "oeffnen_verschub_mm": 514.1530571091707,
-    "oeffnen_verschub_max_mm": 515.0085530444644,
+    "oeffnen_verschub_mm": 514.153057108984,
+    "oeffnen_verschub_max_mm": 515.0085530442776,
     "oeffnen_kipp_max_grad": 90.00000000344451,
     "ende_kraft_hand_N": 0.0,
-    "ende_thumb1_grad": 28.65394857123474,
-    "ende_xy_verschub_mm": 769.67978552074,
-    "ende_kipp_grad": 89.99999999944382,
+    "ende_thumb1_grad": 60.17118489301374,
+    "ende_xy_verschub_mm": 769.6797855207473,
+    "ende_kipp_grad": 90.0000000005699,
     "ende_kontakte_hand": 0,
     "ende_kontakte_tisch": 0,
     "ende_tischkraft_N": 0.0,
@@ -9285,7 +9429,8 @@
     "folgt": false,
     "halten_ok": false,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": true
    }
   ],
   [
@@ -9308,17 +9453,17 @@
     "tischkontakte_oben": 4,
     "gefallen": true,
     "offen_kontakte_max": 4,
-    "oeffnen_verschub_mm": 342.5002908700882,
-    "oeffnen_verschub_max_mm": 343.0701748815235,
+    "oeffnen_verschub_mm": 342.50029087034346,
+    "oeffnen_verschub_max_mm": 343.0701748817822,
     "oeffnen_kipp_max_grad": 90.00000005620367,
     "ende_kraft_hand_N": 0.0,
-    "ende_thumb1_grad": 28.653948571234743,
-    "ende_xy_verschub_mm": 674.3756259626399,
-    "ende_kipp_grad": 90.00000000184893,
+    "ende_thumb1_grad": 60.17118489301374,
+    "ende_xy_verschub_mm": 674.3756259639134,
+    "ende_kipp_grad": 89.99999999906639,
     "ende_kontakte_hand": 0,
     "ende_kontakte_tisch": 0,
     "ende_tischkraft_N": 0.0,
-    "ende_dz_mm": -853.4312347788684,
+    "ende_dz_mm": -853.4312347788683,
     "tau_max_Nm": [
      0.49,
      0.49,
@@ -9349,7 +9494,8 @@
     "folgt": false,
     "halten_ok": false,
     "absetzen_ok": false,
-    "offen_frei": false
+    "offen_frei": false,
+    "neu_gerechnet": true
    }
   ],
   [
@@ -9372,13 +9518,13 @@
     "tischkontakte_oben": 4,
     "gefallen": true,
     "offen_kontakte_max": 2,
-    "oeffnen_verschub_mm": 222.3967593585735,
-    "oeffnen_verschub_max_mm": 222.76680388329706,
+    "oeffnen_verschub_mm": 222.3967593585579,
+    "oeffnen_verschub_max_mm": 222.76680388328182,
     "oeffnen_kipp_max_grad": 90.00000000693282,
     "ende_kraft_hand_N": 0.0,
-    "ende_thumb1_grad": 28.653948571234743,
-    "ende_xy_verschub_mm": 570.908962565897,
-    "ende_kipp_grad": 89.99999999852417,
+    "ende_thumb1_grad": 60.17118489301374,
+    "ende_xy_verschub_mm": 570.9089625658562,
+    "ende_kipp_grad": 89.99999999863287,
     "ende_kontakte_hand": 0,
     "ende_kontakte_tisch": 0,
     "ende_tischkraft_N": 0.0,
@@ -9413,7 +9559,8 @@
     "folgt": false,
     "halten_ok": false,
     "absetzen_ok": false,
-    "offen_frei": false
+    "offen_frei": false,
+    "neu_gerechnet": true
    }
   ],
   [
@@ -9440,12 +9587,12 @@
     "oeffnen_verschub_max_mm": 134.41100417150838,
     "oeffnen_kipp_max_grad": 90.00000000000007,
     "ende_kraft_hand_N": 0.0,
-    "ende_thumb1_grad": 28.65394857123474,
+    "ende_thumb1_grad": 60.17118489301374,
     "ende_xy_verschub_mm": 470.9664075489811,
-    "ende_kipp_grad": 89.99999999999997,
+    "ende_kipp_grad": 89.99999999999999,
     "ende_kontakte_hand": 0,
     "ende_kontakte_tisch": 2,
-    "ende_tischkraft_N": 14.715000000032678,
+    "ende_tischkraft_N": 14.715000000032394,
     "ende_dz_mm": -90.20723664627927,
     "tau_max_Nm": [
      0.08837018500093308,
@@ -9477,7 +9624,8 @@
     "folgt": false,
     "halten_ok": false,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": true
    }
   ],
   [
@@ -9541,7 +9689,8 @@
     "folgt": false,
     "halten_ok": false,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -9605,7 +9754,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -9669,7 +9819,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -9733,7 +9884,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": false
+    "offen_frei": false,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -9797,7 +9949,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -9861,7 +10014,8 @@
     "folgt": false,
     "halten_ok": false,
     "absetzen_ok": false,
-    "offen_frei": false
+    "offen_frei": false,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -9925,7 +10079,8 @@
     "folgt": false,
     "halten_ok": false,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -9989,7 +10144,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -10053,7 +10209,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": false
+    "offen_frei": false,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -10117,7 +10274,8 @@
     "folgt": false,
     "halten_ok": false,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -10181,7 +10339,8 @@
     "folgt": false,
     "halten_ok": false,
     "absetzen_ok": false,
-    "offen_frei": false
+    "offen_frei": false,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -10245,7 +10404,8 @@
     "folgt": false,
     "halten_ok": false,
     "absetzen_ok": false,
-    "offen_frei": false
+    "offen_frei": false,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -10309,7 +10469,8 @@
     "folgt": false,
     "halten_ok": false,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ]
  ],
@@ -10334,26 +10495,26 @@
     "tischkontakte_oben": 0,
     "gefallen": false,
     "offen_kontakte_max": 0,
-    "oeffnen_verschub_mm": 4.985994720025967,
-    "oeffnen_verschub_max_mm": 171.4378214654914,
-    "oeffnen_kipp_max_grad": 89.99999999999994,
-    "ende_kraft_hand_N": 23.739549336886625,
-    "ende_thumb1_grad": -15.663790890436385,
-    "ende_xy_verschub_mm": 13.828269548441366,
-    "nach_kipp_grad": 89.99999999999993,
-    "nach_kontakte_hand": 0,
-    "nach_kontakte_tisch": 2,
-    "nach_verschub_mm": 189.80644216329577,
-    "weg_kontakte_max": 4,
-    "ende_kipp_grad": 1.8303926950041742,
-    "ende_kontakte_hand": 4,
+    "oeffnen_verschub_mm": 3.2826193039307143,
+    "oeffnen_verschub_max_mm": 4.5377300431685645,
+    "oeffnen_kipp_max_grad": 1.8284686318788637,
+    "ende_kraft_hand_N": 1.6376476025384836,
+    "ende_thumb1_grad": -42.011256938494896,
+    "ende_xy_verschub_mm": 15.789125276494165,
+    "nach_kipp_grad": 0.13373639979925195,
+    "nach_kontakte_hand": 1,
+    "nach_kontakte_tisch": 4,
+    "nach_verschub_mm": 1.1648156976050037,
+    "weg_kontakte_max": 2,
+    "ende_kipp_grad": 0.1405534554410538,
+    "ende_kontakte_hand": 1,
     "ende_kontakte_tisch": 4,
-    "ende_tischkraft_N": 24.201049748170988,
-    "ende_dz_mm": 0.7618115329912634,
+    "ende_tischkraft_N": 16.723204948236457,
+    "ende_dz_mm": -0.14982108314420817,
     "tau_max_Nm": [
-     0.1250429387769164,
+     0.08555502858780022,
      0.49,
-     0.41250564186634525,
+     0.39061919222257013,
      0.49,
      0.3709667393410816,
      0.49,
@@ -10381,7 +10542,8 @@
     "halten_ok": true,
     "absetzen_ok": false,
     "offen_frei": true,
-    "weg_ok": false
+    "weg_ok": false,
+    "neu_gerechnet": true
    }
   ],
   [
@@ -10451,7 +10613,8 @@
     "halten_ok": true,
     "absetzen_ok": false,
     "offen_frei": true,
-    "weg_ok": false
+    "weg_ok": false,
+    "neu_gerechnet": false
    }
   ]
  ]

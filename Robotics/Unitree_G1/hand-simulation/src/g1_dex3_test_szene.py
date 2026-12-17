@@ -21,6 +21,14 @@
 #      durch dieselbe Klasse Hand der Bruecke (befehl_empfangen -> steuern), nur ohne Netz.
 #      Die Simulation laeuft so schnell wie moeglich.
 #   3. --matrix: Testmatrix Stufe 2/3 ohne Fenster, Ergebnis als Tabelle und JSON.
+#   4. --fenster: wie --ohne_fenster (kein Netzverkehr), aber mit MuJoCo-Fenster.
+#      --kamera oben|seite|frei, --zeitlupe FAKTOR (0.25 = viermal langsamer als Echtzeit).
+#      Kontaktpunkte und Kontaktkraefte als Pfeile, eingeblendete Werte. Leertaste = Pause.
+#   5. --video DATEI.mp4: wie --ohne_fenster, dazu offscreen gerendertes Video (oben und
+#      Seite nebeneinander, je 960 x 540, 30 Bilder/s, H.264 ueber ffmpeg).
+#      --video_tempo FAKTOR (0.5 = halbe Geschwindigkeit).
+#   Fenster und Video lesen nur (Beobachter nach jedem Schritt); die Physik ist dieselbe.
+#   Nur die Darstellung aendert sich: Objekt halb durchsichtig, rechter Arm ausgeblendet.
 #
 # Aufruf:
 #   source ~/venv_sim/bin/activate
@@ -28,13 +36,26 @@
 #   python g1_dex3_test_szene.py                       # live
 #   python g1_dex3_test_szene.py --ohne_fenster --masse 1.5 --hub 0.2 --momentgrenze 0.49
 #   python g1_dex3_test_szene.py --matrix alle --json ergebnis.json
+#   python g1_dex3_test_szene.py --fenster --kamera oben --zeitlupe 0.25 --masse 1.5 --hub 0.2 \
+#          --momentgrenze 0.49 --objekt_x 0.115 --objekt_y -0.06 --folge daumen_zuerst \
+#          --oeffnen daumen_zuerst --wegheben 0.1
+#   python g1_dex3_test_szene.py --video ergebnisse/videos/test.mp4 --masse 1.5 --hub 0.2 ...
 
 import argparse
 import json
 import math
+import os
+import subprocess
 import sys
 import threading
 import time
+
+# Offscreen-Rendern fuer --video: EGL ueber die GPU, ohne Bildschirm. Muss vor dem
+# ersten Import von mujoco gesetzt sein. Geraet 0 angeben: ohne Angabe scheitert die
+# Geraeteauswahl auf diesem Rechner (gemessen 17.12.2026).
+if "--video" in sys.argv:
+    os.environ.setdefault("MUJOCO_GL", "egl")
+    os.environ.setdefault("MUJOCO_EGL_DEVICE_ID", "0")
 
 import numpy as np
 
@@ -73,10 +94,12 @@ def mode_byte(motor_nr, timeout):
     return (motor_nr & 0x0F) | ((1 & 0x07) << 4) | ((1 if timeout else 0) << 7)
 
 
-def befehl_fuellen(cmd, ziel, kp, kd, stop, daumen_kraftlos=False):
+def befehl_fuellen(cmd, ziel, kp, kd, stop, daumen_kraftlos):
     """HandCmd_ fuellen: ziel = 7 Sollwinkel; stop = timeout-Bit, kp = kd = 0.
     daumen_kraftlos: thumb_0/1/2 mit kp = kd = 0 und tau = 0, OHNE timeout-Bit
-    (die Bruecke rechnet dann Moment 0); index und middle wie befohlen."""
+    (die Bruecke rechnet dann Moment 0); index und middle wie befohlen.
+    daumen_kraftlos hat bewusst keinen Standardwert: Bis 17.12.2026 fehlte es im Lauf
+    ohne Fenster, dort war die Oeffnung "daumen_kraftlos" daher wirkungslos."""
     for i in range(N):
         c = cmd.motor_cmd[i]
         los = stop or (daumen_kraftlos and i in DAUMEN)
@@ -170,7 +193,7 @@ def live(args):
     except KeyboardInterrupt:
         pass
     finally:
-        befehl_fuellen(cmd, [0.0] * N, 0.0, 0.0, True)
+        befehl_fuellen(cmd, [0.0] * N, 0.0, 0.0, True, False)
         pub.Write(cmd)
         time.sleep(0.2)
         with zustand_lock:
@@ -193,8 +216,10 @@ _dds_bereit = False
 def lauf_ohne_fenster(masse=0.5, reibung=0.6, folge="gestuft", grenze=None, hub=0.0,
                       kp=2.0, kd=0.1, pause=1.0, hubzeit=2.0, haltezeit=5.0, schliesszeit=2.0,
                       verlauf=False, objekt_x=0.118, objekt_y=-0.054, oeffnen="gleichzeitig",
-                      oeffnen_pause=1.0, wegheben=0.0):
-    """Ein Ablauf UC-01 ohne Fenster. Gibt ein dict mit Messwerten zurueck."""
+                      oeffnen_pause=1.0, wegheben=0.0, beobachter=None):
+    """Ein Ablauf UC-01 ohne Fenster. Gibt ein dict mit Messwerten zurueck.
+    beobachter: Objekt mit start(sz, hand, sargs), schritt(data, a) und ende(); es darf nur
+    lesen (Fenster, Video). schritt() gibt False zurueck, wenn der Lauf abgebrochen wird."""
     global _dds_bereit
     if not _dds_bereit:
         ChannelFactoryInitialize(DOMAIN_OHNE_FENSTER, "lo")
@@ -228,12 +253,15 @@ def lauf_ohne_fenster(masse=0.5, reibung=0.6, folge="gestuft", grenze=None, hub=
     j1 = szene.mujoco.mj_name2id(model, szene.mujoco.mjtObj.mjOBJ_JOINT, "left_hand_thumb_1_joint")
     q1_adr = int(model.jnt_qposadr[j1])
 
+    abgebrochen = False
+    if beobachter is not None:
+        beobachter.start(sz, hand, sargs)
     while True:
         if data.time >= naechster_befehl - 1e-9:
             a = ablauf(data.time, sargs)
             if a.ende:
                 break
-            befehl_fuellen(cmd, q_soll(a), kp, kd, False)
+            befehl_fuellen(cmd, q_soll(a), kp, kd, False, a.daumen_kraftlos)
             hand.befehl_empfangen(cmd)
             naechster_befehl += TAKT
         hand.steuern(data)
@@ -247,11 +275,222 @@ def lauf_ohne_fenster(masse=0.5, reibung=0.6, folge="gestuft", grenze=None, hub=
             m = szene.messen(sz)
             m.q_thumb1 = float(data.qpos[q1_adr])
             proben.append((data.time, a.phase, m, a.hub))
+        if beobachter is not None and beobachter.schritt(data, a) is False:
+            abgebrochen = True
+            break
 
+    if beobachter is not None:
+        beobachter.ende()
+    if abgebrochen:
+        return None
     r = auswerten(proben, sz, masse, hub, tau_max, hand, z0, start_xy, verlauf)
     r["abstand_start_mm"] = float(abstand * 1000)
     r.update(objekt_x=objekt_x, objekt_y=objekt_y, oeffnen=oeffnen, wegheben_m=wegheben)
     return r
+
+
+# ---------------------------------------------------------------------------
+# Darstellung: Fenster (--fenster) und Video (--video). Beide lesen nur.
+# ---------------------------------------------------------------------------
+
+PHASE_ANZEIGE = {
+    "Offen": "Offen", "Schliessen": "Schliessen", "Finger": "Schliessen", "Pause": "Schliessen",
+    "Daumen": "Schliessen", "Anziehen": "Schliessen", "Heben": "Heben", "Oben": "Halten",
+    "Halten": "Halten", "Senken": "Absetzen", "Absetzen": "Absetzen", "Oeffnen": "Oeffnen",
+    "OeffnenDaumen": "Oeffnen", "OeffnenFinger": "Oeffnen", "OeffnenPause": "Oeffnen",
+    "DaumenKraftlos": "Oeffnen", "Ruhe": "Ruhe", "Weg": "Wegheben", "Nachher": "Wegheben",
+}
+
+
+def darstellung_einrichten(sz):
+    """Nur Darstellung, keine Physik: Objekt halb durchsichtig, rechter Arm unsichtbar
+    (sonst verdeckt er die Seitenansicht), Kontaktpfeile gut sichtbar skaliert."""
+    mj = szene.mujoco
+    m = sz.model
+    m.geom_rgba[sz.og, 3] = 0.45
+    for g in range(m.ngeom):
+        b = mj.mj_id2name(m, mj.mjtObj.mjOBJ_BODY, int(m.geom_bodyid[g])) or ""
+        if b.startswith("right_"):
+            m.geom_rgba[g, 3] = 0.0
+    # Pfeillaenge = Kraft * map.force / meanmass, hier 2 cm je N (je Kontakt 2-5 N);
+    # kleiner verschwinden die Pfeile in den Fingern. Pfeile rot, gegen den tuerkisen Zylinder.
+    m.vis.map.force = 0.02 * m.stat.meanmass
+    m.vis.rgba.contactforce[:] = [0.95, 0.15, 0.1, 1.0]
+    m.vis.scale.forcewidth = 0.06
+    m.vis.scale.contactwidth = 0.08
+    m.vis.scale.contactheight = 0.02
+    m.vis.global_.offwidth = max(m.vis.global_.offwidth, 1920)
+    m.vis.global_.offheight = max(m.vis.global_.offheight, 1080)
+
+
+def optionen_kontakte(opt):
+    mj = szene.mujoco
+    opt.flags[mj.mjtVisFlag.mjVIS_CONTACTPOINT] = 1
+    opt.flags[mj.mjtVisFlag.mjVIS_CONTACTFORCE] = 1
+    opt.flags[mj.mjtVisFlag.mjVIS_TRANSPARENT] = 0
+
+
+def kamera_setzen(cam, art, sz, hub):
+    """oben: senkrecht von oben auf Hand und Zylinder; seite: von der Palmseite (-y) auf
+    Daumen und Zylinder. Beide folgen dem Hub in z."""
+    o, h = sz.obj_mitte, sz.hand_pos
+    if art == "oben":
+        cam.lookat[:] = [(o[0] + h[0] + 0.08) / 2 + 0.01, (o[1] + h[1]) / 2 - 0.01, o[2] + hub]
+        cam.distance = 0.42
+        cam.azimuth = 0.0
+        cam.elevation = -90.0
+    elif art == "seite":
+        cam.lookat[:] = [o[0] - 0.03, o[1], o[2] + hub]
+        cam.distance = 0.48
+        cam.azimuth = 90.0
+        cam.elevation = -8.0
+
+
+def anzeige_werte(sz, hand, sargs, data, a, mit_daumen=False):
+    """Zwei Spalten (Bezeichnungen, Werte) fuer die Einblendung."""
+    m = szene.messen(sz)
+    grenze = "Modell" if sargs.momentgrenze is None else f"{sargs.momentgrenze:g} Nm"
+    links = ["Zeit", "Phase", "Masse", "mu", "Momentgrenze", "Summe Fn", "Kippung", "Kontakte Hand"]
+    rechts = [f"{data.time:5.2f} s", PHASE_ANZEIGE.get(a.phase, a.phase), f"{sargs.masse:g} kg",
+              f"{sargs.reibung:g}", grenze, f"{m.kraft_hand:5.1f} N", f"{m.kipp:4.1f} Grad",
+              f"{m.n_hand}"]
+    if mit_daumen:
+        i = 1   # thumb_1
+        links += ["thumb_1 Winkel", "thumb_1 Moment"]
+        rechts += [f"{math.degrees(data.qpos[hand.qpos_adr[i]]):6.1f} Grad",
+                   f"{data.actuator_force[hand.aktor_id[i]]:+5.2f} Nm"]
+    return "\n".join(links), "\n".join(rechts)
+
+
+class Fenster:
+    """MuJoCo-Fenster (passiv) mit Zeitlupe; zeichnet etwa 60-mal je Sekunde Wanduhr."""
+
+    def __init__(self, kamera="oben", zeitlupe=1.0):
+        self.kamera = kamera
+        self.zeitlupe = zeitlupe
+        self.pause = False
+
+    def _taste(self, code):
+        if code == 32:   # Leertaste
+            self.pause = not self.pause
+
+    def start(self, sz, hand, sargs):
+        import mujoco.viewer
+        self.sz, self.hand, self.sargs = sz, hand, sargs
+        darstellung_einrichten(sz)
+        self.viewer = mujoco.viewer.launch_passive(sz.model, sz.data, key_callback=self._taste)
+        optionen_kontakte(self.viewer.opt)
+        kamera_setzen(self.viewer.cam, self.kamera, sz, 0.0)
+        self.wand_null = time.perf_counter()
+        self.sim_null = sz.data.time
+        self.letztes_bild = 0.0
+
+    def _zeigen(self, data, a):
+        mj = szene.mujoco
+        if self.kamera != "frei":
+            kamera_setzen(self.viewer.cam, self.kamera, self.sz, a.hub)
+        links, rechts = anzeige_werte(self.sz, self.hand, self.sargs, data, a, mit_daumen=True)
+        self.viewer.set_texts((mj.mjtFont.mjFONT_NORMAL, mj.mjtGridPos.mjGRID_TOPLEFT, links, rechts))
+        self.viewer.sync()
+
+    def schritt(self, data, a):
+        if not self.viewer.is_running():
+            return False
+        while self.pause and self.viewer.is_running():
+            self._zeigen(data, a)
+            time.sleep(0.03)
+            self.wand_null = time.perf_counter()
+            self.sim_null = data.time
+        jetzt = time.perf_counter()
+        if jetzt - self.letztes_bild >= 1 / 60:
+            self._zeigen(data, a)
+            self.letztes_bild = jetzt
+        rest = self.wand_null + (data.time - self.sim_null) / self.zeitlupe - time.perf_counter()
+        if rest > 0:
+            time.sleep(rest)
+        return True
+
+    def ende(self):
+        print("Lauf fertig. Fenster schliessen zum Beenden.")
+        self.ende_offen = True
+
+    def offen_halten(self):
+        # nach dem Lauf: Endzustand stehen lassen, bis das Fenster geschlossen wird
+        while self.viewer.is_running():
+            self.viewer.sync()
+            time.sleep(0.05)
+        self.viewer.close()
+
+
+class Video:
+    """Offscreen-Video: oben und Seite nebeneinander, je B x H, Einblendung wie im Fenster
+    plus thumb_1 Winkel und Moment, Kontaktkraefte als Pfeile. Bilder per Pipe an ffmpeg
+    (libx264, yuv420p, faststart: auf Handy und Laptop abspielbar)."""
+
+    B, H, FPS = 960, 540, 30
+
+    def __init__(self, pfad, tempo=1.0):
+        self.pfad = pfad
+        self.tempo = tempo
+        self.bilder = 0
+
+    def start(self, sz, hand, sargs):
+        mj = szene.mujoco
+        self.sz, self.hand, self.sargs = sz, hand, sargs
+        darstellung_einrichten(sz)
+        m = sz.model
+        B, H = self.B, self.H
+        self.gl = mj.GLContext(2 * B, H)
+        self.gl.make_current()
+        self.con = mj.MjrContext(m, mj.mjtFontScale.mjFONTSCALE_150)
+        mj.mjr_setBuffer(mj.mjtFramebuffer.mjFB_OFFSCREEN, self.con)
+        self.scn = mj.MjvScene(m, maxgeom=20000)
+        self.opt = mj.MjvOption()
+        optionen_kontakte(self.opt)
+        self.pert = mj.MjvPerturb()
+        self.cams = {"oben": mj.MjvCamera(), "seite": mj.MjvCamera()}
+        self.rgb = np.zeros((H, 2 * B, 3), dtype=np.uint8)
+        ordner = os.path.dirname(os.path.abspath(self.pfad))
+        os.makedirs(ordner, exist_ok=True)
+        self.ff = subprocess.Popen(
+            ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24",
+             "-s", f"{2 * B}x{H}", "-r", str(self.FPS), "-i", "-",
+             "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-profile:v", "high",
+             "-pix_fmt", "yuv420p", "-movflags", "+faststart", self.pfad],
+            stdin=subprocess.PIPE)
+        self.naechstes = 0.0
+        self.takt = self.tempo / self.FPS     # Simulationszeit je Videobild
+
+    def schritt(self, data, a):
+        if data.time + 1e-9 < self.naechstes:
+            return True
+        self.naechstes += self.takt
+        mj = szene.mujoco
+        B, H = self.B, self.H
+        links, rechts = anzeige_werte(self.sz, self.hand, self.sargs, data, a, mit_daumen=True)
+        for i, art in enumerate(("oben", "seite")):
+            cam = self.cams[art]
+            kamera_setzen(cam, art, self.sz, a.hub)
+            rect = mj.MjrRect(i * B, 0, B, H)
+            mj.mjv_updateScene(self.sz.model, data, self.opt, self.pert, cam,
+                               mj.mjtCatBit.mjCAT_ALL, self.scn)
+            mj.mjr_render(rect, self.scn, self.con)
+            mj.mjr_overlay(mj.mjtFont.mjFONT_NORMAL, mj.mjtGridPos.mjGRID_TOPLEFT, rect,
+                           links, rechts, self.con)
+            mj.mjr_overlay(mj.mjtFont.mjFONT_BIG, mj.mjtGridPos.mjGRID_TOPRIGHT, rect,
+                           "Oben" if art == "oben" else "Seite", "", self.con)
+        mj.mjr_readPixels(self.rgb, None, mj.MjrRect(0, 0, 2 * B, H), self.con)
+        self.ff.stdin.write(np.flipud(self.rgb).tobytes())
+        self.bilder += 1
+        return True
+
+    def ende(self):
+        self.ff.stdin.close()
+        self.ff.wait()
+        self.con.free()
+        self.gl.free()
+        print(f"Video: {self.pfad}, {self.bilder} Bilder, {self.bilder / self.FPS:.1f} s"
+              f" (Tempo {self.tempo:g})")
 
 
 def auswerten(proben, sz, masse, hub, tau_max, hand, z0, start_xy, verlauf):
@@ -619,7 +858,7 @@ def massen_alle(ordner, teil, anzahl):
         json.dump(zeilen, fh, indent=1, ensure_ascii=False)
 
 
-def stufen_kombi(ordner, pos, folge, oeffnen):
+def stufen_kombi(ordner, pos, folge, oeffnen, dateiname="stufe3b_kombi.json"):
     """Stufen C bis F fuer eine vorgegebene Kombination (Nachrechnung mit der Kombination,
     die nach der Massenreihe ueber alle 60 Kombinationen am besten freigibt)."""
     import os
@@ -638,7 +877,7 @@ def stufen_kombi(ordner, pos, folge, oeffnen):
         for tf, r in zeilen:
             print(f"{tf} | {_txt(r)}", flush=True)
         out[name] = zeilen
-        with open(os.path.join(ordner, "stufe3b_kombi.json"), "w", encoding="utf-8") as fh:
+        with open(os.path.join(ordner, dateiname), "w", encoding="utf-8") as fh:
             json.dump({"kombination": [list(pos), folge, oeffnen], **out}, fh, indent=1, ensure_ascii=False)
 
     stufe("Stufe C", [("TF-003-02", lauf(0.5, *kb))])
@@ -667,6 +906,139 @@ def stufen_kombi(ordner, pos, folge, oeffnen):
                       ("TF-003-05 0,5 kg bisher", lauf(0.5, *BISHER, wegheben=0.10))])
 
 
+KRAFTLOS = ("daumen_kraftlos", "finger_dann_daumen_kraftlos")
+
+
+def _lauf_aus_zeile(r):
+    """Lauf mit den Bedingungen einer gespeicherten Ergebniszeile (fuer die Nachrechnung)."""
+    g = GRENZEN[r["grenze"]]
+    n = lauf_ohne_fenster(masse=r["masse"], reibung=r["mu"], folge=r["folge"], grenze=g,
+                          hub=r["hub_m"], objekt_x=r["objekt_x"], objekt_y=r["objekt_y"],
+                          oeffnen=r["oeffnen"], wegheben=r.get("wegheben_m", 0.0))
+    n.update(mu=r["mu"], folge=r["folge"], grenze=r["grenze"])
+    return bewerten(n)
+
+
+def kraftlos_nachrechnen(alt, neu, prozesse=4):
+    """Nach der Fehlerbehebung vom 17.12.2026: alle Zeilen aus alt (stufe3b.json,
+    massen_alle_*.json, stufe3b_kombi.json) mit kraftlosem Oeffnen neu rechnen, alle anderen
+    Zeilen unveraendert uebernehmen (Stichprobe von 3 Zeilen zur Bestaetigung neu gerechnet).
+    Ergebnis in neu, gleiche Dateistruktur, je Zeile Feld "neu_gerechnet"."""
+    import glob
+    from multiprocessing import Pool
+    os.makedirs(neu, exist_ok=True)
+    with open(os.path.join(alt, "stufe3b.json"), encoding="utf-8") as fh:
+        stufen = json.load(fh)
+    massen = []
+    for f in sorted(glob.glob(os.path.join(alt, "massen_alle_*.json"))):
+        with open(f, encoding="utf-8") as fh:
+            massen += json.load(fh)
+    kombi_pfad = os.path.join(alt, "stufe3b_kombi.json")
+    with open(kombi_pfad, encoding="utf-8") as fh:
+        kombi = json.load(fh)
+
+    alle_zeilen = []          # (Ort, tf, r)
+    for name, zeilen in stufen.items():
+        for tf, r in zeilen:
+            alle_zeilen.append((("stufe3b", name), tf, r))
+    for tf, r in massen:
+        alle_zeilen.append((("massen_alle", None), tf, r))
+    for name, zeilen in kombi.items():
+        if name == "kombination":
+            continue
+        for tf, r in zeilen:
+            alle_zeilen.append((("kombi", name), tf, r))
+
+    def schluessel(r):
+        return (r["masse"], r["mu"], r["objekt_x"], r["objekt_y"], r["folge"], r["oeffnen"],
+                r["hub_m"], r.get("wegheben_m", 0.0), r["grenze"])
+
+    zu_rechnen = {}
+    for _, _, r in alle_zeilen:
+        if r["oeffnen"] in KRAFTLOS:
+            zu_rechnen[schluessel(r)] = r
+    # Stichprobe ohne kraftlos: je eine Zeile aus Stufe B, Massenreihe und Stufe E
+    stich = []
+    for ort, tf, r in alle_zeilen:
+        if r["oeffnen"] not in KRAFTLOS and (ort[1] in ("Stufe B", "Stufe E") or ort[0] == "massen_alle"):
+            if not any(o == ort[0] + str(ort[1]) for o, _ in stich):
+                stich.append((ort[0] + str(ort[1]), r))
+        if len(stich) == 3:
+            break
+    print(f"Neu zu rechnen (kraftlos, verschiedene Bedingungen): {len(zu_rechnen)}; Stichprobe: {len(stich)}",
+          flush=True)
+    t0 = time.perf_counter()
+    with Pool(prozesse) as pool:
+        neu_r = pool.map(_lauf_aus_zeile, list(zu_rechnen.values()) + [r for _, r in stich])
+    print(f"Gerechnet in {time.perf_counter() - t0:.0f} s", flush=True)
+    neu_map = dict(zip(zu_rechnen.keys(), neu_r[:len(zu_rechnen)]))
+
+    # Stichprobe: jedes Feld gleich?
+    for (wo, r_alt), r_neu in zip(stich, neu_r[len(zu_rechnen):]):
+        abw = [k for k in r_alt if k != "neu_gerechnet" and r_alt.get(k) != r_neu.get(k)]
+        print(f"Stichprobe {wo}: {r_alt['masse']} kg {r_alt['folge']}/{r_alt['oeffnen']}"
+              f" mu {r_alt['mu']} -> {'alle Felder gleich' if not abw else 'ABWEICHUNG ' + str(abw)}")
+
+    def ersetzen(r):
+        if r["oeffnen"] in KRAFTLOS:
+            n = dict(neu_map[schluessel(r)])
+            n["neu_gerechnet"] = True
+            return n
+        n = dict(r)
+        n["neu_gerechnet"] = False
+        return n
+
+    stufen_neu = {name: [(tf, ersetzen(r)) for tf, r in zeilen] for name, zeilen in stufen.items()}
+    massen_neu = [(tf, ersetzen(r)) for tf, r in massen]
+    kombi_neu = {name: (wert if name == "kombination" else [(tf, ersetzen(r)) for tf, r in wert])
+                 for name, wert in kombi.items()}
+    for datei, inhalt in (("stufe3b.json", stufen_neu), ("massen_alle.json", massen_neu),
+                          ("stufe3b_kombi.json", kombi_neu)):
+        with open(os.path.join(neu, datei), "w", encoding="utf-8") as fh:
+            json.dump(inhalt, fh, indent=1, ensure_ascii=False)
+
+    # Ausgabe: alle Stufen wie bisher, Markierung neu/uebernommen
+    for name, zeilen in stufen_neu.items():
+        print(f"\n=== {name} ===")
+        for tf, r in zeilen:
+            print(f"{tf} | {'NEU' if r['neu_gerechnet'] else 'uebernommen'} | {_txt(r)}")
+    print("\n=== Massenreihe alle 60 Kombinationen (nur neu gerechnete) ===")
+    for tf, r in massen_neu:
+        if r["neu_gerechnet"]:
+            print(f"{tf} | NEU | {_txt(r)}")
+    print("\n=== Stufen C-F fuer Variante B (stufe3b_kombi.json) ===")
+    print("alle Zeilen uebernommen" if not any(r["neu_gerechnet"] for n, w in kombi_neu.items()
+                                               if n != "kombination" for _, r in w) else "enthaelt NEU")
+
+    # Rangfolge Stufe B (wie bisher) und "frei bis" ueber alle 60 Kombinationen
+    b = [r for _, r in stufen_neu["Stufe B"]]
+    kb = sorted(b, key=rang)
+    print("\nReihung Stufe B (korrigiert, Kriterium wie bisher):")
+    for i, r in enumerate(kb[:10]):
+        print(f"  {i + 1}. ({r['objekt_x']}, {r['objekt_y']}) {r['folge']}/{r['oeffnen']}  bestanden {alles_ok(r)}"
+              f"  Oeffnen-Verschub {r['oeffnen_verschub_mm']:.1f} mm  Ende {r['ende_kipp_grad']:.1f} Grad /"
+              f" {r['ende_kontakte_hand']} / {r['ende_kraft_hand_N']:.1f} N")
+    print(f"  bestanden: {sum(1 for r in b if alles_ok(r))} von {len(b)}")
+    gruppen = {}
+    for r in b + [r for _, r in massen_neu]:
+        gruppen.setdefault((r["objekt_x"], r["objekt_y"], r["folge"], r["oeffnen"]), {})[r["masse"]] = r
+    erg = []
+    for k, d in gruppen.items():
+        durch = 0.0
+        for m_ in sorted(d):
+            if d[m_]["absetzen_ok"]:
+                durch = m_
+            else:
+                break
+        erg.append((durch, max([m_ for m_ in d if d[m_]["absetzen_ok"]], default=0.0), k, d))
+    erg.sort(key=lambda e: (-e[0], -e[1]))
+    print("\nHand frei bis (durchgehend ab 0,5 kg) | hoechste freie Masse | Kombination | je Masse")
+    for durch, mx, k, d in erg:
+        print(f"  {durch:4.2f} | {mx:4.2f} | {k} | " + " ".join(
+            f"{m_}:{'F' if d[m_]['absetzen_ok'] else str(d[m_]['ende_kontakte_hand']) + '/' + format(d[m_]['ende_kraft_hand_N'], '.1f') + '/' + format(d[m_]['ende_kipp_grad'], '.0f') + 'G'}"
+            for m_ in sorted(d)))
+
+
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--domain", type=int, default=0)
@@ -675,6 +1047,16 @@ def main():
     ap.add_argument("--kd", type=float, default=0.1)
     ablauf_argumente(ap)
     ap.add_argument("--ohne_fenster", action="store_true", help="ein Lauf ohne Fenster und ohne DDS")
+    ap.add_argument("--fenster", action="store_true",
+                    help="ein Lauf wie --ohne_fenster, aber mit MuJoCo-Fenster")
+    ap.add_argument("--kamera", choices=["oben", "seite", "frei"], default="oben",
+                    help="nur --fenster: Kameraeinstellung")
+    ap.add_argument("--zeitlupe", type=float, default=1.0,
+                    help="nur --fenster: 0.25 = Simulation viermal langsamer als Echtzeit")
+    ap.add_argument("--video", default=None, metavar="DATEI.mp4",
+                    help="ein Lauf wie --ohne_fenster, dazu Video (offscreen)")
+    ap.add_argument("--video_tempo", type=float, default=1.0,
+                    help="nur --video: Wiedergabetempo, 0.5 = halbe Geschwindigkeit")
     ap.add_argument("--masse", type=float, default=0.5, help="nur --ohne_fenster")
     ap.add_argument("--reibung", type=float, default=0.6, help="nur --ohne_fenster")
     ap.add_argument("--momentgrenze", type=float, default=None, help="nur --ohne_fenster")
@@ -689,6 +1071,10 @@ def main():
                     help="Zusatz: Massen 0,5-1,25 kg fuer alle Kombinationen aus Stufe B")
     ap.add_argument("--teil", type=int, nargs=2, default=[0, 1], metavar=("I", "N"),
                     help="mit --massen_alle: Teil I von N")
+    ap.add_argument("--kraftlos_nachrechnen", nargs=2, default=None, metavar=("ALT", "NEU"),
+                    help="kraftlos-Zeilen aus ALT neu rechnen, Ergebnis nach NEU")
+    ap.add_argument("--kombi_datei", default="stufe3b_kombi.json",
+                    help="mit --stufen_kombi: Name der Ergebnisdatei")
     ap.add_argument("--stufen_kombi", default=None, metavar="ORDNER",
                     help="Stufen C-F fuer eine Kombination: --objekt_x/--objekt_y, --folge, --oeffnen")
     ap.add_argument("--matrix_absetzen", default=None, metavar="ORDNER",
@@ -699,21 +1085,42 @@ def main():
         print("Abbruch: Das Testprogramm läuft nur über 'lo'.")
         sys.exit(1)
 
-    if args.stufen_kombi:
-        stufen_kombi(args.stufen_kombi, (args.objekt_x, args.objekt_y), args.folge, args.oeffnen)
+    if args.kraftlos_nachrechnen:
+        kraftlos_nachrechnen(*args.kraftlos_nachrechnen)
+    elif args.stufen_kombi:
+        stufen_kombi(args.stufen_kombi, (args.objekt_x, args.objekt_y), args.folge, args.oeffnen,
+                     args.kombi_datei)
     elif args.massen_alle:
         massen_alle(args.massen_alle, args.teil[0], args.teil[1])
     elif args.matrix_absetzen:
         matrix_absetzen(args.matrix_absetzen)
     elif args.matrix:
         matrix(args.matrix, args.matrix_folge, args.json)
-    elif args.ohne_fenster:
-        r = bewerten(lauf_ohne_fenster(
+    elif args.ohne_fenster or args.fenster or args.video:
+        if args.fenster and args.video:
+            print("Bitte --fenster und --video getrennt aufrufen.")
+            sys.exit(1)
+        if args.zeitlupe <= 0 or args.video_tempo <= 0:
+            print("--zeitlupe und --video_tempo muessen groesser als 0 sein.")
+            sys.exit(1)
+        if args.video and not all(c.isalnum() or c in "._-" for c in os.path.basename(args.video)):
+            print("Dateiname nur mit Buchstaben, Ziffern und . _ -")
+            sys.exit(1)
+        beob = None
+        if args.fenster:
+            beob = Fenster(args.kamera, args.zeitlupe)
+        elif args.video:
+            beob = Video(args.video, args.video_tempo)
+        roh = lauf_ohne_fenster(
             masse=args.masse, reibung=args.reibung, folge=args.folge, grenze=args.momentgrenze,
             hub=args.hub, kp=args.kp, kd=args.kd, pause=args.pause, hubzeit=args.hubzeit,
             haltezeit=args.haltezeit, schliesszeit=args.schliesszeit, verlauf=args.verlauf,
             objekt_x=args.objekt_x, objekt_y=args.objekt_y, oeffnen=args.oeffnen,
-            oeffnen_pause=args.oeffnen_pause, wegheben=args.wegheben))
+            oeffnen_pause=args.oeffnen_pause, wegheben=args.wegheben, beobachter=beob)
+        if roh is None:
+            print("Lauf abgebrochen (Fenster geschlossen).")
+            return
+        r = bewerten(roh)
         verlauf = r.pop("verlauf", None)
         if verlauf:
             print("t s | Phase | rel_z mm | Kipp | Kontakte Hand | Fn N | Kontakte Tisch | Hub mm")
@@ -721,6 +1128,8 @@ def main():
                 print(" | ".join(str(x) for x in v))
         for k, v in r.items():
             print(f"  {k}: {v}")
+        if args.fenster:
+            beob.offen_halten()
     else:
         live(args)
 

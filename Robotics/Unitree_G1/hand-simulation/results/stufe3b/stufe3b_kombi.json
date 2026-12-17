@@ -69,7 +69,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": true,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ]
  ],
@@ -135,7 +136,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": true,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -199,7 +201,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": true,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -263,7 +266,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": true,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -327,7 +331,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": true,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -391,7 +396,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": true,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -455,7 +461,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -519,7 +526,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -583,7 +591,8 @@
     "folgt": false,
     "halten_ok": false,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -647,7 +656,8 @@
     "folgt": false,
     "halten_ok": false,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -711,7 +721,8 @@
     "folgt": false,
     "halten_ok": false,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -775,7 +786,8 @@
     "folgt": false,
     "halten_ok": false,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -839,7 +851,8 @@
     "folgt": false,
     "halten_ok": false,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ]
  ],
@@ -905,7 +918,8 @@
     "folgt": false,
     "halten_ok": false,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -969,7 +983,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -1033,7 +1048,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -1097,7 +1113,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -1161,7 +1178,8 @@
     "folgt": false,
     "halten_ok": false,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -1225,7 +1243,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": false
+    "offen_frei": false,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -1289,7 +1308,8 @@
     "folgt": false,
     "halten_ok": false,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -1353,7 +1373,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -1417,7 +1438,8 @@
     "folgt": true,
     "halten_ok": true,
     "absetzen_ok": false,
-    "offen_frei": false
+    "offen_frei": false,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -1481,7 +1503,8 @@
     "folgt": false,
     "halten_ok": false,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -1545,7 +1568,8 @@
     "folgt": false,
     "halten_ok": false,
     "absetzen_ok": false,
-    "offen_frei": false
+    "offen_frei": false,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -1609,7 +1633,8 @@
     "folgt": false,
     "halten_ok": false,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -1673,7 +1698,8 @@
     "folgt": false,
     "halten_ok": false,
     "absetzen_ok": false,
-    "offen_frei": true
+    "offen_frei": true,
+    "neu_gerechnet": false
    }
   ]
  ],
@@ -1745,7 +1771,8 @@
     "halten_ok": true,
     "absetzen_ok": false,
     "offen_frei": true,
-    "weg_ok": false
+    "weg_ok": false,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -1815,7 +1842,8 @@
     "halten_ok": true,
     "absetzen_ok": true,
     "offen_frei": true,
-    "weg_ok": true
+    "weg_ok": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -1885,7 +1913,8 @@
     "halten_ok": true,
     "absetzen_ok": false,
     "offen_frei": true,
-    "weg_ok": true
+    "weg_ok": true,
+    "neu_gerechnet": false
    }
   ],
   [
@@ -1955,7 +1984,8 @@
     "halten_ok": true,
     "absetzen_ok": true,
     "offen_frei": true,
-    "weg_ok": true
+    "weg_ok": true,
+    "neu_gerechnet": false
    }
   ]
  ]
