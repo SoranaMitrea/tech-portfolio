@@ -35,9 +35,9 @@ flowchart LR
 
 ## Status
 
-Of 74 test cases: 11 passed, 7 partly passed, 5 failed, 3 documented. The remaining test cases have not been executed yet.
+Of 74 test cases: 13 passed, 6 partly passed, 4 failed, 3 documented. The remaining test cases have not been executed yet.
 
-Lifting test with a cylinder: at the real hand torque of 0.49 Nm, lifting fails at about 2.0 to 2.25 kg. Setting the cylinder down and releasing it fails at 1.5 kg: the hand is free only up to 0.75 kg, or 1.25 kg with the best of 60 tested combinations of object position, closing and opening order. With the thumb torque-free during opening, the cylinder stays upright, but the thumb keeps a contact of 1 to 3 N on it. Position changes of 1 cm and a friction coefficient of 0.3 also lead to failures.
+Lifting test with a cylinder: at the real hand torque of 0.49 Nm, lifting fails at about 2.0 to 2.25 kg. Setting the cylinder down and releasing it fails at 1.5 kg with the standard opening (thumb target 0°): the hand is free only up to 0.75 kg, or 1.25 kg with the best of 60 tested combinations of object position, closing and opening order. A measurement series on the thumb shows the cause: while holding, the cylinder pushes the thumb joint to −22 to −30°, far past the open position, so opening to 0° moves the thumb against the cylinder. With the thumb target set to −40° while opening, the hand is free at 1.5 kg and 0.49 Nm in the simulation (reference position from −20°). Extra thumb torque or a higher gain does not help. Whether a real Dex3-1 allows this opening target is unknown. Position changes of 1 cm and a friction coefficient of 0.3 also lead to failures.
 
 ## Limits
 
@@ -48,8 +48,8 @@ Lifting test with a cylinder: at the real hand torque of 0.49 Nm, lifting fails 
 ## Folder content
 
 - `docs/`: the four documents (PDF)
-- `src/`: the bridge (`g1_dex3_bruecke.py`), the scene (`g1_dex3_szene.py`) and the test programs (`g1_dex3_test_szene.py`, `g1_dex3_test.py`)
-- `results/`: raw data and logs of the test series (`stufe3/`: first series, `stufe3b/`: re-test of setting the object down)
+- `src/`: the bridge (`g1_dex3_bruecke.py`), the scene (`g1_dex3_szene.py`), the test programs (`g1_dex3_test_szene.py`, `g1_dex3_test.py`) and the thumb series (`g1_dex3_stufe3c.py`)
+- `results/`: raw data and logs of the test series (`stufe3/`: first series, `stufe3b/`: re-test of setting the object down, `stufe3c/`: thumb series while opening)
 
 ## Running the code
 
