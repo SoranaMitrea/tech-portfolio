@@ -1,0 +1,8098 @@
+[
+ {
+  "masse": 1.0,
+  "hub_m": 0.2,
+  "schliessen_verschub_mm": 20.580023475524758,
+  "schliessen_kipp_grad": 7.347475115132478,
+  "schliessen_kontakte": 10,
+  "halten_absinken_mm": -1.4850787909554963,
+  "halten_kipp_max_grad": 4.54573447006533,
+  "halten_kontakte_min": 7,
+  "halten_kontakte_mittel": 9.736,
+  "halten_normalkraft_N": 34.433709275125004,
+  "halten_tischkraft_N": 0.0,
+  "halten_verschub_mm": 1.7806973919308848,
+  "absinken_gesamt_mm": -3.035059158338793,
+  "objekt_hub_mm": 205.96110450068372,
+  "tischkontakte_oben": 0,
+  "gefallen": false,
+  "offen_kontakte_max": 0,
+  "oeffnen_verschub_mm": 14.816852068217763,
+  "oeffnen_verschub_max_mm": 19.005479327224307,
+  "oeffnen_kipp_max_grad": 6.86500158271369,
+  "ende_kraft_hand_N": 0.9599889189975497,
+  "ende_thumb1_grad": -1.3220113618867526,
+  "ende_xy_verschub_mm": 13.297439443671538,
+  "ende_kipp_grad": 0.054504149054405246,
+  "ende_kontakte_hand": 2,
+  "ende_kontakte_tisch": 4,
+  "ende_tischkraft_N": 11.575674518607029,
+  "ende_dz_mm": -0.2580370103595353,
+  "tau_max_Nm": [
+   0.13891658507523819,
+   0.49,
+   0.2528544665493898,
+   0.49,
+   0.3112071018354312,
+   0.49,
+   0.31335809577499824
+  ],
+  "grenze_Nm": [
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49
+  ],
+  "tau_ok": true,
+  "abstand_start_mm": 4.667630304243093,
+  "objekt_x": 0.118,
+  "objekt_y": -0.054,
+  "oeffnen": "gleichzeitig",
+  "wegheben_m": 0.0,
+  "mu": 0.6,
+  "folge": "gestuft",
+  "grenze": "0,49",
+  "folgt": true,
+  "halten_ok": true,
+  "absetzen_ok": false,
+  "offen_frei": true,
+  "variante": "Referenz",
+  "ziel_t1_grad": 0.0,
+  "tau_t1_Nm": 0.0,
+  "kp_daumen": 2.0,
+  "ende_fn_t1_N": 0.991,
+  "ende_fn_glieder": {
+   "thumb_0": 0.0,
+   "thumb_1": 0.991,
+   "thumb_2": 0.0,
+   "index_0": 0.0,
+   "index_1": 0.0,
+   "middle_0": 0.0,
+   "middle_1": 0.0,
+   "palm": 0.0
+  },
+  "ende_abst_t1_mm": -0.06,
+  "ende_abst_offen_mm": -1.08,
+  "ende_m_t1_Nm": 0.0457,
+  "fn_phasen": {
+   "Schliessen": {
+    "thumb_0": {
+     "mittel": 0.084,
+     "max": 2.216,
+     "ende": 1.564
+    },
+    "thumb_1": {
+     "mittel": 6.756,
+     "max": 14.446,
+     "ende": 4.709
+    },
+    "thumb_2": {
+     "mittel": 2.436,
+     "max": 9.716,
+     "ende": 7.35
+    },
+    "index_0": {
+     "mittel": 0.046,
+     "max": 2.167,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 5.763,
+     "max": 9.635,
+     "ende": 8.841
+    },
+    "middle_0": {
+     "mittel": 0.098,
+     "max": 3.588,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 6.28,
+     "max": 9.732,
+     "ende": 7.897
+    },
+    "palm": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    }
+   },
+   "Halten": {
+    "thumb_0": {
+     "mittel": 6.753,
+     "max": 8.854,
+     "ende": 6.967
+    },
+    "thumb_1": {
+     "mittel": 4.148,
+     "max": 5.262,
+     "ende": 5.262
+    },
+    "thumb_2": {
+     "mittel": 7.674,
+     "max": 8.096,
+     "ende": 7.873
+    },
+    "index_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 8.057,
+     "max": 9.134,
+     "ende": 8.145
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 7.802,
+     "max": 9.158,
+     "ende": 7.86
+    },
+    "palm": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    }
+   },
+   "Absetzen": {
+    "thumb_0": {
+     "mittel": 6.996,
+     "max": 7.033,
+     "ende": 7.026
+    },
+    "thumb_1": {
+     "mittel": 5.39,
+     "max": 5.565,
+     "ende": 5.549
+    },
+    "thumb_2": {
+     "mittel": 7.883,
+     "max": 7.9,
+     "ende": 7.89
+    },
+    "index_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 8.146,
+     "max": 8.152,
+     "ende": 8.145
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 7.859,
+     "max": 7.867,
+     "ende": 7.862
+    },
+    "palm": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    }
+   },
+   "Oeffnen": {
+    "thumb_0": {
+     "mittel": 0.225,
+     "max": 7.026,
+     "ende": 0.0
+    },
+    "thumb_1": {
+     "mittel": 1.708,
+     "max": 6.945,
+     "ende": 0.96
+    },
+    "thumb_2": {
+     "mittel": 2.799,
+     "max": 10.661,
+     "ende": 0.0
+    },
+    "index_0": {
+     "mittel": 0.404,
+     "max": 4.072,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 0.936,
+     "max": 8.64,
+     "ende": 0.0
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 0.918,
+     "max": 7.977,
+     "ende": 0.0
+    },
+    "palm": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    }
+   }
+  },
+  "oeffnen_abst_t1_min_mm": -0.71,
+  "oeffnen_abst_offen_anfang_mm": -12.42,
+  "oeffnen_abst_offen_min_mm": -13.23,
+  "oeffnen_verschub_ende_mm": 14.82
+ },
+ {
+  "masse": 1.0,
+  "hub_m": 0.2,
+  "schliessen_verschub_mm": 20.580023475524758,
+  "schliessen_kipp_grad": 7.347475115132478,
+  "schliessen_kontakte": 10,
+  "halten_absinken_mm": -1.4850787909554963,
+  "halten_kipp_max_grad": 4.54573447006533,
+  "halten_kontakte_min": 7,
+  "halten_kontakte_mittel": 9.736,
+  "halten_normalkraft_N": 34.433709275125004,
+  "halten_tischkraft_N": 0.0,
+  "halten_verschub_mm": 1.7806973919308848,
+  "absinken_gesamt_mm": -3.035059158338793,
+  "objekt_hub_mm": 205.96110450068372,
+  "tischkontakte_oben": 0,
+  "gefallen": false,
+  "offen_kontakte_max": 0,
+  "oeffnen_verschub_mm": 14.728291390167795,
+  "oeffnen_verschub_max_mm": 20.40682935440176,
+  "oeffnen_kipp_max_grad": 7.77734365691328,
+  "ende_kraft_hand_N": 3.003062635230203,
+  "ende_thumb1_grad": -1.2613741311658535,
+  "ende_xy_verschub_mm": 12.893301404962582,
+  "ende_kipp_grad": 1.6169633434587252,
+  "ende_kontakte_hand": 2,
+  "ende_kontakte_tisch": 4,
+  "ende_tischkraft_N": 7.429666380283245,
+  "ende_dz_mm": 0.6874187727057279,
+  "tau_max_Nm": [
+   0.13891658507523819,
+   0.49,
+   0.48766935582115073,
+   0.49,
+   0.3112071018354312,
+   0.49,
+   0.31335809577499824
+  ],
+  "grenze_Nm": [
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49
+  ],
+  "tau_ok": true,
+  "abstand_start_mm": 4.667630304243093,
+  "objekt_x": 0.118,
+  "objekt_y": -0.054,
+  "oeffnen": "gleichzeitig",
+  "wegheben_m": 0.0,
+  "mu": 0.6,
+  "folge": "gestuft",
+  "grenze": "0,49",
+  "folgt": true,
+  "halten_ok": true,
+  "absetzen_ok": false,
+  "offen_frei": true,
+  "variante": "Referenz",
+  "ziel_t1_grad": 0.0,
+  "tau_t1_Nm": 0.0,
+  "kp_daumen": 5.0,
+  "ende_fn_t1_N": 1.964,
+  "ende_fn_glieder": {
+   "thumb_0": 0.0,
+   "thumb_1": 1.964,
+   "thumb_2": 0.0,
+   "index_0": 0.0,
+   "index_1": 0.0,
+   "middle_0": 0.0,
+   "middle_1": 0.0,
+   "palm": 0.0
+  },
+  "ende_abst_t1_mm": -0.18,
+  "ende_abst_offen_mm": -1.19,
+  "ende_m_t1_Nm": 0.1169,
+  "fn_phasen": {
+   "Schliessen": {
+    "thumb_0": {
+     "mittel": 0.084,
+     "max": 2.216,
+     "ende": 1.564
+    },
+    "thumb_1": {
+     "mittel": 6.756,
+     "max": 14.446,
+     "ende": 4.709
+    },
+    "thumb_2": {
+     "mittel": 2.436,
+     "max": 9.716,
+     "ende": 7.35
+    },
+    "index_0": {
+     "mittel": 0.046,
+     "max": 2.167,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 5.763,
+     "max": 9.635,
+     "ende": 8.841
+    },
+    "middle_0": {
+     "mittel": 0.098,
+     "max": 3.588,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 6.28,
+     "max": 9.732,
+     "ende": 7.897
+    },
+    "palm": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    }
+   },
+   "Halten": {
+    "thumb_0": {
+     "mittel": 6.753,
+     "max": 8.854,
+     "ende": 6.967
+    },
+    "thumb_1": {
+     "mittel": 4.148,
+     "max": 5.262,
+     "ende": 5.262
+    },
+    "thumb_2": {
+     "mittel": 7.674,
+     "max": 8.096,
+     "ende": 7.873
+    },
+    "index_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 8.057,
+     "max": 9.134,
+     "ende": 8.145
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 7.802,
+     "max": 9.158,
+     "ende": 7.86
+    },
+    "palm": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    }
+   },
+   "Absetzen": {
+    "thumb_0": {
+     "mittel": 6.996,
+     "max": 7.033,
+     "ende": 7.026
+    },
+    "thumb_1": {
+     "mittel": 5.39,
+     "max": 5.565,
+     "ende": 5.549
+    },
+    "thumb_2": {
+     "mittel": 7.883,
+     "max": 7.9,
+     "ende": 7.89
+    },
+    "index_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 8.146,
+     "max": 8.152,
+     "ende": 8.145
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 7.859,
+     "max": 7.867,
+     "ende": 7.862
+    },
+    "palm": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    }
+   },
+   "Oeffnen": {
+    "thumb_0": {
+     "mittel": 0.349,
+     "max": 10.744,
+     "ende": 0.0
+    },
+    "thumb_1": {
+     "mittel": 1.77,
+     "max": 7.144,
+     "ende": 3.003
+    },
+    "thumb_2": {
+     "mittel": 3.289,
+     "max": 12.306,
+     "ende": 0.0
+    },
+    "index_0": {
+     "mittel": 0.551,
+     "max": 4.983,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 0.923,
+     "max": 8.88,
+     "ende": 0.0
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 0.909,
+     "max": 8.203,
+     "ende": 0.0
+    },
+    "palm": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    }
+   }
+  },
+  "oeffnen_abst_t1_min_mm": -0.81,
+  "oeffnen_abst_offen_anfang_mm": -12.42,
+  "oeffnen_abst_offen_min_mm": -13.19,
+  "oeffnen_verschub_ende_mm": 14.73
+ },
+ {
+  "masse": 1.0,
+  "hub_m": 0.2,
+  "schliessen_verschub_mm": 20.580023475524758,
+  "schliessen_kipp_grad": 7.347475115132478,
+  "schliessen_kontakte": 10,
+  "halten_absinken_mm": -1.4850787909554963,
+  "halten_kipp_max_grad": 4.54573447006533,
+  "halten_kontakte_min": 7,
+  "halten_kontakte_mittel": 9.736,
+  "halten_normalkraft_N": 34.433709275125004,
+  "halten_tischkraft_N": 0.0,
+  "halten_verschub_mm": 1.7806973919308848,
+  "absinken_gesamt_mm": -3.035059158338793,
+  "objekt_hub_mm": 205.96110450068372,
+  "tischkontakte_oben": 0,
+  "gefallen": false,
+  "offen_kontakte_max": 0,
+  "oeffnen_verschub_mm": 14.9359933891726,
+  "oeffnen_verschub_max_mm": 20.80927230367689,
+  "oeffnen_kipp_max_grad": 8.369235997077425,
+  "ende_kraft_hand_N": 2.225532067060011,
+  "ende_thumb1_grad": -0.5945529077776847,
+  "ende_xy_verschub_mm": 12.19027826456894,
+  "ende_kipp_grad": 2.017280576993475,
+  "ende_kontakte_hand": 2,
+  "ende_kontakte_tisch": 3,
+  "ende_tischkraft_N": 10.678452692410643,
+  "ende_dz_mm": 0.9637744380446289,
+  "tau_max_Nm": [
+   0.13891658507523819,
+   0.49,
+   0.49,
+   0.49,
+   0.3112071018354312,
+   0.49,
+   0.31335809577499824
+  ],
+  "grenze_Nm": [
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49
+  ],
+  "tau_ok": true,
+  "abstand_start_mm": 4.667630304243093,
+  "objekt_x": 0.118,
+  "objekt_y": -0.054,
+  "oeffnen": "gleichzeitig",
+  "wegheben_m": 0.0,
+  "mu": 0.6,
+  "folge": "gestuft",
+  "grenze": "0,49",
+  "folgt": true,
+  "halten_ok": true,
+  "absetzen_ok": false,
+  "offen_frei": true,
+  "variante": "Referenz",
+  "ziel_t1_grad": 0.0,
+  "tau_t1_Nm": 0.0,
+  "kp_daumen": 10.0,
+  "ende_fn_t1_N": 2.001,
+  "ende_fn_glieder": {
+   "thumb_0": 0.0,
+   "thumb_1": 2.001,
+   "thumb_2": 0.0,
+   "index_0": 0.0,
+   "index_1": 0.0,
+   "middle_0": 0.0,
+   "middle_1": 0.0,
+   "palm": 0.0
+  },
+  "ende_abst_t1_mm": -0.28,
+  "ende_abst_offen_mm": -0.69,
+  "ende_m_t1_Nm": 0.1001,
+  "fn_phasen": {
+   "Schliessen": {
+    "thumb_0": {
+     "mittel": 0.084,
+     "max": 2.216,
+     "ende": 1.564
+    },
+    "thumb_1": {
+     "mittel": 6.756,
+     "max": 14.446,
+     "ende": 4.709
+    },
+    "thumb_2": {
+     "mittel": 2.436,
+     "max": 9.716,
+     "ende": 7.35
+    },
+    "index_0": {
+     "mittel": 0.046,
+     "max": 2.167,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 5.763,
+     "max": 9.635,
+     "ende": 8.841
+    },
+    "middle_0": {
+     "mittel": 0.098,
+     "max": 3.588,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 6.28,
+     "max": 9.732,
+     "ende": 7.897
+    },
+    "palm": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    }
+   },
+   "Halten": {
+    "thumb_0": {
+     "mittel": 6.753,
+     "max": 8.854,
+     "ende": 6.967
+    },
+    "thumb_1": {
+     "mittel": 4.148,
+     "max": 5.262,
+     "ende": 5.262
+    },
+    "thumb_2": {
+     "mittel": 7.674,
+     "max": 8.096,
+     "ende": 7.873
+    },
+    "index_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 8.057,
+     "max": 9.134,
+     "ende": 8.145
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 7.802,
+     "max": 9.158,
+     "ende": 7.86
+    },
+    "palm": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    }
+   },
+   "Absetzen": {
+    "thumb_0": {
+     "mittel": 6.996,
+     "max": 7.033,
+     "ende": 7.026
+    },
+    "thumb_1": {
+     "mittel": 5.39,
+     "max": 5.565,
+     "ende": 5.549
+    },
+    "thumb_2": {
+     "mittel": 7.883,
+     "max": 7.9,
+     "ende": 7.89
+    },
+    "index_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 8.146,
+     "max": 8.152,
+     "ende": 8.145
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 7.859,
+     "max": 7.867,
+     "ende": 7.862
+    },
+    "palm": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    }
+   },
+   "Oeffnen": {
+    "thumb_0": {
+     "mittel": 0.402,
+     "max": 15.192,
+     "ende": 0.0
+    },
+    "thumb_1": {
+     "mittel": 1.684,
+     "max": 7.058,
+     "ende": 2.226
+    },
+    "thumb_2": {
+     "mittel": 3.418,
+     "max": 14.921,
+     "ende": 0.0
+    },
+    "index_0": {
+     "mittel": 0.588,
+     "max": 4.078,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 0.909,
+     "max": 8.556,
+     "ende": 0.0
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 0.893,
+     "max": 8.478,
+     "ende": 0.0
+    },
+    "palm": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    }
+   }
+  },
+  "oeffnen_abst_t1_min_mm": -0.72,
+  "oeffnen_abst_offen_anfang_mm": -12.42,
+  "oeffnen_abst_offen_min_mm": -13.29,
+  "oeffnen_verschub_ende_mm": 14.94
+ },
+ {
+  "masse": 1.0,
+  "hub_m": 0.2,
+  "schliessen_verschub_mm": 20.580023475524758,
+  "schliessen_kipp_grad": 7.347475115132478,
+  "schliessen_kontakte": 10,
+  "halten_absinken_mm": -1.4850787909554963,
+  "halten_kipp_max_grad": 4.54573447006533,
+  "halten_kontakte_min": 7,
+  "halten_kontakte_mittel": 9.736,
+  "halten_normalkraft_N": 34.433709275125004,
+  "halten_tischkraft_N": 0.0,
+  "halten_verschub_mm": 1.7806973919308848,
+  "absinken_gesamt_mm": -3.035059158338793,
+  "objekt_hub_mm": 205.96110450068372,
+  "tischkontakte_oben": 0,
+  "gefallen": false,
+  "offen_kontakte_max": 0,
+  "oeffnen_verschub_mm": 15.026306829113624,
+  "oeffnen_verschub_max_mm": 21.17983227160259,
+  "oeffnen_kipp_max_grad": 8.37059752059352,
+  "ende_kraft_hand_N": 3.2993674149918144,
+  "ende_thumb1_grad": -0.2944793239157591,
+  "ende_xy_verschub_mm": 12.024365647143494,
+  "ende_kipp_grad": 1.788124538883953,
+  "ende_kontakte_hand": 2,
+  "ende_kontakte_tisch": 3,
+  "ende_tischkraft_N": 10.07899987114044,
+  "ende_dz_mm": 0.8718945654156984,
+  "tau_max_Nm": [
+   0.13891658507523819,
+   0.49,
+   0.49,
+   0.49,
+   0.3112071018354312,
+   0.49,
+   0.31335809577499824
+  ],
+  "grenze_Nm": [
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49
+  ],
+  "tau_ok": true,
+  "abstand_start_mm": 4.667630304243093,
+  "objekt_x": 0.118,
+  "objekt_y": -0.054,
+  "oeffnen": "gleichzeitig",
+  "wegheben_m": 0.0,
+  "mu": 0.6,
+  "folge": "gestuft",
+  "grenze": "0,49",
+  "folgt": true,
+  "halten_ok": true,
+  "absetzen_ok": false,
+  "offen_frei": true,
+  "variante": "Referenz",
+  "ziel_t1_grad": 0.0,
+  "tau_t1_Nm": 0.0,
+  "kp_daumen": 20.0,
+  "ende_fn_t1_N": 2.2,
+  "ende_fn_glieder": {
+   "thumb_0": 0.0,
+   "thumb_1": 2.2,
+   "thumb_2": 0.0,
+   "index_0": 0.0,
+   "index_1": 0.0,
+   "middle_0": 0.0,
+   "middle_1": 0.0,
+   "palm": 0.0
+  },
+  "ende_abst_t1_mm": -0.3,
+  "ende_abst_offen_mm": -0.47,
+  "ende_m_t1_Nm": 0.0983,
+  "fn_phasen": {
+   "Schliessen": {
+    "thumb_0": {
+     "mittel": 0.084,
+     "max": 2.216,
+     "ende": 1.564
+    },
+    "thumb_1": {
+     "mittel": 6.756,
+     "max": 14.446,
+     "ende": 4.709
+    },
+    "thumb_2": {
+     "mittel": 2.436,
+     "max": 9.716,
+     "ende": 7.35
+    },
+    "index_0": {
+     "mittel": 0.046,
+     "max": 2.167,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 5.763,
+     "max": 9.635,
+     "ende": 8.841
+    },
+    "middle_0": {
+     "mittel": 0.098,
+     "max": 3.588,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 6.28,
+     "max": 9.732,
+     "ende": 7.897
+    },
+    "palm": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    }
+   },
+   "Halten": {
+    "thumb_0": {
+     "mittel": 6.753,
+     "max": 8.854,
+     "ende": 6.967
+    },
+    "thumb_1": {
+     "mittel": 4.148,
+     "max": 5.262,
+     "ende": 5.262
+    },
+    "thumb_2": {
+     "mittel": 7.674,
+     "max": 8.096,
+     "ende": 7.873
+    },
+    "index_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 8.057,
+     "max": 9.134,
+     "ende": 8.145
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 7.802,
+     "max": 9.158,
+     "ende": 7.86
+    },
+    "palm": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    }
+   },
+   "Absetzen": {
+    "thumb_0": {
+     "mittel": 6.996,
+     "max": 7.033,
+     "ende": 7.026
+    },
+    "thumb_1": {
+     "mittel": 5.39,
+     "max": 5.565,
+     "ende": 5.549
+    },
+    "thumb_2": {
+     "mittel": 7.883,
+     "max": 7.9,
+     "ende": 7.89
+    },
+    "index_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 8.146,
+     "max": 8.152,
+     "ende": 8.145
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 7.859,
+     "max": 7.867,
+     "ende": 7.862
+    },
+    "palm": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    }
+   },
+   "Oeffnen": {
+    "thumb_0": {
+     "mittel": 0.433,
+     "max": 18.95,
+     "ende": 0.0
+    },
+    "thumb_1": {
+     "mittel": 1.573,
+     "max": 7.36,
+     "ende": 3.299
+    },
+    "thumb_2": {
+     "mittel": 3.551,
+     "max": 15.729,
+     "ende": 0.0
+    },
+    "index_0": {
+     "mittel": 0.599,
+     "max": 3.508,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 0.896,
+     "max": 8.585,
+     "ende": 0.0
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 0.889,
+     "max": 8.245,
+     "ende": 0.0
+    },
+    "palm": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    }
+   }
+  },
+  "oeffnen_abst_t1_min_mm": -0.71,
+  "oeffnen_abst_offen_anfang_mm": -12.42,
+  "oeffnen_abst_offen_min_mm": -13.26,
+  "oeffnen_verschub_ende_mm": 15.03
+ },
+ {
+  "masse": 1.0,
+  "hub_m": 0.2,
+  "schliessen_verschub_mm": 20.580023475524758,
+  "schliessen_kipp_grad": 7.347475115132478,
+  "schliessen_kontakte": 10,
+  "halten_absinken_mm": -1.4850787909554963,
+  "halten_kipp_max_grad": 4.54573447006533,
+  "halten_kontakte_min": 7,
+  "halten_kontakte_mittel": 9.736,
+  "halten_normalkraft_N": 34.433709275125004,
+  "halten_tischkraft_N": 0.0,
+  "halten_verschub_mm": 1.7806973919308848,
+  "absinken_gesamt_mm": -3.035059158338793,
+  "objekt_hub_mm": 205.96110450068372,
+  "tischkontakte_oben": 0,
+  "gefallen": false,
+  "offen_kontakte_max": 0,
+  "oeffnen_verschub_mm": 8.639929097148444,
+  "oeffnen_verschub_max_mm": 11.758252600777643,
+  "oeffnen_kipp_max_grad": 4.3430390464079105,
+  "ende_kraft_hand_N": 0.0,
+  "ende_thumb1_grad": -40.009556686466595,
+  "ende_xy_verschub_mm": 18.480775599358658,
+  "ende_kipp_grad": 0.022753250589811876,
+  "ende_kontakte_hand": 0,
+  "ende_kontakte_tisch": 4,
+  "ende_tischkraft_N": 9.81282833020836,
+  "ende_dz_mm": -0.10895275312328145,
+  "tau_max_Nm": [
+   0.13891658507523819,
+   0.49,
+   0.2528544665493898,
+   0.49,
+   0.3112071018354312,
+   0.49,
+   0.31335809577499824
+  ],
+  "grenze_Nm": [
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49
+  ],
+  "tau_ok": true,
+  "abstand_start_mm": 4.667630304243093,
+  "objekt_x": 0.118,
+  "objekt_y": -0.054,
+  "oeffnen": "gleichzeitig",
+  "wegheben_m": 0.0,
+  "mu": 0.6,
+  "folge": "gestuft",
+  "grenze": "0,49",
+  "folgt": true,
+  "halten_ok": true,
+  "absetzen_ok": true,
+  "offen_frei": true,
+  "variante": "Referenz",
+  "ziel_t1_grad": -40.0,
+  "tau_t1_Nm": 0.0,
+  "kp_daumen": 2.0,
+  "ende_fn_t1_N": 0.0,
+  "ende_fn_glieder": {
+   "thumb_0": 0.0,
+   "thumb_1": 0.0,
+   "thumb_2": 0.0,
+   "index_0": 0.0,
+   "index_1": 0.0,
+   "middle_0": 0.0,
+   "middle_1": 0.0,
+   "palm": 0.0
+  },
+  "ende_abst_t1_mm": 12.1,
+  "ende_abst_offen_mm": -7.77,
+  "ende_m_t1_Nm": 0.0003,
+  "fn_phasen": {
+   "Schliessen": {
+    "thumb_0": {
+     "mittel": 0.084,
+     "max": 2.216,
+     "ende": 1.564
+    },
+    "thumb_1": {
+     "mittel": 6.756,
+     "max": 14.446,
+     "ende": 4.709
+    },
+    "thumb_2": {
+     "mittel": 2.436,
+     "max": 9.716,
+     "ende": 7.35
+    },
+    "index_0": {
+     "mittel": 0.046,
+     "max": 2.167,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 5.763,
+     "max": 9.635,
+     "ende": 8.841
+    },
+    "middle_0": {
+     "mittel": 0.098,
+     "max": 3.588,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 6.28,
+     "max": 9.732,
+     "ende": 7.897
+    },
+    "palm": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    }
+   },
+   "Halten": {
+    "thumb_0": {
+     "mittel": 6.753,
+     "max": 8.854,
+     "ende": 6.967
+    },
+    "thumb_1": {
+     "mittel": 4.148,
+     "max": 5.262,
+     "ende": 5.262
+    },
+    "thumb_2": {
+     "mittel": 7.674,
+     "max": 8.096,
+     "ende": 7.873
+    },
+    "index_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 8.057,
+     "max": 9.134,
+     "ende": 8.145
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 7.802,
+     "max": 9.158,
+     "ende": 7.86
+    },
+    "palm": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    }
+   },
+   "Absetzen": {
+    "thumb_0": {
+     "mittel": 6.996,
+     "max": 7.033,
+     "ende": 7.026
+    },
+    "thumb_1": {
+     "mittel": 5.39,
+     "max": 5.565,
+     "ende": 5.549
+    },
+    "thumb_2": {
+     "mittel": 7.883,
+     "max": 7.9,
+     "ende": 7.89
+    },
+    "index_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 8.146,
+     "max": 8.152,
+     "ende": 8.145
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 7.859,
+     "max": 7.867,
+     "ende": 7.862
+    },
+    "palm": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    }
+   },
+   "Oeffnen": {
+    "thumb_0": {
+     "mittel": 0.225,
+     "max": 7.026,
+     "ende": 0.0
+    },
+    "thumb_1": {
+     "mittel": 0.624,
+     "max": 6.945,
+     "ende": 0.0
+    },
+    "thumb_2": {
+     "mittel": 1.854,
+     "max": 9.901,
+     "ende": 0.0
+    },
+    "index_0": {
+     "mittel": 0.114,
+     "max": 2.865,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 0.936,
+     "max": 8.64,
+     "ende": 0.0
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 0.919,
+     "max": 7.977,
+     "ende": 0.0
+    },
+    "palm": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    }
+   }
+  },
+  "oeffnen_abst_t1_min_mm": -0.71,
+  "oeffnen_abst_offen_anfang_mm": -12.42,
+  "oeffnen_abst_offen_min_mm": -13.23,
+  "oeffnen_verschub_ende_mm": 8.64
+ },
+ {
+  "masse": 1.0,
+  "hub_m": 0.2,
+  "schliessen_verschub_mm": 20.580023475524758,
+  "schliessen_kipp_grad": 7.347475115132478,
+  "schliessen_kontakte": 10,
+  "halten_absinken_mm": -1.4850787909554963,
+  "halten_kipp_max_grad": 4.54573447006533,
+  "halten_kontakte_min": 7,
+  "halten_kontakte_mittel": 9.736,
+  "halten_normalkraft_N": 34.433709275125004,
+  "halten_tischkraft_N": 0.0,
+  "halten_verschub_mm": 1.7806973919308848,
+  "absinken_gesamt_mm": -3.035059158338793,
+  "objekt_hub_mm": 205.96110450068372,
+  "tischkontakte_oben": 0,
+  "gefallen": false,
+  "offen_kontakte_max": 0,
+  "oeffnen_verschub_mm": 8.865758213435223,
+  "oeffnen_verschub_max_mm": 12.022625709979685,
+  "oeffnen_kipp_max_grad": 4.578337672348151,
+  "ende_kraft_hand_N": 0.0,
+  "ende_thumb1_grad": -40.00150976139983,
+  "ende_xy_verschub_mm": 18.516289851703622,
+  "ende_kipp_grad": 0.018925291566944502,
+  "ende_kontakte_hand": 0,
+  "ende_kontakte_tisch": 4,
+  "ende_tischkraft_N": 9.804960161731518,
+  "ende_dz_mm": -0.10872893687918772,
+  "tau_max_Nm": [
+   0.13891658507523819,
+   0.49,
+   0.48766935582115073,
+   0.49,
+   0.3112071018354312,
+   0.49,
+   0.31335809577499824
+  ],
+  "grenze_Nm": [
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49
+  ],
+  "tau_ok": true,
+  "abstand_start_mm": 4.667630304243093,
+  "objekt_x": 0.118,
+  "objekt_y": -0.054,
+  "oeffnen": "gleichzeitig",
+  "wegheben_m": 0.0,
+  "mu": 0.6,
+  "folge": "gestuft",
+  "grenze": "0,49",
+  "folgt": true,
+  "halten_ok": true,
+  "absetzen_ok": true,
+  "offen_frei": true,
+  "variante": "Referenz",
+  "ziel_t1_grad": -40.0,
+  "tau_t1_Nm": 0.0,
+  "kp_daumen": 5.0,
+  "ende_fn_t1_N": 0.0,
+  "ende_fn_glieder": {
+   "thumb_0": 0.0,
+   "thumb_1": 0.0,
+   "thumb_2": 0.0,
+   "index_0": 0.0,
+   "index_1": 0.0,
+   "middle_0": 0.0,
+   "middle_1": 0.0,
+   "palm": 0.0
+  },
+  "ende_abst_t1_mm": 12.33,
+  "ende_abst_offen_mm": -7.75,
+  "ende_m_t1_Nm": 0.0001,
+  "fn_phasen": {
+   "Schliessen": {
+    "thumb_0": {
+     "mittel": 0.084,
+     "max": 2.216,
+     "ende": 1.564
+    },
+    "thumb_1": {
+     "mittel": 6.756,
+     "max": 14.446,
+     "ende": 4.709
+    },
+    "thumb_2": {
+     "mittel": 2.436,
+     "max": 9.716,
+     "ende": 7.35
+    },
+    "index_0": {
+     "mittel": 0.046,
+     "max": 2.167,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 5.763,
+     "max": 9.635,
+     "ende": 8.841
+    },
+    "middle_0": {
+     "mittel": 0.098,
+     "max": 3.588,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 6.28,
+     "max": 9.732,
+     "ende": 7.897
+    },
+    "palm": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    }
+   },
+   "Halten": {
+    "thumb_0": {
+     "mittel": 6.753,
+     "max": 8.854,
+     "ende": 6.967
+    },
+    "thumb_1": {
+     "mittel": 4.148,
+     "max": 5.262,
+     "ende": 5.262
+    },
+    "thumb_2": {
+     "mittel": 7.674,
+     "max": 8.096,
+     "ende": 7.873
+    },
+    "index_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 8.057,
+     "max": 9.134,
+     "ende": 8.145
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 7.802,
+     "max": 9.158,
+     "ende": 7.86
+    },
+    "palm": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    }
+   },
+   "Absetzen": {
+    "thumb_0": {
+     "mittel": 6.996,
+     "max": 7.033,
+     "ende": 7.026
+    },
+    "thumb_1": {
+     "mittel": 5.39,
+     "max": 5.565,
+     "ende": 5.549
+    },
+    "thumb_2": {
+     "mittel": 7.883,
+     "max": 7.9,
+     "ende": 7.89
+    },
+    "index_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 8.146,
+     "max": 8.152,
+     "ende": 8.145
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 7.859,
+     "max": 7.867,
+     "ende": 7.862
+    },
+    "palm": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    }
+   },
+   "Oeffnen": {
+    "thumb_0": {
+     "mittel": 0.349,
+     "max": 10.744,
+     "ende": 0.0
+    },
+    "thumb_1": {
+     "mittel": 0.589,
+     "max": 7.144,
+     "ende": 0.0
+    },
+    "thumb_2": {
+     "mittel": 2.198,
+     "max": 12.306,
+     "ende": 0.0
+    },
+    "index_0": {
+     "mittel": 0.229,
+     "max": 3.739,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 0.923,
+     "max": 8.88,
+     "ende": 0.0
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 0.909,
+     "max": 8.203,
+     "ende": 0.0
+    },
+    "palm": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    }
+   }
+  },
+  "oeffnen_abst_t1_min_mm": -0.81,
+  "oeffnen_abst_offen_anfang_mm": -12.42,
+  "oeffnen_abst_offen_min_mm": -13.19,
+  "oeffnen_verschub_ende_mm": 8.87
+ },
+ {
+  "masse": 1.0,
+  "hub_m": 0.2,
+  "schliessen_verschub_mm": 20.580023475524758,
+  "schliessen_kipp_grad": 7.347475115132478,
+  "schliessen_kontakte": 10,
+  "halten_absinken_mm": -1.4850787909554963,
+  "halten_kipp_max_grad": 4.54573447006533,
+  "halten_kontakte_min": 7,
+  "halten_kontakte_mittel": 9.736,
+  "halten_normalkraft_N": 34.433709275125004,
+  "halten_tischkraft_N": 0.0,
+  "halten_verschub_mm": 1.7806973919308848,
+  "absinken_gesamt_mm": -3.035059158338793,
+  "objekt_hub_mm": 205.96110450068372,
+  "tischkontakte_oben": 0,
+  "gefallen": false,
+  "offen_kontakte_max": 0,
+  "oeffnen_verschub_mm": 8.48487896679017,
+  "oeffnen_verschub_max_mm": 12.321621152817583,
+  "oeffnen_kipp_max_grad": 5.078630569228477,
+  "ende_kraft_hand_N": 0.0,
+  "ende_thumb1_grad": -40.000369445039645,
+  "ende_xy_verschub_mm": 19.404344373659388,
+  "ende_kipp_grad": 0.016374353674269107,
+  "ende_kontakte_hand": 0,
+  "ende_kontakte_tisch": 4,
+  "ende_tischkraft_N": 9.810792426391094,
+  "ende_dz_mm": -0.1085067494297487,
+  "tau_max_Nm": [
+   0.13891658507523819,
+   0.49,
+   0.49,
+   0.49,
+   0.3112071018354312,
+   0.49,
+   0.31335809577499824
+  ],
+  "grenze_Nm": [
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49
+  ],
+  "tau_ok": true,
+  "abstand_start_mm": 4.667630304243093,
+  "objekt_x": 0.118,
+  "objekt_y": -0.054,
+  "oeffnen": "gleichzeitig",
+  "wegheben_m": 0.0,
+  "mu": 0.6,
+  "folge": "gestuft",
+  "grenze": "0,49",
+  "folgt": true,
+  "halten_ok": true,
+  "absetzen_ok": true,
+  "offen_frei": true,
+  "variante": "Referenz",
+  "ziel_t1_grad": -40.0,
+  "tau_t1_Nm": 0.0,
+  "kp_daumen": 10.0,
+  "ende_fn_t1_N": 0.0,
+  "ende_fn_glieder": {
+   "thumb_0": 0.0,
+   "thumb_1": 0.0,
+   "thumb_2": 0.0,
+   "index_0": 0.0,
+   "index_1": 0.0,
+   "middle_0": 0.0,
+   "middle_1": 0.0,
+   "palm": 0.0
+  },
+  "ende_abst_t1_mm": 11.64,
+  "ende_abst_offen_mm": -8.66,
+  "ende_m_t1_Nm": 0.0001,
+  "fn_phasen": {
+   "Schliessen": {
+    "thumb_0": {
+     "mittel": 0.084,
+     "max": 2.216,
+     "ende": 1.564
+    },
+    "thumb_1": {
+     "mittel": 6.756,
+     "max": 14.446,
+     "ende": 4.709
+    },
+    "thumb_2": {
+     "mittel": 2.436,
+     "max": 9.716,
+     "ende": 7.35
+    },
+    "index_0": {
+     "mittel": 0.046,
+     "max": 2.167,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 5.763,
+     "max": 9.635,
+     "ende": 8.841
+    },
+    "middle_0": {
+     "mittel": 0.098,
+     "max": 3.588,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 6.28,
+     "max": 9.732,
+     "ende": 7.897
+    },
+    "palm": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    }
+   },
+   "Halten": {
+    "thumb_0": {
+     "mittel": 6.753,
+     "max": 8.854,
+     "ende": 6.967
+    },
+    "thumb_1": {
+     "mittel": 4.148,
+     "max": 5.262,
+     "ende": 5.262
+    },
+    "thumb_2": {
+     "mittel": 7.674,
+     "max": 8.096,
+     "ende": 7.873
+    },
+    "index_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 8.057,
+     "max": 9.134,
+     "ende": 8.145
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 7.802,
+     "max": 9.158,
+     "ende": 7.86
+    },
+    "palm": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    }
+   },
+   "Absetzen": {
+    "thumb_0": {
+     "mittel": 6.996,
+     "max": 7.033,
+     "ende": 7.026
+    },
+    "thumb_1": {
+     "mittel": 5.39,
+     "max": 5.565,
+     "ende": 5.549
+    },
+    "thumb_2": {
+     "mittel": 7.883,
+     "max": 7.9,
+     "ende": 7.89
+    },
+    "index_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 8.146,
+     "max": 8.152,
+     "ende": 8.145
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 7.859,
+     "max": 7.867,
+     "ende": 7.862
+    },
+    "palm": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    }
+   },
+   "Oeffnen": {
+    "thumb_0": {
+     "mittel": 0.402,
+     "max": 15.192,
+     "ende": 0.0
+    },
+    "thumb_1": {
+     "mittel": 0.609,
+     "max": 7.058,
+     "ende": 0.0
+    },
+    "thumb_2": {
+     "mittel": 2.246,
+     "max": 14.921,
+     "ende": 0.0
+    },
+    "index_0": {
+     "mittel": 0.263,
+     "max": 4.078,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 0.909,
+     "max": 8.556,
+     "ende": 0.0
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 0.893,
+     "max": 8.478,
+     "ende": 0.0
+    },
+    "palm": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    }
+   }
+  },
+  "oeffnen_abst_t1_min_mm": -0.72,
+  "oeffnen_abst_offen_anfang_mm": -12.42,
+  "oeffnen_abst_offen_min_mm": -13.29,
+  "oeffnen_verschub_ende_mm": 8.48
+ },
+ {
+  "masse": 1.0,
+  "hub_m": 0.2,
+  "schliessen_verschub_mm": 20.580023475524758,
+  "schliessen_kipp_grad": 7.347475115132478,
+  "schliessen_kontakte": 10,
+  "halten_absinken_mm": -1.4850787909554963,
+  "halten_kipp_max_grad": 4.54573447006533,
+  "halten_kontakte_min": 7,
+  "halten_kontakte_mittel": 9.736,
+  "halten_normalkraft_N": 34.433709275125004,
+  "halten_tischkraft_N": 0.0,
+  "halten_verschub_mm": 1.7806973919308848,
+  "absinken_gesamt_mm": -3.035059158338793,
+  "objekt_hub_mm": 205.96110450068372,
+  "tischkontakte_oben": 0,
+  "gefallen": false,
+  "offen_kontakte_max": 0,
+  "oeffnen_verschub_mm": 8.821598206911876,
+  "oeffnen_verschub_max_mm": 12.818046086350945,
+  "oeffnen_kipp_max_grad": 5.137593084058951,
+  "ende_kraft_hand_N": 0.0,
+  "ende_thumb1_grad": -40.00008837054584,
+  "ende_xy_verschub_mm": 18.950794357792752,
+  "ende_kipp_grad": 0.019035466400861963,
+  "ende_kontakte_hand": 0,
+  "ende_kontakte_tisch": 4,
+  "ende_tischkraft_N": 9.808998506115277,
+  "ende_dz_mm": -0.10871977994142412,
+  "tau_max_Nm": [
+   0.13891658507523819,
+   0.49,
+   0.49,
+   0.49,
+   0.3112071018354312,
+   0.49,
+   0.31335809577499824
+  ],
+  "grenze_Nm": [
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49
+  ],
+  "tau_ok": true,
+  "abstand_start_mm": 4.667630304243093,
+  "objekt_x": 0.118,
+  "objekt_y": -0.054,
+  "oeffnen": "gleichzeitig",
+  "wegheben_m": 0.0,
+  "mu": 0.6,
+  "folge": "gestuft",
+  "grenze": "0,49",
+  "folgt": true,
+  "halten_ok": true,
+  "absetzen_ok": true,
+  "offen_frei": true,
+  "variante": "Referenz",
+  "ziel_t1_grad": -40.0,
+  "tau_t1_Nm": 0.0,
+  "kp_daumen": 20.0,
+  "ende_fn_t1_N": 0.0,
+  "ende_fn_glieder": {
+   "thumb_0": 0.0,
+   "thumb_1": 0.0,
+   "thumb_2": 0.0,
+   "index_0": 0.0,
+   "index_1": 0.0,
+   "middle_0": 0.0,
+   "middle_1": 0.0,
+   "palm": 0.0
+  },
+  "ende_abst_t1_mm": 12.14,
+  "ende_abst_offen_mm": -8.16,
+  "ende_m_t1_Nm": 0.0,
+  "fn_phasen": {
+   "Schliessen": {
+    "thumb_0": {
+     "mittel": 0.084,
+     "max": 2.216,
+     "ende": 1.564
+    },
+    "thumb_1": {
+     "mittel": 6.756,
+     "max": 14.446,
+     "ende": 4.709
+    },
+    "thumb_2": {
+     "mittel": 2.436,
+     "max": 9.716,
+     "ende": 7.35
+    },
+    "index_0": {
+     "mittel": 0.046,
+     "max": 2.167,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 5.763,
+     "max": 9.635,
+     "ende": 8.841
+    },
+    "middle_0": {
+     "mittel": 0.098,
+     "max": 3.588,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 6.28,
+     "max": 9.732,
+     "ende": 7.897
+    },
+    "palm": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    }
+   },
+   "Halten": {
+    "thumb_0": {
+     "mittel": 6.753,
+     "max": 8.854,
+     "ende": 6.967
+    },
+    "thumb_1": {
+     "mittel": 4.148,
+     "max": 5.262,
+     "ende": 5.262
+    },
+    "thumb_2": {
+     "mittel": 7.674,
+     "max": 8.096,
+     "ende": 7.873
+    },
+    "index_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 8.057,
+     "max": 9.134,
+     "ende": 8.145
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 7.802,
+     "max": 9.158,
+     "ende": 7.86
+    },
+    "palm": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    }
+   },
+   "Absetzen": {
+    "thumb_0": {
+     "mittel": 6.996,
+     "max": 7.033,
+     "ende": 7.026
+    },
+    "thumb_1": {
+     "mittel": 5.39,
+     "max": 5.565,
+     "ende": 5.549
+    },
+    "thumb_2": {
+     "mittel": 7.883,
+     "max": 7.9,
+     "ende": 7.89
+    },
+    "index_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 8.146,
+     "max": 8.152,
+     "ende": 8.145
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 7.859,
+     "max": 7.867,
+     "ende": 7.862
+    },
+    "palm": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    }
+   },
+   "Oeffnen": {
+    "thumb_0": {
+     "mittel": 0.433,
+     "max": 18.95,
+     "ende": 0.0
+    },
+    "thumb_1": {
+     "mittel": 0.486,
+     "max": 7.36,
+     "ende": 0.0
+    },
+    "thumb_2": {
+     "mittel": 2.352,
+     "max": 15.729,
+     "ende": 0.0
+    },
+    "index_0": {
+     "mittel": 0.255,
+     "max": 3.508,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 0.896,
+     "max": 8.585,
+     "ende": 0.0
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 0.889,
+     "max": 8.245,
+     "ende": 0.0
+    },
+    "palm": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    }
+   }
+  },
+  "oeffnen_abst_t1_min_mm": -0.71,
+  "oeffnen_abst_offen_anfang_mm": -12.42,
+  "oeffnen_abst_offen_min_mm": -13.26,
+  "oeffnen_verschub_ende_mm": 8.82
+ },
+ {
+  "masse": 1.5,
+  "hub_m": 0.2,
+  "schliessen_verschub_mm": 18.64003594983617,
+  "schliessen_kipp_grad": 7.53807562784629,
+  "schliessen_kontakte": 9,
+  "halten_absinken_mm": -0.3821826107908155,
+  "halten_kipp_max_grad": 1.2858783887684317,
+  "halten_kontakte_min": 9,
+  "halten_kontakte_mittel": 9.932,
+  "halten_normalkraft_N": 35.90505062399601,
+  "halten_tischkraft_N": 0.0,
+  "halten_verschub_mm": 0.4489711933969993,
+  "absinken_gesamt_mm": 3.009085695037439,
+  "objekt_hub_mm": 199.9553743331959,
+  "tischkontakte_oben": 0,
+  "gefallen": false,
+  "offen_kontakte_max": 0,
+  "oeffnen_verschub_mm": 10.265483097315105,
+  "oeffnen_verschub_max_mm": 16.561154280826077,
+  "oeffnen_kipp_max_grad": 7.320637593267844,
+  "ende_kraft_hand_N": 2.186044122069396,
+  "ende_thumb1_grad": -3.142294647057909,
+  "ende_xy_verschub_mm": 11.115343865998902,
+  "ende_kipp_grad": 4.288003661570577,
+  "ende_kontakte_hand": 2,
+  "ende_kontakte_tisch": 3,
+  "ende_tischkraft_N": 16.768482893797337,
+  "ende_dz_mm": 2.0175721221120657,
+  "tau_max_Nm": [
+   0.13675121427314424,
+   0.49,
+   0.2826092726348729,
+   0.49,
+   0.30952209053813734,
+   0.49,
+   0.31820689932283125
+  ],
+  "grenze_Nm": [
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49
+  ],
+  "tau_ok": true,
+  "abstand_start_mm": 4.667630304243093,
+  "objekt_x": 0.118,
+  "objekt_y": -0.054,
+  "oeffnen": "gleichzeitig",
+  "wegheben_m": 0.0,
+  "mu": 0.6,
+  "folge": "gestuft",
+  "grenze": "0,49",
+  "folgt": true,
+  "halten_ok": true,
+  "absetzen_ok": false,
+  "offen_frei": true,
+  "variante": "Referenz",
+  "ziel_t1_grad": 0.0,
+  "tau_t1_Nm": 0.0,
+  "kp_daumen": 2.0,
+  "ende_fn_t1_N": 2.863,
+  "ende_fn_glieder": {
+   "thumb_0": 0.0,
+   "thumb_1": 2.863,
+   "thumb_2": 0.0,
+   "index_0": 0.0,
+   "index_1": 0.0,
+   "middle_0": 0.0,
+   "middle_1": 0.0,
+   "palm": 0.0
+  },
+  "ende_abst_t1_mm": -0.42,
+  "ende_abst_offen_mm": -1.94,
+  "ende_m_t1_Nm": 0.1084,
+  "fn_phasen": {
+   "Schliessen": {
+    "thumb_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "thumb_1": {
+     "mittel": 5.283,
+     "max": 14.396,
+     "ende": 0.744
+    },
+    "thumb_2": {
+     "mittel": 2.777,
+     "max": 10.328,
+     "ende": 8.684
+    },
+    "index_0": {
+     "mittel": 0.062,
+     "max": 2.53,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 5.951,
+     "max": 9.34,
+     "ende": 8.312
+    },
+    "middle_0": {
+     "mittel": 0.141,
+     "max": 4.567,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 6.51,
+     "max": 10.208,
+     "ende": 9.409
+    },
+    "palm": {
+     "mittel": 1.106,
+     "max": 7.291,
+     "ende": 6.103
+    }
+   },
+   "Halten": {
+    "thumb_0": {
+     "mittel": 7.745,
+     "max": 10.983,
+     "ende": 7.703
+    },
+    "thumb_1": {
+     "mittel": 4.094,
+     "max": 5.502,
+     "ende": 3.764
+    },
+    "thumb_2": {
+     "mittel": 7.97,
+     "max": 8.061,
+     "ende": 7.96
+    },
+    "index_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 8.384,
+     "max": 8.632,
+     "ende": 8.38
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 7.713,
+     "max": 8.003,
+     "ende": 7.721
+    },
+    "palm": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    }
+   },
+   "Absetzen": {
+    "thumb_0": {
+     "mittel": 7.345,
+     "max": 10.785,
+     "ende": 4.533
+    },
+    "thumb_1": {
+     "mittel": 4.042,
+     "max": 5.255,
+     "ende": 4.537
+    },
+    "thumb_2": {
+     "mittel": 7.959,
+     "max": 8.176,
+     "ende": 8.039
+    },
+    "index_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 8.268,
+     "max": 9.223,
+     "ende": 8.462
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 7.65,
+     "max": 8.338,
+     "ende": 7.606
+    },
+    "palm": {
+     "mittel": 0.276,
+     "max": 1.883,
+     "ende": 1.483
+    }
+   },
+   "Oeffnen": {
+    "thumb_0": {
+     "mittel": 0.094,
+     "max": 4.781,
+     "ende": 0.0
+    },
+    "thumb_1": {
+     "mittel": 3.064,
+     "max": 7.18,
+     "ende": 2.186
+    },
+    "thumb_2": {
+     "mittel": 2.152,
+     "max": 8.23,
+     "ende": 0.0
+    },
+    "index_0": {
+     "mittel": 0.35,
+     "max": 3.278,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 0.881,
+     "max": 8.551,
+     "ende": 0.0
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 0.804,
+     "max": 7.695,
+     "ende": 0.0
+    },
+    "palm": {
+     "mittel": 0.013,
+     "max": 1.586,
+     "ende": 0.0
+    }
+   }
+  },
+  "oeffnen_abst_t1_min_mm": -0.65,
+  "oeffnen_abst_offen_anfang_mm": -11.15,
+  "oeffnen_abst_offen_min_mm": -11.24,
+  "oeffnen_verschub_ende_mm": 10.27
+ },
+ {
+  "masse": 1.5,
+  "hub_m": 0.2,
+  "schliessen_verschub_mm": 18.64003594983617,
+  "schliessen_kipp_grad": 7.53807562784629,
+  "schliessen_kontakte": 9,
+  "halten_absinken_mm": -0.3821826107908155,
+  "halten_kipp_max_grad": 1.2858783887684317,
+  "halten_kontakte_min": 9,
+  "halten_kontakte_mittel": 9.932,
+  "halten_normalkraft_N": 35.90505062399601,
+  "halten_tischkraft_N": 0.0,
+  "halten_verschub_mm": 0.4489711933969993,
+  "absinken_gesamt_mm": 3.009085695037439,
+  "objekt_hub_mm": 199.9553743331959,
+  "tischkontakte_oben": 0,
+  "gefallen": false,
+  "offen_kontakte_max": 0,
+  "oeffnen_verschub_mm": 11.615293563256337,
+  "oeffnen_verschub_max_mm": 18.013327475272156,
+  "oeffnen_kipp_max_grad": 8.112815942285645,
+  "ende_kraft_hand_N": 2.7387616284892644,
+  "ende_thumb1_grad": -1.303659266328528,
+  "ende_xy_verschub_mm": 9.603073784342397,
+  "ende_kipp_grad": 4.902146249465994,
+  "ende_kontakte_hand": 2,
+  "ende_kontakte_tisch": 2,
+  "ende_tischkraft_N": 14.41028117197795,
+  "ende_dz_mm": 2.302728555850675,
+  "tau_max_Nm": [
+   0.13675121427314424,
+   0.49,
+   0.48893807702776226,
+   0.49,
+   0.30952209053813734,
+   0.49,
+   0.31820689932283125
+  ],
+  "grenze_Nm": [
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49
+  ],
+  "tau_ok": true,
+  "abstand_start_mm": 4.667630304243093,
+  "objekt_x": 0.118,
+  "objekt_y": -0.054,
+  "oeffnen": "gleichzeitig",
+  "wegheben_m": 0.0,
+  "mu": 0.6,
+  "folge": "gestuft",
+  "grenze": "0,49",
+  "folgt": true,
+  "halten_ok": true,
+  "absetzen_ok": false,
+  "offen_frei": true,
+  "variante": "Referenz",
+  "ziel_t1_grad": 0.0,
+  "tau_t1_Nm": 0.0,
+  "kp_daumen": 5.0,
+  "ende_fn_t1_N": 2.793,
+  "ende_fn_glieder": {
+   "thumb_0": 0.0,
+   "thumb_1": 2.793,
+   "thumb_2": 0.0,
+   "index_0": 0.0,
+   "index_1": 0.0,
+   "middle_0": 0.0,
+   "middle_1": 0.0,
+   "palm": 0.0
+  },
+  "ende_abst_t1_mm": -0.35,
+  "ende_abst_offen_mm": -0.67,
+  "ende_m_t1_Nm": 0.1102,
+  "fn_phasen": {
+   "Schliessen": {
+    "thumb_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "thumb_1": {
+     "mittel": 5.283,
+     "max": 14.396,
+     "ende": 0.744
+    },
+    "thumb_2": {
+     "mittel": 2.777,
+     "max": 10.328,
+     "ende": 8.684
+    },
+    "index_0": {
+     "mittel": 0.062,
+     "max": 2.53,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 5.951,
+     "max": 9.34,
+     "ende": 8.312
+    },
+    "middle_0": {
+     "mittel": 0.141,
+     "max": 4.567,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 6.51,
+     "max": 10.208,
+     "ende": 9.409
+    },
+    "palm": {
+     "mittel": 1.106,
+     "max": 7.291,
+     "ende": 6.103
+    }
+   },
+   "Halten": {
+    "thumb_0": {
+     "mittel": 7.745,
+     "max": 10.983,
+     "ende": 7.703
+    },
+    "thumb_1": {
+     "mittel": 4.094,
+     "max": 5.502,
+     "ende": 3.764
+    },
+    "thumb_2": {
+     "mittel": 7.97,
+     "max": 8.061,
+     "ende": 7.96
+    },
+    "index_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 8.384,
+     "max": 8.632,
+     "ende": 8.38
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 7.713,
+     "max": 8.003,
+     "ende": 7.721
+    },
+    "palm": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    }
+   },
+   "Absetzen": {
+    "thumb_0": {
+     "mittel": 7.345,
+     "max": 10.785,
+     "ende": 4.533
+    },
+    "thumb_1": {
+     "mittel": 4.042,
+     "max": 5.255,
+     "ende": 4.537
+    },
+    "thumb_2": {
+     "mittel": 7.959,
+     "max": 8.176,
+     "ende": 8.039
+    },
+    "index_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 8.268,
+     "max": 9.223,
+     "ende": 8.462
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 7.65,
+     "max": 8.338,
+     "ende": 7.606
+    },
+    "palm": {
+     "mittel": 0.276,
+     "max": 1.883,
+     "ende": 1.483
+    }
+   },
+   "Oeffnen": {
+    "thumb_0": {
+     "mittel": 0.186,
+     "max": 12.105,
+     "ende": 0.0
+    },
+    "thumb_1": {
+     "mittel": 3.054,
+     "max": 6.884,
+     "ende": 2.739
+    },
+    "thumb_2": {
+     "mittel": 2.511,
+     "max": 12.686,
+     "ende": 0.0
+    },
+    "index_0": {
+     "mittel": 0.497,
+     "max": 3.49,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 0.881,
+     "max": 8.523,
+     "ende": 0.0
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 0.799,
+     "max": 7.745,
+     "ende": 0.0
+    },
+    "palm": {
+     "mittel": 0.037,
+     "max": 2.82,
+     "ende": 0.0
+    }
+   }
+  },
+  "oeffnen_abst_t1_min_mm": -0.72,
+  "oeffnen_abst_offen_anfang_mm": -11.15,
+  "oeffnen_abst_offen_min_mm": -11.34,
+  "oeffnen_verschub_ende_mm": 11.62
+ },
+ {
+  "masse": 1.5,
+  "hub_m": 0.2,
+  "schliessen_verschub_mm": 18.64003594983617,
+  "schliessen_kipp_grad": 7.53807562784629,
+  "schliessen_kontakte": 9,
+  "halten_absinken_mm": -0.3821826107908155,
+  "halten_kipp_max_grad": 1.2858783887684317,
+  "halten_kontakte_min": 9,
+  "halten_kontakte_mittel": 9.932,
+  "halten_normalkraft_N": 35.90505062399601,
+  "halten_tischkraft_N": 0.0,
+  "halten_verschub_mm": 0.4489711933969993,
+  "absinken_gesamt_mm": 3.009085695037439,
+  "objekt_hub_mm": 199.9553743331959,
+  "tischkontakte_oben": 0,
+  "gefallen": false,
+  "offen_kontakte_max": 0,
+  "oeffnen_verschub_mm": 11.932496150296652,
+  "oeffnen_verschub_max_mm": 18.531694260911685,
+  "oeffnen_kipp_max_grad": 8.31451818253678,
+  "ende_kraft_hand_N": 2.942943189055944,
+  "ende_thumb1_grad": -0.6253050767311104,
+  "ende_xy_verschub_mm": 9.052700239068846,
+  "ende_kipp_grad": 5.207821993769987,
+  "ende_kontakte_hand": 2,
+  "ende_kontakte_tisch": 1,
+  "ende_tischkraft_N": 14.608669180337253,
+  "ende_dz_mm": 2.2948237766809987,
+  "tau_max_Nm": [
+   0.13675121427314424,
+   0.49,
+   0.49,
+   0.49,
+   0.30952209053813734,
+   0.49,
+   0.31820689932283125
+  ],
+  "grenze_Nm": [
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49
+  ],
+  "tau_ok": true,
+  "abstand_start_mm": 4.667630304243093,
+  "objekt_x": 0.118,
+  "objekt_y": -0.054,
+  "oeffnen": "gleichzeitig",
+  "wegheben_m": 0.0,
+  "mu": 0.6,
+  "folge": "gestuft",
+  "grenze": "0,49",
+  "folgt": true,
+  "halten_ok": true,
+  "absetzen_ok": false,
+  "offen_frei": true,
+  "variante": "Referenz",
+  "ziel_t1_grad": 0.0,
+  "tau_t1_Nm": 0.0,
+  "kp_daumen": 10.0,
+  "ende_fn_t1_N": 2.943,
+  "ende_fn_glieder": {
+   "thumb_0": 0.0,
+   "thumb_1": 2.943,
+   "thumb_2": 0.0,
+   "index_0": 0.0,
+   "index_1": 0.0,
+   "middle_0": 0.0,
+   "middle_1": 0.0,
+   "palm": 0.0
+  },
+  "ende_abst_t1_mm": -0.36,
+  "ende_abst_offen_mm": -0.41,
+  "ende_m_t1_Nm": 0.1091,
+  "fn_phasen": {
+   "Schliessen": {
+    "thumb_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "thumb_1": {
+     "mittel": 5.283,
+     "max": 14.396,
+     "ende": 0.744
+    },
+    "thumb_2": {
+     "mittel": 2.777,
+     "max": 10.328,
+     "ende": 8.684
+    },
+    "index_0": {
+     "mittel": 0.062,
+     "max": 2.53,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 5.951,
+     "max": 9.34,
+     "ende": 8.312
+    },
+    "middle_0": {
+     "mittel": 0.141,
+     "max": 4.567,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 6.51,
+     "max": 10.208,
+     "ende": 9.409
+    },
+    "palm": {
+     "mittel": 1.106,
+     "max": 7.291,
+     "ende": 6.103
+    }
+   },
+   "Halten": {
+    "thumb_0": {
+     "mittel": 7.745,
+     "max": 10.983,
+     "ende": 7.703
+    },
+    "thumb_1": {
+     "mittel": 4.094,
+     "max": 5.502,
+     "ende": 3.764
+    },
+    "thumb_2": {
+     "mittel": 7.97,
+     "max": 8.061,
+     "ende": 7.96
+    },
+    "index_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 8.384,
+     "max": 8.632,
+     "ende": 8.38
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 7.713,
+     "max": 8.003,
+     "ende": 7.721
+    },
+    "palm": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    }
+   },
+   "Absetzen": {
+    "thumb_0": {
+     "mittel": 7.345,
+     "max": 10.785,
+     "ende": 4.533
+    },
+    "thumb_1": {
+     "mittel": 4.042,
+     "max": 5.255,
+     "ende": 4.537
+    },
+    "thumb_2": {
+     "mittel": 7.959,
+     "max": 8.176,
+     "ende": 8.039
+    },
+    "index_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 8.268,
+     "max": 9.223,
+     "ende": 8.462
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 7.65,
+     "max": 8.338,
+     "ende": 7.606
+    },
+    "palm": {
+     "mittel": 0.276,
+     "max": 1.883,
+     "ende": 1.483
+    }
+   },
+   "Oeffnen": {
+    "thumb_0": {
+     "mittel": 0.242,
+     "max": 14.204,
+     "ende": 0.0
+    },
+    "thumb_1": {
+     "mittel": 2.923,
+     "max": 6.472,
+     "ende": 2.943
+    },
+    "thumb_2": {
+     "mittel": 2.664,
+     "max": 15.367,
+     "ende": 0.0
+    },
+    "index_0": {
+     "mittel": 0.541,
+     "max": 3.38,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 0.867,
+     "max": 8.8,
+     "ende": 0.0
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 0.795,
+     "max": 7.558,
+     "ende": 0.0
+    },
+    "palm": {
+     "mittel": 0.032,
+     "max": 2.907,
+     "ende": 0.0
+    }
+   }
+  },
+  "oeffnen_abst_t1_min_mm": -0.76,
+  "oeffnen_abst_offen_anfang_mm": -11.15,
+  "oeffnen_abst_offen_min_mm": -11.45,
+  "oeffnen_verschub_ende_mm": 11.94
+ },
+ {
+  "masse": 1.5,
+  "hub_m": 0.2,
+  "schliessen_verschub_mm": 18.64003594983617,
+  "schliessen_kipp_grad": 7.53807562784629,
+  "schliessen_kontakte": 9,
+  "halten_absinken_mm": -0.3821826107908155,
+  "halten_kipp_max_grad": 1.2858783887684317,
+  "halten_kontakte_min": 9,
+  "halten_kontakte_mittel": 9.932,
+  "halten_normalkraft_N": 35.90505062399601,
+  "halten_tischkraft_N": 0.0,
+  "halten_verschub_mm": 0.4489711933969993,
+  "absinken_gesamt_mm": 3.009085695037439,
+  "objekt_hub_mm": 199.9553743331959,
+  "tischkontakte_oben": 0,
+  "gefallen": false,
+  "offen_kontakte_max": 0,
+  "oeffnen_verschub_mm": 11.946448412184568,
+  "oeffnen_verschub_max_mm": 18.89058795325656,
+  "oeffnen_kipp_max_grad": 8.551129152610942,
+  "ende_kraft_hand_N": 3.0756033857713967,
+  "ende_thumb1_grad": -0.33013136409029187,
+  "ende_xy_verschub_mm": 9.03942905890815,
+  "ende_kipp_grad": 5.285247434106314,
+  "ende_kontakte_hand": 1,
+  "ende_kontakte_tisch": 1,
+  "ende_tischkraft_N": 14.90617049136125,
+  "ende_dz_mm": 2.321160200916661,
+  "tau_max_Nm": [
+   0.13675121427314424,
+   0.49,
+   0.49,
+   0.49,
+   0.30952209053813734,
+   0.49,
+   0.31820689932283125
+  ],
+  "grenze_Nm": [
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49
+  ],
+  "tau_ok": true,
+  "abstand_start_mm": 4.667630304243093,
+  "objekt_x": 0.118,
+  "objekt_y": -0.054,
+  "oeffnen": "gleichzeitig",
+  "wegheben_m": 0.0,
+  "mu": 0.6,
+  "folge": "gestuft",
+  "grenze": "0,49",
+  "folgt": true,
+  "halten_ok": true,
+  "absetzen_ok": false,
+  "offen_frei": true,
+  "variante": "Referenz",
+  "ziel_t1_grad": 0.0,
+  "tau_t1_Nm": 0.0,
+  "kp_daumen": 20.0,
+  "ende_fn_t1_N": 3.076,
+  "ende_fn_glieder": {
+   "thumb_0": 0.0,
+   "thumb_1": 3.076,
+   "thumb_2": 0.0,
+   "index_0": 0.0,
+   "index_1": 0.0,
+   "middle_0": 0.0,
+   "middle_1": 0.0,
+   "palm": 0.0
+  },
+  "ende_abst_t1_mm": -0.57,
+  "ende_abst_offen_mm": -0.41,
+  "ende_m_t1_Nm": 0.1153,
+  "fn_phasen": {
+   "Schliessen": {
+    "thumb_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "thumb_1": {
+     "mittel": 5.283,
+     "max": 14.396,
+     "ende": 0.744
+    },
+    "thumb_2": {
+     "mittel": 2.777,
+     "max": 10.328,
+     "ende": 8.684
+    },
+    "index_0": {
+     "mittel": 0.062,
+     "max": 2.53,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 5.951,
+     "max": 9.34,
+     "ende": 8.312
+    },
+    "middle_0": {
+     "mittel": 0.141,
+     "max": 4.567,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 6.51,
+     "max": 10.208,
+     "ende": 9.409
+    },
+    "palm": {
+     "mittel": 1.106,
+     "max": 7.291,
+     "ende": 6.103
+    }
+   },
+   "Halten": {
+    "thumb_0": {
+     "mittel": 7.745,
+     "max": 10.983,
+     "ende": 7.703
+    },
+    "thumb_1": {
+     "mittel": 4.094,
+     "max": 5.502,
+     "ende": 3.764
+    },
+    "thumb_2": {
+     "mittel": 7.97,
+     "max": 8.061,
+     "ende": 7.96
+    },
+    "index_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 8.384,
+     "max": 8.632,
+     "ende": 8.38
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 7.713,
+     "max": 8.003,
+     "ende": 7.721
+    },
+    "palm": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    }
+   },
+   "Absetzen": {
+    "thumb_0": {
+     "mittel": 7.345,
+     "max": 10.785,
+     "ende": 4.533
+    },
+    "thumb_1": {
+     "mittel": 4.042,
+     "max": 5.255,
+     "ende": 4.537
+    },
+    "thumb_2": {
+     "mittel": 7.959,
+     "max": 8.176,
+     "ende": 8.039
+    },
+    "index_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 8.268,
+     "max": 9.223,
+     "ende": 8.462
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 7.65,
+     "max": 8.338,
+     "ende": 7.606
+    },
+    "palm": {
+     "mittel": 0.276,
+     "max": 1.883,
+     "ende": 1.483
+    }
+   },
+   "Oeffnen": {
+    "thumb_0": {
+     "mittel": 0.234,
+     "max": 14.028,
+     "ende": 0.0
+    },
+    "thumb_1": {
+     "mittel": 2.931,
+     "max": 6.536,
+     "ende": 3.076
+    },
+    "thumb_2": {
+     "mittel": 2.742,
+     "max": 15.623,
+     "ende": 0.0
+    },
+    "index_0": {
+     "mittel": 0.563,
+     "max": 3.058,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 0.867,
+     "max": 8.248,
+     "ende": 0.0
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 0.793,
+     "max": 7.573,
+     "ende": 0.0
+    },
+    "palm": {
+     "mittel": 0.043,
+     "max": 3.39,
+     "ende": 0.0
+    }
+   }
+  },
+  "oeffnen_abst_t1_min_mm": -0.77,
+  "oeffnen_abst_offen_anfang_mm": -11.15,
+  "oeffnen_abst_offen_min_mm": -11.52,
+  "oeffnen_verschub_ende_mm": 11.95
+ },
+ {
+  "masse": 1.5,
+  "hub_m": 0.2,
+  "schliessen_verschub_mm": 18.64003594983617,
+  "schliessen_kipp_grad": 7.53807562784629,
+  "schliessen_kontakte": 9,
+  "halten_absinken_mm": -0.3821826107908155,
+  "halten_kipp_max_grad": 1.2858783887684317,
+  "halten_kontakte_min": 9,
+  "halten_kontakte_mittel": 9.932,
+  "halten_normalkraft_N": 35.90505062399601,
+  "halten_tischkraft_N": 0.0,
+  "halten_verschub_mm": 0.4489711933969993,
+  "absinken_gesamt_mm": 3.009085695037439,
+  "objekt_hub_mm": 199.9553743331959,
+  "tischkontakte_oben": 0,
+  "gefallen": false,
+  "offen_kontakte_max": 0,
+  "oeffnen_verschub_mm": 1.433781420220379,
+  "oeffnen_verschub_max_mm": 9.133749943163048,
+  "oeffnen_kipp_max_grad": 3.971972499580015,
+  "ende_kraft_hand_N": 0.0,
+  "ende_thumb1_grad": -40.0095566864666,
+  "ende_xy_verschub_mm": 20.29065213338284,
+  "ende_kipp_grad": 0.021167873824515383,
+  "ende_kontakte_hand": 0,
+  "ende_kontakte_tisch": 4,
+  "ende_tischkraft_N": 14.719606643196059,
+  "ende_dz_mm": -0.10885404725191616,
+  "tau_max_Nm": [
+   0.13675121427314424,
+   0.49,
+   0.2826092726348729,
+   0.49,
+   0.30952209053813734,
+   0.49,
+   0.31820689932283125
+  ],
+  "grenze_Nm": [
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49
+  ],
+  "tau_ok": true,
+  "abstand_start_mm": 4.667630304243093,
+  "objekt_x": 0.118,
+  "objekt_y": -0.054,
+  "oeffnen": "gleichzeitig",
+  "wegheben_m": 0.0,
+  "mu": 0.6,
+  "folge": "gestuft",
+  "grenze": "0,49",
+  "folgt": true,
+  "halten_ok": true,
+  "absetzen_ok": true,
+  "offen_frei": true,
+  "variante": "Referenz",
+  "ziel_t1_grad": -40.0,
+  "tau_t1_Nm": 0.0,
+  "kp_daumen": 2.0,
+  "ende_fn_t1_N": 0.0,
+  "ende_fn_glieder": {
+   "thumb_0": 0.0,
+   "thumb_1": 0.0,
+   "thumb_2": 0.0,
+   "index_0": 0.0,
+   "index_1": 0.0,
+   "middle_0": 0.0,
+   "middle_1": 0.0,
+   "palm": 0.0
+  },
+  "ende_abst_t1_mm": 6.23,
+  "ende_abst_offen_mm": -10.32,
+  "ende_m_t1_Nm": 0.0003,
+  "fn_phasen": {
+   "Schliessen": {
+    "thumb_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "thumb_1": {
+     "mittel": 5.283,
+     "max": 14.396,
+     "ende": 0.744
+    },
+    "thumb_2": {
+     "mittel": 2.777,
+     "max": 10.328,
+     "ende": 8.684
+    },
+    "index_0": {
+     "mittel": 0.062,
+     "max": 2.53,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 5.951,
+     "max": 9.34,
+     "ende": 8.312
+    },
+    "middle_0": {
+     "mittel": 0.141,
+     "max": 4.567,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 6.51,
+     "max": 10.208,
+     "ende": 9.409
+    },
+    "palm": {
+     "mittel": 1.106,
+     "max": 7.291,
+     "ende": 6.103
+    }
+   },
+   "Halten": {
+    "thumb_0": {
+     "mittel": 7.745,
+     "max": 10.983,
+     "ende": 7.703
+    },
+    "thumb_1": {
+     "mittel": 4.094,
+     "max": 5.502,
+     "ende": 3.764
+    },
+    "thumb_2": {
+     "mittel": 7.97,
+     "max": 8.061,
+     "ende": 7.96
+    },
+    "index_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 8.384,
+     "max": 8.632,
+     "ende": 8.38
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 7.713,
+     "max": 8.003,
+     "ende": 7.721
+    },
+    "palm": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    }
+   },
+   "Absetzen": {
+    "thumb_0": {
+     "mittel": 7.345,
+     "max": 10.785,
+     "ende": 4.533
+    },
+    "thumb_1": {
+     "mittel": 4.042,
+     "max": 5.255,
+     "ende": 4.537
+    },
+    "thumb_2": {
+     "mittel": 7.959,
+     "max": 8.176,
+     "ende": 8.039
+    },
+    "index_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 8.268,
+     "max": 9.223,
+     "ende": 8.462
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 7.65,
+     "max": 8.338,
+     "ende": 7.606
+    },
+    "palm": {
+     "mittel": 0.276,
+     "max": 1.883,
+     "ende": 1.483
+    }
+   },
+   "Oeffnen": {
+    "thumb_0": {
+     "mittel": 0.094,
+     "max": 4.781,
+     "ende": 0.0
+    },
+    "thumb_1": {
+     "mittel": 1.334,
+     "max": 7.18,
+     "ende": 0.0
+    },
+    "thumb_2": {
+     "mittel": 1.495,
+     "max": 8.013,
+     "ende": 0.0
+    },
+    "index_0": {
+     "mittel": 0.072,
+     "max": 2.813,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 0.881,
+     "max": 8.551,
+     "ende": 0.0
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 0.804,
+     "max": 7.695,
+     "ende": 0.0
+    },
+    "palm": {
+     "mittel": 0.013,
+     "max": 1.586,
+     "ende": 0.0
+    }
+   }
+  },
+  "oeffnen_abst_t1_min_mm": -0.65,
+  "oeffnen_abst_offen_anfang_mm": -11.15,
+  "oeffnen_abst_offen_min_mm": -11.24,
+  "oeffnen_verschub_ende_mm": 1.44
+ },
+ {
+  "masse": 1.5,
+  "hub_m": 0.2,
+  "schliessen_verschub_mm": 18.64003594983617,
+  "schliessen_kipp_grad": 7.53807562784629,
+  "schliessen_kontakte": 9,
+  "halten_absinken_mm": -0.3821826107908155,
+  "halten_kipp_max_grad": 1.2858783887684317,
+  "halten_kontakte_min": 9,
+  "halten_kontakte_mittel": 9.932,
+  "halten_normalkraft_N": 35.90505062399601,
+  "halten_tischkraft_N": 0.0,
+  "halten_verschub_mm": 0.4489711933969993,
+  "absinken_gesamt_mm": 3.009085695037439,
+  "objekt_hub_mm": 199.9553743331959,
+  "tischkontakte_oben": 0,
+  "gefallen": false,
+  "offen_kontakte_max": 0,
+  "oeffnen_verschub_mm": 1.839619626490725,
+  "oeffnen_verschub_max_mm": 10.090295992796252,
+  "oeffnen_kipp_max_grad": 4.530247338865947,
+  "ende_kraft_hand_N": 0.0,
+  "ende_thumb1_grad": -40.00150976139983,
+  "ende_xy_verschub_mm": 20.118010375989275,
+  "ende_kipp_grad": 0.01600545837083904,
+  "ende_kontakte_hand": 0,
+  "ende_kontakte_tisch": 4,
+  "ende_tischkraft_N": 14.717282516936844,
+  "ende_dz_mm": -0.10852822924478644,
+  "tau_max_Nm": [
+   0.13675121427314424,
+   0.49,
+   0.48893807702776226,
+   0.49,
+   0.30952209053813734,
+   0.49,
+   0.31820689932283125
+  ],
+  "grenze_Nm": [
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49
+  ],
+  "tau_ok": true,
+  "abstand_start_mm": 4.667630304243093,
+  "objekt_x": 0.118,
+  "objekt_y": -0.054,
+  "oeffnen": "gleichzeitig",
+  "wegheben_m": 0.0,
+  "mu": 0.6,
+  "folge": "gestuft",
+  "grenze": "0,49",
+  "folgt": true,
+  "halten_ok": true,
+  "absetzen_ok": true,
+  "offen_frei": true,
+  "variante": "Referenz",
+  "ziel_t1_grad": -40.0,
+  "tau_t1_Nm": 0.0,
+  "kp_daumen": 5.0,
+  "ende_fn_t1_N": 0.0,
+  "ende_fn_glieder": {
+   "thumb_0": 0.0,
+   "thumb_1": 0.0,
+   "thumb_2": 0.0,
+   "index_0": 0.0,
+   "index_1": 0.0,
+   "middle_0": 0.0,
+   "middle_1": 0.0,
+   "palm": 0.0
+  },
+  "ende_abst_t1_mm": 6.61,
+  "ende_abst_offen_mm": -10.09,
+  "ende_m_t1_Nm": 0.0001,
+  "fn_phasen": {
+   "Schliessen": {
+    "thumb_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "thumb_1": {
+     "mittel": 5.283,
+     "max": 14.396,
+     "ende": 0.744
+    },
+    "thumb_2": {
+     "mittel": 2.777,
+     "max": 10.328,
+     "ende": 8.684
+    },
+    "index_0": {
+     "mittel": 0.062,
+     "max": 2.53,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 5.951,
+     "max": 9.34,
+     "ende": 8.312
+    },
+    "middle_0": {
+     "mittel": 0.141,
+     "max": 4.567,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 6.51,
+     "max": 10.208,
+     "ende": 9.409
+    },
+    "palm": {
+     "mittel": 1.106,
+     "max": 7.291,
+     "ende": 6.103
+    }
+   },
+   "Halten": {
+    "thumb_0": {
+     "mittel": 7.745,
+     "max": 10.983,
+     "ende": 7.703
+    },
+    "thumb_1": {
+     "mittel": 4.094,
+     "max": 5.502,
+     "ende": 3.764
+    },
+    "thumb_2": {
+     "mittel": 7.97,
+     "max": 8.061,
+     "ende": 7.96
+    },
+    "index_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 8.384,
+     "max": 8.632,
+     "ende": 8.38
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 7.713,
+     "max": 8.003,
+     "ende": 7.721
+    },
+    "palm": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    }
+   },
+   "Absetzen": {
+    "thumb_0": {
+     "mittel": 7.345,
+     "max": 10.785,
+     "ende": 4.533
+    },
+    "thumb_1": {
+     "mittel": 4.042,
+     "max": 5.255,
+     "ende": 4.537
+    },
+    "thumb_2": {
+     "mittel": 7.959,
+     "max": 8.176,
+     "ende": 8.039
+    },
+    "index_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 8.268,
+     "max": 9.223,
+     "ende": 8.462
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 7.65,
+     "max": 8.338,
+     "ende": 7.606
+    },
+    "palm": {
+     "mittel": 0.276,
+     "max": 1.883,
+     "ende": 1.483
+    }
+   },
+   "Oeffnen": {
+    "thumb_0": {
+     "mittel": 0.186,
+     "max": 12.105,
+     "ende": 0.0
+    },
+    "thumb_1": {
+     "mittel": 1.31,
+     "max": 6.884,
+     "ende": 0.0
+    },
+    "thumb_2": {
+     "mittel": 1.772,
+     "max": 12.686,
+     "ende": 0.0
+    },
+    "index_0": {
+     "mittel": 0.168,
+     "max": 3.49,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 0.881,
+     "max": 8.523,
+     "ende": 0.0
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 0.799,
+     "max": 7.745,
+     "ende": 0.0
+    },
+    "palm": {
+     "mittel": 0.037,
+     "max": 2.82,
+     "ende": 0.0
+    }
+   }
+  },
+  "oeffnen_abst_t1_min_mm": -0.63,
+  "oeffnen_abst_offen_anfang_mm": -11.15,
+  "oeffnen_abst_offen_min_mm": -11.34,
+  "oeffnen_verschub_ende_mm": 1.84
+ },
+ {
+  "masse": 1.5,
+  "hub_m": 0.2,
+  "schliessen_verschub_mm": 18.64003594983617,
+  "schliessen_kipp_grad": 7.53807562784629,
+  "schliessen_kontakte": 9,
+  "halten_absinken_mm": -0.3821826107908155,
+  "halten_kipp_max_grad": 1.2858783887684317,
+  "halten_kontakte_min": 9,
+  "halten_kontakte_mittel": 9.932,
+  "halten_normalkraft_N": 35.90505062399601,
+  "halten_tischkraft_N": 0.0,
+  "halten_verschub_mm": 0.4489711933969993,
+  "absinken_gesamt_mm": 3.009085695037439,
+  "objekt_hub_mm": 199.9553743331959,
+  "tischkontakte_oben": 0,
+  "gefallen": false,
+  "offen_kontakte_max": 0,
+  "oeffnen_verschub_mm": 1.5106408355109162,
+  "oeffnen_verschub_max_mm": 10.672220473005519,
+  "oeffnen_kipp_max_grad": 4.792227050695967,
+  "ende_kraft_hand_N": 0.0,
+  "ende_thumb1_grad": -40.000369445039645,
+  "ende_xy_verschub_mm": 20.620388345589067,
+  "ende_kipp_grad": 0.021260514039188872,
+  "ende_kontakte_hand": 0,
+  "ende_kontakte_tisch": 4,
+  "ende_tischkraft_N": 14.717286651231742,
+  "ende_dz_mm": -0.10880932685564115,
+  "tau_max_Nm": [
+   0.13675121427314424,
+   0.49,
+   0.49,
+   0.49,
+   0.30952209053813734,
+   0.49,
+   0.31820689932283125
+  ],
+  "grenze_Nm": [
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49
+  ],
+  "tau_ok": true,
+  "abstand_start_mm": 4.667630304243093,
+  "objekt_x": 0.118,
+  "objekt_y": -0.054,
+  "oeffnen": "gleichzeitig",
+  "wegheben_m": 0.0,
+  "mu": 0.6,
+  "folge": "gestuft",
+  "grenze": "0,49",
+  "folgt": true,
+  "halten_ok": true,
+  "absetzen_ok": true,
+  "offen_frei": true,
+  "variante": "Referenz",
+  "ziel_t1_grad": -40.0,
+  "tau_t1_Nm": 0.0,
+  "kp_daumen": 10.0,
+  "ende_fn_t1_N": 0.0,
+  "ende_fn_glieder": {
+   "thumb_0": 0.0,
+   "thumb_1": 0.0,
+   "thumb_2": 0.0,
+   "index_0": 0.0,
+   "index_1": 0.0,
+   "middle_0": 0.0,
+   "middle_1": 0.0,
+   "palm": 0.0
+  },
+  "ende_abst_t1_mm": 6.1,
+  "ende_abst_offen_mm": -10.61,
+  "ende_m_t1_Nm": 0.0001,
+  "fn_phasen": {
+   "Schliessen": {
+    "thumb_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "thumb_1": {
+     "mittel": 5.283,
+     "max": 14.396,
+     "ende": 0.744
+    },
+    "thumb_2": {
+     "mittel": 2.777,
+     "max": 10.328,
+     "ende": 8.684
+    },
+    "index_0": {
+     "mittel": 0.062,
+     "max": 2.53,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 5.951,
+     "max": 9.34,
+     "ende": 8.312
+    },
+    "middle_0": {
+     "mittel": 0.141,
+     "max": 4.567,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 6.51,
+     "max": 10.208,
+     "ende": 9.409
+    },
+    "palm": {
+     "mittel": 1.106,
+     "max": 7.291,
+     "ende": 6.103
+    }
+   },
+   "Halten": {
+    "thumb_0": {
+     "mittel": 7.745,
+     "max": 10.983,
+     "ende": 7.703
+    },
+    "thumb_1": {
+     "mittel": 4.094,
+     "max": 5.502,
+     "ende": 3.764
+    },
+    "thumb_2": {
+     "mittel": 7.97,
+     "max": 8.061,
+     "ende": 7.96
+    },
+    "index_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 8.384,
+     "max": 8.632,
+     "ende": 8.38
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 7.713,
+     "max": 8.003,
+     "ende": 7.721
+    },
+    "palm": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    }
+   },
+   "Absetzen": {
+    "thumb_0": {
+     "mittel": 7.345,
+     "max": 10.785,
+     "ende": 4.533
+    },
+    "thumb_1": {
+     "mittel": 4.042,
+     "max": 5.255,
+     "ende": 4.537
+    },
+    "thumb_2": {
+     "mittel": 7.959,
+     "max": 8.176,
+     "ende": 8.039
+    },
+    "index_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 8.268,
+     "max": 9.223,
+     "ende": 8.462
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 7.65,
+     "max": 8.338,
+     "ende": 7.606
+    },
+    "palm": {
+     "mittel": 0.276,
+     "max": 1.883,
+     "ende": 1.483
+    }
+   },
+   "Oeffnen": {
+    "thumb_0": {
+     "mittel": 0.242,
+     "max": 14.204,
+     "ende": 0.0
+    },
+    "thumb_1": {
+     "mittel": 1.229,
+     "max": 6.472,
+     "ende": 0.0
+    },
+    "thumb_2": {
+     "mittel": 1.888,
+     "max": 15.367,
+     "ende": 0.0
+    },
+    "index_0": {
+     "mittel": 0.195,
+     "max": 3.047,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 0.867,
+     "max": 8.8,
+     "ende": 0.0
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 0.795,
+     "max": 7.558,
+     "ende": 0.0
+    },
+    "palm": {
+     "mittel": 0.032,
+     "max": 2.907,
+     "ende": 0.0
+    }
+   }
+  },
+  "oeffnen_abst_t1_min_mm": -0.63,
+  "oeffnen_abst_offen_anfang_mm": -11.15,
+  "oeffnen_abst_offen_min_mm": -11.45,
+  "oeffnen_verschub_ende_mm": 1.51
+ },
+ {
+  "masse": 1.5,
+  "hub_m": 0.2,
+  "schliessen_verschub_mm": 18.64003594983617,
+  "schliessen_kipp_grad": 7.53807562784629,
+  "schliessen_kontakte": 9,
+  "halten_absinken_mm": -0.3821826107908155,
+  "halten_kipp_max_grad": 1.2858783887684317,
+  "halten_kontakte_min": 9,
+  "halten_kontakte_mittel": 9.932,
+  "halten_normalkraft_N": 35.90505062399601,
+  "halten_tischkraft_N": 0.0,
+  "halten_verschub_mm": 0.4489711933969993,
+  "absinken_gesamt_mm": 3.009085695037439,
+  "objekt_hub_mm": 199.9553743331959,
+  "tischkontakte_oben": 0,
+  "gefallen": false,
+  "offen_kontakte_max": 0,
+  "oeffnen_verschub_mm": 1.6910088975002435,
+  "oeffnen_verschub_max_mm": 10.999269369426608,
+  "oeffnen_kipp_max_grad": 4.927186913610597,
+  "ende_kraft_hand_N": 0.0,
+  "ende_thumb1_grad": -40.00008837054584,
+  "ende_xy_verschub_mm": 20.290584178224137,
+  "ende_kipp_grad": 0.020660005539803447,
+  "ende_kontakte_hand": 0,
+  "ende_kontakte_tisch": 4,
+  "ende_tischkraft_N": 14.719985327303425,
+  "ende_dz_mm": -0.1087826066665798,
+  "tau_max_Nm": [
+   0.13675121427314424,
+   0.49,
+   0.49,
+   0.49,
+   0.30952209053813734,
+   0.49,
+   0.31820689932283125
+  ],
+  "grenze_Nm": [
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49
+  ],
+  "tau_ok": true,
+  "abstand_start_mm": 4.667630304243093,
+  "objekt_x": 0.118,
+  "objekt_y": -0.054,
+  "oeffnen": "gleichzeitig",
+  "wegheben_m": 0.0,
+  "mu": 0.6,
+  "folge": "gestuft",
+  "grenze": "0,49",
+  "folgt": true,
+  "halten_ok": true,
+  "absetzen_ok": true,
+  "offen_frei": true,
+  "variante": "Referenz",
+  "ziel_t1_grad": -40.0,
+  "tau_t1_Nm": 0.0,
+  "kp_daumen": 20.0,
+  "ende_fn_t1_N": 0.0,
+  "ende_fn_glieder": {
+   "thumb_0": 0.0,
+   "thumb_1": 0.0,
+   "thumb_2": 0.0,
+   "index_0": 0.0,
+   "index_1": 0.0,
+   "middle_0": 0.0,
+   "middle_1": 0.0,
+   "palm": 0.0
+  },
+  "ende_abst_t1_mm": 6.45,
+  "ende_abst_offen_mm": -10.27,
+  "ende_m_t1_Nm": 0.0,
+  "fn_phasen": {
+   "Schliessen": {
+    "thumb_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "thumb_1": {
+     "mittel": 5.283,
+     "max": 14.396,
+     "ende": 0.744
+    },
+    "thumb_2": {
+     "mittel": 2.777,
+     "max": 10.328,
+     "ende": 8.684
+    },
+    "index_0": {
+     "mittel": 0.062,
+     "max": 2.53,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 5.951,
+     "max": 9.34,
+     "ende": 8.312
+    },
+    "middle_0": {
+     "mittel": 0.141,
+     "max": 4.567,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 6.51,
+     "max": 10.208,
+     "ende": 9.409
+    },
+    "palm": {
+     "mittel": 1.106,
+     "max": 7.291,
+     "ende": 6.103
+    }
+   },
+   "Halten": {
+    "thumb_0": {
+     "mittel": 7.745,
+     "max": 10.983,
+     "ende": 7.703
+    },
+    "thumb_1": {
+     "mittel": 4.094,
+     "max": 5.502,
+     "ende": 3.764
+    },
+    "thumb_2": {
+     "mittel": 7.97,
+     "max": 8.061,
+     "ende": 7.96
+    },
+    "index_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 8.384,
+     "max": 8.632,
+     "ende": 8.38
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 7.713,
+     "max": 8.003,
+     "ende": 7.721
+    },
+    "palm": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    }
+   },
+   "Absetzen": {
+    "thumb_0": {
+     "mittel": 7.345,
+     "max": 10.785,
+     "ende": 4.533
+    },
+    "thumb_1": {
+     "mittel": 4.042,
+     "max": 5.255,
+     "ende": 4.537
+    },
+    "thumb_2": {
+     "mittel": 7.959,
+     "max": 8.176,
+     "ende": 8.039
+    },
+    "index_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 8.268,
+     "max": 9.223,
+     "ende": 8.462
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 7.65,
+     "max": 8.338,
+     "ende": 7.606
+    },
+    "palm": {
+     "mittel": 0.276,
+     "max": 1.883,
+     "ende": 1.483
+    }
+   },
+   "Oeffnen": {
+    "thumb_0": {
+     "mittel": 0.234,
+     "max": 14.028,
+     "ende": 0.0
+    },
+    "thumb_1": {
+     "mittel": 1.197,
+     "max": 6.536,
+     "ende": 0.0
+    },
+    "thumb_2": {
+     "mittel": 1.941,
+     "max": 15.623,
+     "ende": 0.0
+    },
+    "index_0": {
+     "mittel": 0.204,
+     "max": 3.43,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 0.867,
+     "max": 8.248,
+     "ende": 0.0
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 0.793,
+     "max": 7.573,
+     "ende": 0.0
+    },
+    "palm": {
+     "mittel": 0.043,
+     "max": 3.39,
+     "ende": 0.0
+    }
+   }
+  },
+  "oeffnen_abst_t1_min_mm": -0.61,
+  "oeffnen_abst_offen_anfang_mm": -11.15,
+  "oeffnen_abst_offen_min_mm": -11.52,
+  "oeffnen_verschub_ende_mm": 1.69
+ },
+ {
+  "masse": 1.0,
+  "hub_m": 0.2,
+  "schliessen_verschub_mm": 20.825994177137897,
+  "schliessen_kipp_grad": 7.136061797054534,
+  "schliessen_kontakte": 7,
+  "halten_absinken_mm": -2.4474076913241216,
+  "halten_kipp_max_grad": 4.660544419695594,
+  "halten_kontakte_min": 7,
+  "halten_kontakte_mittel": 9.342,
+  "halten_normalkraft_N": 31.65382586343262,
+  "halten_tischkraft_N": 0.0,
+  "halten_verschub_mm": 2.5551709580053044,
+  "absinken_gesamt_mm": -2.956677520873696,
+  "objekt_hub_mm": 205.7400367529456,
+  "tischkontakte_oben": 0,
+  "gefallen": false,
+  "offen_kontakte_max": 0,
+  "oeffnen_verschub_mm": 16.168741729582923,
+  "oeffnen_verschub_max_mm": 16.237467528699288,
+  "oeffnen_kipp_max_grad": 2.040326273991484,
+  "ende_kraft_hand_N": 0.0,
+  "ende_thumb1_grad": -0.22120372353977233,
+  "ende_xy_verschub_mm": 8.723430899306106,
+  "ende_kipp_grad": 0.024272575509226162,
+  "ende_kontakte_hand": 0,
+  "ende_kontakte_tisch": 4,
+  "ende_tischkraft_N": 7.633018375743779,
+  "ende_dz_mm": 0.02894140598919126,
+  "tau_max_Nm": [
+   0.11644935562248244,
+   0.49,
+   0.3360873660567283,
+   0.49,
+   0.3003197300118634,
+   0.49,
+   0.3084317290405662
+  ],
+  "grenze_Nm": [
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49
+  ],
+  "tau_ok": true,
+  "abstand_start_mm": 6.499663603804936,
+  "objekt_x": 0.115,
+  "objekt_y": -0.06,
+  "oeffnen": "daumen_zuerst",
+  "wegheben_m": 0.0,
+  "mu": 0.6,
+  "folge": "daumen_zuerst",
+  "grenze": "0,49",
+  "folgt": true,
+  "halten_ok": true,
+  "absetzen_ok": true,
+  "offen_frei": true,
+  "variante": "B",
+  "ziel_t1_grad": 0.0,
+  "tau_t1_Nm": 0.0,
+  "kp_daumen": 2.0,
+  "ende_fn_t1_N": 0.0,
+  "ende_fn_glieder": {
+   "thumb_0": 0.0,
+   "thumb_1": 0.0,
+   "thumb_2": 0.0,
+   "index_0": 0.0,
+   "index_1": 0.0,
+   "middle_0": 0.0,
+   "middle_1": 0.0,
+   "palm": 0.0
+  },
+  "ende_abst_t1_mm": 0.01,
+  "ende_abst_offen_mm": 0.39,
+  "ende_m_t1_Nm": 0.0058,
+  "fn_phasen": {
+   "Schliessen": {
+    "thumb_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "thumb_1": {
+     "mittel": 0.141,
+     "max": 2.003,
+     "ende": 2.003
+    },
+    "thumb_2": {
+     "mittel": 6.151,
+     "max": 9.118,
+     "ende": 7.706
+    },
+    "index_0": {
+     "mittel": 1.848,
+     "max": 6.594,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 2.026,
+     "max": 8.661,
+     "ende": 8.028
+    },
+    "middle_0": {
+     "mittel": 0.055,
+     "max": 1.973,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 2.129,
+     "max": 8.804,
+     "ende": 7.646
+    },
+    "palm": {
+     "mittel": 0.297,
+     "max": 4.668,
+     "ende": 0.0
+    }
+   },
+   "Halten": {
+    "thumb_0": {
+     "mittel": 4.908,
+     "max": 7.646,
+     "ende": 4.183
+    },
+    "thumb_1": {
+     "mittel": 4.421,
+     "max": 6.264,
+     "ende": 4.925
+    },
+    "thumb_2": {
+     "mittel": 7.226,
+     "max": 7.829,
+     "ende": 7.457
+    },
+    "index_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 7.593,
+     "max": 9.141,
+     "ende": 7.606
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 7.505,
+     "max": 8.6,
+     "ende": 7.587
+    },
+    "palm": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    }
+   },
+   "Absetzen": {
+    "thumb_0": {
+     "mittel": 4.623,
+     "max": 7.61,
+     "ende": 5.803
+    },
+    "thumb_1": {
+     "mittel": 5.432,
+     "max": 6.524,
+     "ende": 5.914
+    },
+    "thumb_2": {
+     "mittel": 7.445,
+     "max": 7.974,
+     "ende": 7.187
+    },
+    "index_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 7.712,
+     "max": 8.491,
+     "ende": 7.793
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 7.576,
+     "max": 8.142,
+     "ende": 7.612
+    },
+    "palm": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    }
+   },
+   "Oeffnen": {
+    "thumb_0": {
+     "mittel": 0.12,
+     "max": 7.881,
+     "ende": 0.0
+    },
+    "thumb_1": {
+     "mittel": 7.456,
+     "max": 16.668,
+     "ende": 0.0
+    },
+    "thumb_2": {
+     "mittel": 0.359,
+     "max": 7.413,
+     "ende": 0.0
+    },
+    "index_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 3.757,
+     "max": 8.81,
+     "ende": 0.0
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 3.751,
+     "max": 8.704,
+     "ende": 0.0
+    },
+    "palm": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    }
+   }
+  },
+  "oeffnen_abst_t1_min_mm": -1.28,
+  "oeffnen_abst_offen_anfang_mm": -15.21,
+  "oeffnen_abst_offen_min_mm": -15.21,
+  "oeffnen_verschub_ende_mm": 16.16
+ },
+ {
+  "masse": 1.0,
+  "hub_m": 0.2,
+  "schliessen_verschub_mm": 20.825994177137897,
+  "schliessen_kipp_grad": 7.136061797054534,
+  "schliessen_kontakte": 7,
+  "halten_absinken_mm": -2.4474076913241216,
+  "halten_kipp_max_grad": 4.660544419695594,
+  "halten_kontakte_min": 7,
+  "halten_kontakte_mittel": 9.342,
+  "halten_normalkraft_N": 31.65382586343262,
+  "halten_tischkraft_N": 0.0,
+  "halten_verschub_mm": 2.5551709580053044,
+  "absinken_gesamt_mm": -2.956677520873696,
+  "objekt_hub_mm": 205.7400367529456,
+  "tischkontakte_oben": 0,
+  "gefallen": false,
+  "offen_kontakte_max": 0,
+  "oeffnen_verschub_mm": 16.353666307667506,
+  "oeffnen_verschub_max_mm": 16.37891662540999,
+  "oeffnen_kipp_max_grad": 1.7948259788905045,
+  "ende_kraft_hand_N": 0.0,
+  "ende_thumb1_grad": -0.0002577745643331616,
+  "ende_xy_verschub_mm": 8.853696195487597,
+  "ende_kipp_grad": 0.019148101212367857,
+  "ende_kontakte_hand": 0,
+  "ende_kontakte_tisch": 4,
+  "ende_tischkraft_N": 9.809101340562835,
+  "ende_dz_mm": -0.10883281416373958,
+  "tau_max_Nm": [
+   0.11644935562248244,
+   0.49,
+   0.43483156481781765,
+   0.49,
+   0.30277655018082994,
+   0.49,
+   0.31064921056069206
+  ],
+  "grenze_Nm": [
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49
+  ],
+  "tau_ok": true,
+  "abstand_start_mm": 6.499663603804936,
+  "objekt_x": 0.115,
+  "objekt_y": -0.06,
+  "oeffnen": "daumen_zuerst",
+  "wegheben_m": 0.0,
+  "mu": 0.6,
+  "folge": "daumen_zuerst",
+  "grenze": "0,49",
+  "folgt": true,
+  "halten_ok": true,
+  "absetzen_ok": true,
+  "offen_frei": true,
+  "variante": "B",
+  "ziel_t1_grad": 0.0,
+  "tau_t1_Nm": 0.0,
+  "kp_daumen": 5.0,
+  "ende_fn_t1_N": 0.0,
+  "ende_fn_glieder": {
+   "thumb_0": 0.0,
+   "thumb_1": 0.0,
+   "thumb_2": 0.0,
+   "index_0": 0.0,
+   "index_1": 0.0,
+   "middle_0": 0.0,
+   "middle_1": 0.0,
+   "palm": 0.0
+  },
+  "ende_abst_t1_mm": 0.02,
+  "ende_abst_offen_mm": 0.48,
+  "ende_m_t1_Nm": 0.0,
+  "fn_phasen": {
+   "Schliessen": {
+    "thumb_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "thumb_1": {
+     "mittel": 0.141,
+     "max": 2.003,
+     "ende": 2.003
+    },
+    "thumb_2": {
+     "mittel": 6.151,
+     "max": 9.118,
+     "ende": 7.706
+    },
+    "index_0": {
+     "mittel": 1.848,
+     "max": 6.594,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 2.026,
+     "max": 8.661,
+     "ende": 8.028
+    },
+    "middle_0": {
+     "mittel": 0.055,
+     "max": 1.973,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 2.129,
+     "max": 8.804,
+     "ende": 7.646
+    },
+    "palm": {
+     "mittel": 0.297,
+     "max": 4.668,
+     "ende": 0.0
+    }
+   },
+   "Halten": {
+    "thumb_0": {
+     "mittel": 4.908,
+     "max": 7.646,
+     "ende": 4.183
+    },
+    "thumb_1": {
+     "mittel": 4.421,
+     "max": 6.264,
+     "ende": 4.925
+    },
+    "thumb_2": {
+     "mittel": 7.226,
+     "max": 7.829,
+     "ende": 7.457
+    },
+    "index_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 7.593,
+     "max": 9.141,
+     "ende": 7.606
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 7.505,
+     "max": 8.6,
+     "ende": 7.587
+    },
+    "palm": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    }
+   },
+   "Absetzen": {
+    "thumb_0": {
+     "mittel": 4.623,
+     "max": 7.61,
+     "ende": 5.803
+    },
+    "thumb_1": {
+     "mittel": 5.432,
+     "max": 6.524,
+     "ende": 5.914
+    },
+    "thumb_2": {
+     "mittel": 7.445,
+     "max": 7.974,
+     "ende": 7.187
+    },
+    "index_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 7.712,
+     "max": 8.491,
+     "ende": 7.793
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 7.576,
+     "max": 8.142,
+     "ende": 7.612
+    },
+    "palm": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    }
+   },
+   "Oeffnen": {
+    "thumb_0": {
+     "mittel": 0.15,
+     "max": 7.541,
+     "ende": 0.0
+    },
+    "thumb_1": {
+     "mittel": 7.296,
+     "max": 16.706,
+     "ende": 0.0
+    },
+    "thumb_2": {
+     "mittel": 0.386,
+     "max": 11.37,
+     "ende": 0.0
+    },
+    "index_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 3.807,
+     "max": 9.073,
+     "ende": 0.0
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 3.832,
+     "max": 9.207,
+     "ende": 0.0
+    },
+    "palm": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    }
+   }
+  },
+  "oeffnen_abst_t1_min_mm": -1.27,
+  "oeffnen_abst_offen_anfang_mm": -15.21,
+  "oeffnen_abst_offen_min_mm": -15.27,
+  "oeffnen_verschub_ende_mm": 16.35
+ },
+ {
+  "masse": 1.0,
+  "hub_m": 0.2,
+  "schliessen_verschub_mm": 20.825994177137897,
+  "schliessen_kipp_grad": 7.136061797054534,
+  "schliessen_kontakte": 7,
+  "halten_absinken_mm": -2.4474076913241216,
+  "halten_kipp_max_grad": 4.660544419695594,
+  "halten_kontakte_min": 7,
+  "halten_kontakte_mittel": 9.342,
+  "halten_normalkraft_N": 31.65382586343262,
+  "halten_tischkraft_N": 0.0,
+  "halten_verschub_mm": 2.5551709580053044,
+  "absinken_gesamt_mm": -2.956677520873696,
+  "objekt_hub_mm": 205.7400367529456,
+  "tischkontakte_oben": 0,
+  "gefallen": false,
+  "offen_kontakte_max": 0,
+  "oeffnen_verschub_mm": 16.409994901905492,
+  "oeffnen_verschub_max_mm": 16.43778239617228,
+  "oeffnen_kipp_max_grad": 1.800250966234531,
+  "ende_kraft_hand_N": 0.0,
+  "ende_thumb1_grad": -5.8821211065758e-05,
+  "ende_xy_verschub_mm": 9.274209550137943,
+  "ende_kipp_grad": 0.020418448765914535,
+  "ende_kontakte_hand": 0,
+  "ende_kontakte_tisch": 4,
+  "ende_tischkraft_N": 9.814714341595641,
+  "ende_dz_mm": -0.10883112252924043,
+  "tau_max_Nm": [
+   0.11644935562248244,
+   0.49,
+   0.49,
+   0.49,
+   0.303140122052264,
+   0.49,
+   0.31108713850097147
+  ],
+  "grenze_Nm": [
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49
+  ],
+  "tau_ok": true,
+  "abstand_start_mm": 6.499663603804936,
+  "objekt_x": 0.115,
+  "objekt_y": -0.06,
+  "oeffnen": "daumen_zuerst",
+  "wegheben_m": 0.0,
+  "mu": 0.6,
+  "folge": "daumen_zuerst",
+  "grenze": "0,49",
+  "folgt": true,
+  "halten_ok": true,
+  "absetzen_ok": true,
+  "offen_frei": true,
+  "variante": "B",
+  "ziel_t1_grad": 0.0,
+  "tau_t1_Nm": 0.0,
+  "kp_daumen": 10.0,
+  "ende_fn_t1_N": 0.0,
+  "ende_fn_glieder": {
+   "thumb_0": 0.0,
+   "thumb_1": 0.0,
+   "thumb_2": 0.0,
+   "index_0": 0.0,
+   "index_1": 0.0,
+   "middle_0": 0.0,
+   "middle_1": 0.0,
+   "palm": 0.0
+  },
+  "ende_abst_t1_mm": 0.01,
+  "ende_abst_offen_mm": 0.38,
+  "ende_m_t1_Nm": 0.0,
+  "fn_phasen": {
+   "Schliessen": {
+    "thumb_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "thumb_1": {
+     "mittel": 0.141,
+     "max": 2.003,
+     "ende": 2.003
+    },
+    "thumb_2": {
+     "mittel": 6.151,
+     "max": 9.118,
+     "ende": 7.706
+    },
+    "index_0": {
+     "mittel": 1.848,
+     "max": 6.594,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 2.026,
+     "max": 8.661,
+     "ende": 8.028
+    },
+    "middle_0": {
+     "mittel": 0.055,
+     "max": 1.973,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 2.129,
+     "max": 8.804,
+     "ende": 7.646
+    },
+    "palm": {
+     "mittel": 0.297,
+     "max": 4.668,
+     "ende": 0.0
+    }
+   },
+   "Halten": {
+    "thumb_0": {
+     "mittel": 4.908,
+     "max": 7.646,
+     "ende": 4.183
+    },
+    "thumb_1": {
+     "mittel": 4.421,
+     "max": 6.264,
+     "ende": 4.925
+    },
+    "thumb_2": {
+     "mittel": 7.226,
+     "max": 7.829,
+     "ende": 7.457
+    },
+    "index_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 7.593,
+     "max": 9.141,
+     "ende": 7.606
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 7.505,
+     "max": 8.6,
+     "ende": 7.587
+    },
+    "palm": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    }
+   },
+   "Absetzen": {
+    "thumb_0": {
+     "mittel": 4.623,
+     "max": 7.61,
+     "ende": 5.803
+    },
+    "thumb_1": {
+     "mittel": 5.432,
+     "max": 6.524,
+     "ende": 5.914
+    },
+    "thumb_2": {
+     "mittel": 7.445,
+     "max": 7.974,
+     "ende": 7.187
+    },
+    "index_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 7.712,
+     "max": 8.491,
+     "ende": 7.793
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 7.576,
+     "max": 8.142,
+     "ende": 7.612
+    },
+    "palm": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    }
+   },
+   "Oeffnen": {
+    "thumb_0": {
+     "mittel": 0.175,
+     "max": 10.897,
+     "ende": 0.0
+    },
+    "thumb_1": {
+     "mittel": 7.245,
+     "max": 16.711,
+     "ende": 0.0
+    },
+    "thumb_2": {
+     "mittel": 0.402,
+     "max": 13.786,
+     "ende": 0.0
+    },
+    "index_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 3.841,
+     "max": 9.083,
+     "ende": 0.0
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 3.835,
+     "max": 9.164,
+     "ende": 0.0
+    },
+    "palm": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    }
+   }
+  },
+  "oeffnen_abst_t1_min_mm": -1.23,
+  "oeffnen_abst_offen_anfang_mm": -15.21,
+  "oeffnen_abst_offen_min_mm": -15.32,
+  "oeffnen_verschub_ende_mm": 16.41
+ },
+ {
+  "masse": 1.0,
+  "hub_m": 0.2,
+  "schliessen_verschub_mm": 20.825994177137897,
+  "schliessen_kipp_grad": 7.136061797054534,
+  "schliessen_kontakte": 7,
+  "halten_absinken_mm": -2.4474076913241216,
+  "halten_kipp_max_grad": 4.660544419695594,
+  "halten_kontakte_min": 7,
+  "halten_kontakte_mittel": 9.342,
+  "halten_normalkraft_N": 31.65382586343262,
+  "halten_tischkraft_N": 0.0,
+  "halten_verschub_mm": 2.5551709580053044,
+  "absinken_gesamt_mm": -2.956677520873696,
+  "objekt_hub_mm": 205.7400367529456,
+  "tischkontakte_oben": 0,
+  "gefallen": false,
+  "offen_kontakte_max": 0,
+  "oeffnen_verschub_mm": 16.43168645867994,
+  "oeffnen_verschub_max_mm": 16.444550051108084,
+  "oeffnen_kipp_max_grad": 1.7778344136362907,
+  "ende_kraft_hand_N": 0.0,
+  "ende_thumb1_grad": -1.1896738411621275e-05,
+  "ende_xy_verschub_mm": 9.396385022708671,
+  "ende_kipp_grad": 0.013219963721588618,
+  "ende_kontakte_hand": 0,
+  "ende_kontakte_tisch": 4,
+  "ende_tischkraft_N": 9.81205823356993,
+  "ende_dz_mm": -0.10843752836142695,
+  "tau_max_Nm": [
+   0.1904808158004659,
+   0.49,
+   0.49,
+   0.49,
+   0.30950766609042846,
+   0.49,
+   0.31163107117452976
+  ],
+  "grenze_Nm": [
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49
+  ],
+  "tau_ok": true,
+  "abstand_start_mm": 6.499663603804936,
+  "objekt_x": 0.115,
+  "objekt_y": -0.06,
+  "oeffnen": "daumen_zuerst",
+  "wegheben_m": 0.0,
+  "mu": 0.6,
+  "folge": "daumen_zuerst",
+  "grenze": "0,49",
+  "folgt": true,
+  "halten_ok": true,
+  "absetzen_ok": true,
+  "offen_frei": true,
+  "variante": "B",
+  "ziel_t1_grad": 0.0,
+  "tau_t1_Nm": 0.0,
+  "kp_daumen": 20.0,
+  "ende_fn_t1_N": 0.0,
+  "ende_fn_glieder": {
+   "thumb_0": 0.0,
+   "thumb_1": 0.0,
+   "thumb_2": 0.0,
+   "index_0": 0.0,
+   "index_1": 0.0,
+   "middle_0": 0.0,
+   "middle_1": 0.0,
+   "palm": 0.0
+  },
+  "ende_abst_t1_mm": 0.01,
+  "ende_abst_offen_mm": 0.35,
+  "ende_m_t1_Nm": 0.0,
+  "fn_phasen": {
+   "Schliessen": {
+    "thumb_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "thumb_1": {
+     "mittel": 0.141,
+     "max": 2.003,
+     "ende": 2.003
+    },
+    "thumb_2": {
+     "mittel": 6.151,
+     "max": 9.118,
+     "ende": 7.706
+    },
+    "index_0": {
+     "mittel": 1.848,
+     "max": 6.594,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 2.026,
+     "max": 8.661,
+     "ende": 8.028
+    },
+    "middle_0": {
+     "mittel": 0.055,
+     "max": 1.973,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 2.129,
+     "max": 8.804,
+     "ende": 7.646
+    },
+    "palm": {
+     "mittel": 0.297,
+     "max": 4.668,
+     "ende": 0.0
+    }
+   },
+   "Halten": {
+    "thumb_0": {
+     "mittel": 4.908,
+     "max": 7.646,
+     "ende": 4.183
+    },
+    "thumb_1": {
+     "mittel": 4.421,
+     "max": 6.264,
+     "ende": 4.925
+    },
+    "thumb_2": {
+     "mittel": 7.226,
+     "max": 7.829,
+     "ende": 7.457
+    },
+    "index_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 7.593,
+     "max": 9.141,
+     "ende": 7.606
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 7.505,
+     "max": 8.6,
+     "ende": 7.587
+    },
+    "palm": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    }
+   },
+   "Absetzen": {
+    "thumb_0": {
+     "mittel": 4.623,
+     "max": 7.61,
+     "ende": 5.803
+    },
+    "thumb_1": {
+     "mittel": 5.432,
+     "max": 6.524,
+     "ende": 5.914
+    },
+    "thumb_2": {
+     "mittel": 7.445,
+     "max": 7.974,
+     "ende": 7.187
+    },
+    "index_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 7.712,
+     "max": 8.491,
+     "ende": 7.793
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 7.576,
+     "max": 8.142,
+     "ende": 7.612
+    },
+    "palm": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    }
+   },
+   "Oeffnen": {
+    "thumb_0": {
+     "mittel": 0.197,
+     "max": 13.863,
+     "ende": 0.0
+    },
+    "thumb_1": {
+     "mittel": 7.211,
+     "max": 16.626,
+     "ende": 0.0
+    },
+    "thumb_2": {
+     "mittel": 0.417,
+     "max": 14.875,
+     "ende": 0.0
+    },
+    "index_0": {
+     "mittel": 0.001,
+     "max": 0.361,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 3.847,
+     "max": 8.804,
+     "ende": 0.0
+    },
+    "middle_0": {
+     "mittel": 0.003,
+     "max": 1.805,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 3.851,
+     "max": 9.065,
+     "ende": 0.0
+    },
+    "palm": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    }
+   }
+  },
+  "oeffnen_abst_t1_min_mm": -1.23,
+  "oeffnen_abst_offen_anfang_mm": -15.21,
+  "oeffnen_abst_offen_min_mm": -15.36,
+  "oeffnen_verschub_ende_mm": 16.43
+ },
+ {
+  "masse": 1.0,
+  "hub_m": 0.2,
+  "schliessen_verschub_mm": 20.825994177137897,
+  "schliessen_kipp_grad": 7.136061797054534,
+  "schliessen_kontakte": 7,
+  "halten_absinken_mm": -2.4474076913241216,
+  "halten_kipp_max_grad": 4.660544419695594,
+  "halten_kontakte_min": 7,
+  "halten_kontakte_mittel": 9.342,
+  "halten_normalkraft_N": 31.65382586343262,
+  "halten_tischkraft_N": 0.0,
+  "halten_verschub_mm": 2.5551709580053044,
+  "absinken_gesamt_mm": -2.956677520873696,
+  "objekt_hub_mm": 205.7400367529456,
+  "tischkontakte_oben": 0,
+  "gefallen": false,
+  "offen_kontakte_max": 0,
+  "oeffnen_verschub_mm": 6.374869925614154,
+  "oeffnen_verschub_max_mm": 8.820870547242137,
+  "oeffnen_kipp_max_grad": 7.566769425245513,
+  "ende_kraft_hand_N": 0.0,
+  "ende_thumb1_grad": -40.00955668646669,
+  "ende_xy_verschub_mm": 19.29307819349073,
+  "ende_kipp_grad": 0.01665872187811019,
+  "ende_kontakte_hand": 0,
+  "ende_kontakte_tisch": 4,
+  "ende_tischkraft_N": 9.811987037012656,
+  "ende_dz_mm": -0.10854518374170397,
+  "tau_max_Nm": [
+   0.11644935562248244,
+   0.49,
+   0.3360873660567283,
+   0.49,
+   0.3688094599994532,
+   0.49,
+   0.40462449461787375
+  ],
+  "grenze_Nm": [
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49
+  ],
+  "tau_ok": true,
+  "abstand_start_mm": 6.499663603804936,
+  "objekt_x": 0.115,
+  "objekt_y": -0.06,
+  "oeffnen": "daumen_zuerst",
+  "wegheben_m": 0.0,
+  "mu": 0.6,
+  "folge": "daumen_zuerst",
+  "grenze": "0,49",
+  "folgt": true,
+  "halten_ok": true,
+  "absetzen_ok": true,
+  "offen_frei": true,
+  "variante": "B",
+  "ziel_t1_grad": -40.0,
+  "tau_t1_Nm": 0.0,
+  "kp_daumen": 2.0,
+  "ende_fn_t1_N": 0.0,
+  "ende_fn_glieder": {
+   "thumb_0": 0.0,
+   "thumb_1": 0.0,
+   "thumb_2": 0.0,
+   "index_0": 0.0,
+   "index_1": 0.0,
+   "middle_0": 0.0,
+   "middle_1": 0.0,
+   "palm": 0.0
+  },
+  "ende_abst_t1_mm": 5.54,
+  "ende_abst_offen_mm": -10.75,
+  "ende_m_t1_Nm": 0.0003,
+  "fn_phasen": {
+   "Schliessen": {
+    "thumb_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "thumb_1": {
+     "mittel": 0.141,
+     "max": 2.003,
+     "ende": 2.003
+    },
+    "thumb_2": {
+     "mittel": 6.151,
+     "max": 9.118,
+     "ende": 7.706
+    },
+    "index_0": {
+     "mittel": 1.848,
+     "max": 6.594,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 2.026,
+     "max": 8.661,
+     "ende": 8.028
+    },
+    "middle_0": {
+     "mittel": 0.055,
+     "max": 1.973,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 2.129,
+     "max": 8.804,
+     "ende": 7.646
+    },
+    "palm": {
+     "mittel": 0.297,
+     "max": 4.668,
+     "ende": 0.0
+    }
+   },
+   "Halten": {
+    "thumb_0": {
+     "mittel": 4.908,
+     "max": 7.646,
+     "ende": 4.183
+    },
+    "thumb_1": {
+     "mittel": 4.421,
+     "max": 6.264,
+     "ende": 4.925
+    },
+    "thumb_2": {
+     "mittel": 7.226,
+     "max": 7.829,
+     "ende": 7.457
+    },
+    "index_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 7.593,
+     "max": 9.141,
+     "ende": 7.606
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 7.505,
+     "max": 8.6,
+     "ende": 7.587
+    },
+    "palm": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    }
+   },
+   "Absetzen": {
+    "thumb_0": {
+     "mittel": 4.623,
+     "max": 7.61,
+     "ende": 5.803
+    },
+    "thumb_1": {
+     "mittel": 5.432,
+     "max": 6.524,
+     "ende": 5.914
+    },
+    "thumb_2": {
+     "mittel": 7.445,
+     "max": 7.974,
+     "ende": 7.187
+    },
+    "index_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 7.712,
+     "max": 8.491,
+     "ende": 7.793
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 7.576,
+     "max": 8.142,
+     "ende": 7.612
+    },
+    "palm": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    }
+   },
+   "Oeffnen": {
+    "thumb_0": {
+     "mittel": 4.043,
+     "max": 21.298,
+     "ende": 0.0
+    },
+    "thumb_1": {
+     "mittel": 3.059,
+     "max": 16.389,
+     "ende": 0.0
+    },
+    "thumb_2": {
+     "mittel": 0.352,
+     "max": 7.413,
+     "ende": 0.0
+    },
+    "index_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 3.318,
+     "max": 9.194,
+     "ende": 0.0
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 3.65,
+     "max": 9.452,
+     "ende": 0.0
+    },
+    "palm": {
+     "mittel": 0.218,
+     "max": 6.408,
+     "ende": 0.0
+    }
+   }
+  },
+  "oeffnen_abst_t1_min_mm": -1.35,
+  "oeffnen_abst_offen_anfang_mm": -15.21,
+  "oeffnen_abst_offen_min_mm": -22.89,
+  "oeffnen_verschub_ende_mm": 6.37
+ },
+ {
+  "masse": 1.0,
+  "hub_m": 0.2,
+  "schliessen_verschub_mm": 20.825994177137897,
+  "schliessen_kipp_grad": 7.136061797054534,
+  "schliessen_kontakte": 7,
+  "halten_absinken_mm": -2.4474076913241216,
+  "halten_kipp_max_grad": 4.660544419695594,
+  "halten_kontakte_min": 7,
+  "halten_kontakte_mittel": 9.342,
+  "halten_normalkraft_N": 31.65382586343262,
+  "halten_tischkraft_N": 0.0,
+  "halten_verschub_mm": 2.5551709580053044,
+  "absinken_gesamt_mm": -2.956677520873696,
+  "objekt_hub_mm": 205.7400367529456,
+  "tischkontakte_oben": 0,
+  "gefallen": false,
+  "offen_kontakte_max": 0,
+  "oeffnen_verschub_mm": 6.477837522500206,
+  "oeffnen_verschub_max_mm": 9.33876177603505,
+  "oeffnen_kipp_max_grad": 7.4767520684434485,
+  "ende_kraft_hand_N": 0.0,
+  "ende_thumb1_grad": -40.00150976139982,
+  "ende_xy_verschub_mm": 19.31059947899828,
+  "ende_kipp_grad": 0.01741938224719699,
+  "ende_kontakte_hand": 0,
+  "ende_kontakte_tisch": 4,
+  "ende_tischkraft_N": 9.81102796822473,
+  "ende_dz_mm": -0.10855880151539044,
+  "tau_max_Nm": [
+   0.12198664085675762,
+   0.49,
+   0.43483156481781765,
+   0.49,
+   0.3726173097903831,
+   0.49,
+   0.39635032641260465
+  ],
+  "grenze_Nm": [
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49
+  ],
+  "tau_ok": true,
+  "abstand_start_mm": 6.499663603804936,
+  "objekt_x": 0.115,
+  "objekt_y": -0.06,
+  "oeffnen": "daumen_zuerst",
+  "wegheben_m": 0.0,
+  "mu": 0.6,
+  "folge": "daumen_zuerst",
+  "grenze": "0,49",
+  "folgt": true,
+  "halten_ok": true,
+  "absetzen_ok": true,
+  "offen_frei": true,
+  "variante": "B",
+  "ziel_t1_grad": -40.0,
+  "tau_t1_Nm": 0.0,
+  "kp_daumen": 5.0,
+  "ende_fn_t1_N": 0.0,
+  "ende_fn_glieder": {
+   "thumb_0": 0.0,
+   "thumb_1": 0.0,
+   "thumb_2": 0.0,
+   "index_0": 0.0,
+   "index_1": 0.0,
+   "middle_0": 0.0,
+   "middle_1": 0.0,
+   "palm": 0.0
+  },
+  "ende_abst_t1_mm": 5.59,
+  "ende_abst_offen_mm": -10.73,
+  "ende_m_t1_Nm": 0.0001,
+  "fn_phasen": {
+   "Schliessen": {
+    "thumb_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "thumb_1": {
+     "mittel": 0.141,
+     "max": 2.003,
+     "ende": 2.003
+    },
+    "thumb_2": {
+     "mittel": 6.151,
+     "max": 9.118,
+     "ende": 7.706
+    },
+    "index_0": {
+     "mittel": 1.848,
+     "max": 6.594,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 2.026,
+     "max": 8.661,
+     "ende": 8.028
+    },
+    "middle_0": {
+     "mittel": 0.055,
+     "max": 1.973,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 2.129,
+     "max": 8.804,
+     "ende": 7.646
+    },
+    "palm": {
+     "mittel": 0.297,
+     "max": 4.668,
+     "ende": 0.0
+    }
+   },
+   "Halten": {
+    "thumb_0": {
+     "mittel": 4.908,
+     "max": 7.646,
+     "ende": 4.183
+    },
+    "thumb_1": {
+     "mittel": 4.421,
+     "max": 6.264,
+     "ende": 4.925
+    },
+    "thumb_2": {
+     "mittel": 7.226,
+     "max": 7.829,
+     "ende": 7.457
+    },
+    "index_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 7.593,
+     "max": 9.141,
+     "ende": 7.606
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 7.505,
+     "max": 8.6,
+     "ende": 7.587
+    },
+    "palm": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    }
+   },
+   "Absetzen": {
+    "thumb_0": {
+     "mittel": 4.623,
+     "max": 7.61,
+     "ende": 5.803
+    },
+    "thumb_1": {
+     "mittel": 5.432,
+     "max": 6.524,
+     "ende": 5.914
+    },
+    "thumb_2": {
+     "mittel": 7.445,
+     "max": 7.974,
+     "ende": 7.187
+    },
+    "index_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 7.712,
+     "max": 8.491,
+     "ende": 7.793
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 7.576,
+     "max": 8.142,
+     "ende": 7.612
+    },
+    "palm": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    }
+   },
+   "Oeffnen": {
+    "thumb_0": {
+     "mittel": 3.453,
+     "max": 18.528,
+     "ende": 0.0
+    },
+    "thumb_1": {
+     "mittel": 3.206,
+     "max": 16.538,
+     "ende": 0.0
+    },
+    "thumb_2": {
+     "mittel": 0.386,
+     "max": 11.37,
+     "ende": 0.0
+    },
+    "index_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 3.307,
+     "max": 9.023,
+     "ende": 0.0
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 3.62,
+     "max": 9.676,
+     "ende": 0.0
+    },
+    "palm": {
+     "mittel": 0.28,
+     "max": 10.284,
+     "ende": 0.0
+    }
+   }
+  },
+  "oeffnen_abst_t1_min_mm": -1.31,
+  "oeffnen_abst_offen_anfang_mm": -15.21,
+  "oeffnen_abst_offen_min_mm": -22.87,
+  "oeffnen_verschub_ende_mm": 6.48
+ },
+ {
+  "masse": 1.0,
+  "hub_m": 0.2,
+  "schliessen_verschub_mm": 20.825994177137897,
+  "schliessen_kipp_grad": 7.136061797054534,
+  "schliessen_kontakte": 7,
+  "halten_absinken_mm": -2.4474076913241216,
+  "halten_kipp_max_grad": 4.660544419695594,
+  "halten_kontakte_min": 7,
+  "halten_kontakte_mittel": 9.342,
+  "halten_normalkraft_N": 31.65382586343262,
+  "halten_tischkraft_N": 0.0,
+  "halten_verschub_mm": 2.5551709580053044,
+  "absinken_gesamt_mm": -2.956677520873696,
+  "objekt_hub_mm": 205.7400367529456,
+  "tischkontakte_oben": 0,
+  "gefallen": false,
+  "offen_kontakte_max": 0,
+  "oeffnen_verschub_mm": 6.527192704712663,
+  "oeffnen_verschub_max_mm": 9.462935200402464,
+  "oeffnen_kipp_max_grad": 7.6253474843941484,
+  "ende_kraft_hand_N": 0.0,
+  "ende_thumb1_grad": -40.00036944503958,
+  "ende_xy_verschub_mm": 19.300607425261248,
+  "ende_kipp_grad": 0.01691950130896978,
+  "ende_kontakte_hand": 0,
+  "ende_kontakte_tisch": 4,
+  "ende_tischkraft_N": 9.811586072579056,
+  "ende_dz_mm": -0.10848566150045702,
+  "tau_max_Nm": [
+   0.17035373409693205,
+   0.49,
+   0.49,
+   0.49,
+   0.3667155734753614,
+   0.49,
+   0.4144896497160894
+  ],
+  "grenze_Nm": [
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49
+  ],
+  "tau_ok": true,
+  "abstand_start_mm": 6.499663603804936,
+  "objekt_x": 0.115,
+  "objekt_y": -0.06,
+  "oeffnen": "daumen_zuerst",
+  "wegheben_m": 0.0,
+  "mu": 0.6,
+  "folge": "daumen_zuerst",
+  "grenze": "0,49",
+  "folgt": true,
+  "halten_ok": true,
+  "absetzen_ok": true,
+  "offen_frei": true,
+  "variante": "B",
+  "ziel_t1_grad": -40.0,
+  "tau_t1_Nm": 0.0,
+  "kp_daumen": 10.0,
+  "ende_fn_t1_N": 0.0,
+  "ende_fn_glieder": {
+   "thumb_0": 0.0,
+   "thumb_1": 0.0,
+   "thumb_2": 0.0,
+   "index_0": 0.0,
+   "index_1": 0.0,
+   "middle_0": 0.0,
+   "middle_1": 0.0,
+   "palm": 0.0
+  },
+  "ende_abst_t1_mm": 5.63,
+  "ende_abst_offen_mm": -10.7,
+  "ende_m_t1_Nm": 0.0001,
+  "fn_phasen": {
+   "Schliessen": {
+    "thumb_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "thumb_1": {
+     "mittel": 0.141,
+     "max": 2.003,
+     "ende": 2.003
+    },
+    "thumb_2": {
+     "mittel": 6.151,
+     "max": 9.118,
+     "ende": 7.706
+    },
+    "index_0": {
+     "mittel": 1.848,
+     "max": 6.594,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 2.026,
+     "max": 8.661,
+     "ende": 8.028
+    },
+    "middle_0": {
+     "mittel": 0.055,
+     "max": 1.973,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 2.129,
+     "max": 8.804,
+     "ende": 7.646
+    },
+    "palm": {
+     "mittel": 0.297,
+     "max": 4.668,
+     "ende": 0.0
+    }
+   },
+   "Halten": {
+    "thumb_0": {
+     "mittel": 4.908,
+     "max": 7.646,
+     "ende": 4.183
+    },
+    "thumb_1": {
+     "mittel": 4.421,
+     "max": 6.264,
+     "ende": 4.925
+    },
+    "thumb_2": {
+     "mittel": 7.226,
+     "max": 7.829,
+     "ende": 7.457
+    },
+    "index_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 7.593,
+     "max": 9.141,
+     "ende": 7.606
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 7.505,
+     "max": 8.6,
+     "ende": 7.587
+    },
+    "palm": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    }
+   },
+   "Absetzen": {
+    "thumb_0": {
+     "mittel": 4.623,
+     "max": 7.61,
+     "ende": 5.803
+    },
+    "thumb_1": {
+     "mittel": 5.432,
+     "max": 6.524,
+     "ende": 5.914
+    },
+    "thumb_2": {
+     "mittel": 7.445,
+     "max": 7.974,
+     "ende": 7.187
+    },
+    "index_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 7.712,
+     "max": 8.491,
+     "ende": 7.793
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 7.576,
+     "max": 8.142,
+     "ende": 7.612
+    },
+    "palm": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    }
+   },
+   "Oeffnen": {
+    "thumb_0": {
+     "mittel": 3.082,
+     "max": 18.393,
+     "ende": 0.0
+    },
+    "thumb_1": {
+     "mittel": 3.49,
+     "max": 16.621,
+     "ende": 0.0
+    },
+    "thumb_2": {
+     "mittel": 0.402,
+     "max": 13.786,
+     "ende": 0.0
+    },
+    "index_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 3.272,
+     "max": 9.083,
+     "ende": 0.0
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 3.593,
+     "max": 8.913,
+     "ende": 0.0
+    },
+    "palm": {
+     "mittel": 0.34,
+     "max": 11.882,
+     "ende": 0.0
+    }
+   }
+  },
+  "oeffnen_abst_t1_min_mm": -1.28,
+  "oeffnen_abst_offen_anfang_mm": -15.21,
+  "oeffnen_abst_offen_min_mm": -23.11,
+  "oeffnen_verschub_ende_mm": 6.53
+ },
+ {
+  "masse": 1.0,
+  "hub_m": 0.2,
+  "schliessen_verschub_mm": 20.825994177137897,
+  "schliessen_kipp_grad": 7.136061797054534,
+  "schliessen_kontakte": 7,
+  "halten_absinken_mm": -2.4474076913241216,
+  "halten_kipp_max_grad": 4.660544419695594,
+  "halten_kontakte_min": 7,
+  "halten_kontakte_mittel": 9.342,
+  "halten_normalkraft_N": 31.65382586343262,
+  "halten_tischkraft_N": 0.0,
+  "halten_verschub_mm": 2.5551709580053044,
+  "absinken_gesamt_mm": -2.956677520873696,
+  "objekt_hub_mm": 205.7400367529456,
+  "tischkontakte_oben": 0,
+  "gefallen": false,
+  "offen_kontakte_max": 0,
+  "oeffnen_verschub_mm": 6.523619280436544,
+  "oeffnen_verschub_max_mm": 9.301499107728155,
+  "oeffnen_kipp_max_grad": 7.522059775843941,
+  "ende_kraft_hand_N": 0.0,
+  "ende_thumb1_grad": -40.000088370545804,
+  "ende_xy_verschub_mm": 19.311641807974475,
+  "ende_kipp_grad": 0.013500206581130785,
+  "ende_kontakte_hand": 0,
+  "ende_kontakte_tisch": 4,
+  "ende_tischkraft_N": 9.811274374397035,
+  "ende_dz_mm": -0.10838755197228878,
+  "tau_max_Nm": [
+   0.1904808158004659,
+   0.49,
+   0.49,
+   0.49,
+   0.3654431412705116,
+   0.49,
+   0.4146393144118862
+  ],
+  "grenze_Nm": [
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49
+  ],
+  "tau_ok": true,
+  "abstand_start_mm": 6.499663603804936,
+  "objekt_x": 0.115,
+  "objekt_y": -0.06,
+  "oeffnen": "daumen_zuerst",
+  "wegheben_m": 0.0,
+  "mu": 0.6,
+  "folge": "daumen_zuerst",
+  "grenze": "0,49",
+  "folgt": true,
+  "halten_ok": true,
+  "absetzen_ok": true,
+  "offen_frei": true,
+  "variante": "B",
+  "ziel_t1_grad": -40.0,
+  "tau_t1_Nm": 0.0,
+  "kp_daumen": 20.0,
+  "ende_fn_t1_N": 0.0,
+  "ende_fn_glieder": {
+   "thumb_0": 0.0,
+   "thumb_1": 0.0,
+   "thumb_2": 0.0,
+   "index_0": 0.0,
+   "index_1": 0.0,
+   "middle_0": 0.0,
+   "middle_1": 0.0,
+   "palm": 0.0
+  },
+  "ende_abst_t1_mm": 5.63,
+  "ende_abst_offen_mm": -10.71,
+  "ende_m_t1_Nm": 0.0,
+  "fn_phasen": {
+   "Schliessen": {
+    "thumb_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "thumb_1": {
+     "mittel": 0.141,
+     "max": 2.003,
+     "ende": 2.003
+    },
+    "thumb_2": {
+     "mittel": 6.151,
+     "max": 9.118,
+     "ende": 7.706
+    },
+    "index_0": {
+     "mittel": 1.848,
+     "max": 6.594,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 2.026,
+     "max": 8.661,
+     "ende": 8.028
+    },
+    "middle_0": {
+     "mittel": 0.055,
+     "max": 1.973,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 2.129,
+     "max": 8.804,
+     "ende": 7.646
+    },
+    "palm": {
+     "mittel": 0.297,
+     "max": 4.668,
+     "ende": 0.0
+    }
+   },
+   "Halten": {
+    "thumb_0": {
+     "mittel": 4.908,
+     "max": 7.646,
+     "ende": 4.183
+    },
+    "thumb_1": {
+     "mittel": 4.421,
+     "max": 6.264,
+     "ende": 4.925
+    },
+    "thumb_2": {
+     "mittel": 7.226,
+     "max": 7.829,
+     "ende": 7.457
+    },
+    "index_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 7.593,
+     "max": 9.141,
+     "ende": 7.606
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 7.505,
+     "max": 8.6,
+     "ende": 7.587
+    },
+    "palm": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    }
+   },
+   "Absetzen": {
+    "thumb_0": {
+     "mittel": 4.623,
+     "max": 7.61,
+     "ende": 5.803
+    },
+    "thumb_1": {
+     "mittel": 5.432,
+     "max": 6.524,
+     "ende": 5.914
+    },
+    "thumb_2": {
+     "mittel": 7.445,
+     "max": 7.974,
+     "ende": 7.187
+    },
+    "index_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 7.712,
+     "max": 8.491,
+     "ende": 7.793
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 7.576,
+     "max": 8.142,
+     "ende": 7.612
+    },
+    "palm": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    }
+   },
+   "Oeffnen": {
+    "thumb_0": {
+     "mittel": 3.324,
+     "max": 18.384,
+     "ende": 0.0
+    },
+    "thumb_1": {
+     "mittel": 3.432,
+     "max": 16.955,
+     "ende": 0.0
+    },
+    "thumb_2": {
+     "mittel": 0.417,
+     "max": 14.875,
+     "ende": 0.0
+    },
+    "index_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 3.287,
+     "max": 9.136,
+     "ende": 0.0
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 3.617,
+     "max": 9.234,
+     "ende": 0.0
+    },
+    "palm": {
+     "mittel": 0.283,
+     "max": 10.707,
+     "ende": 0.0
+    }
+   }
+  },
+  "oeffnen_abst_t1_min_mm": -1.25,
+  "oeffnen_abst_offen_anfang_mm": -15.21,
+  "oeffnen_abst_offen_min_mm": -22.99,
+  "oeffnen_verschub_ende_mm": 6.52
+ },
+ {
+  "masse": 1.5,
+  "hub_m": 0.2,
+  "schliessen_verschub_mm": 11.904371257917182,
+  "schliessen_kipp_grad": 3.3041144276470704,
+  "schliessen_kontakte": 5,
+  "halten_absinken_mm": -0.43824096217637276,
+  "halten_kipp_max_grad": 0.8287454083642569,
+  "halten_kontakte_min": 9,
+  "halten_kontakte_mittel": 9.042,
+  "halten_normalkraft_N": 33.236706324476216,
+  "halten_tischkraft_N": 0.0,
+  "halten_verschub_mm": 0.44069117462885715,
+  "absinken_gesamt_mm": 4.500814338797232,
+  "objekt_hub_mm": 196.89677268873095,
+  "tischkontakte_oben": 0,
+  "gefallen": false,
+  "offen_kontakte_max": 0,
+  "oeffnen_verschub_mm": 14.604998224485662,
+  "oeffnen_verschub_max_mm": 14.605242711056903,
+  "oeffnen_kipp_max_grad": 6.614010122967802,
+  "ende_kraft_hand_N": 2.8380115668922077,
+  "ende_thumb1_grad": -2.9085046277503106,
+  "ende_xy_verschub_mm": 8.576190958352992,
+  "ende_kipp_grad": 6.594454092489743,
+  "ende_kontakte_hand": 1,
+  "ende_kontakte_tisch": 1,
+  "ende_tischkraft_N": 15.137853881313431,
+  "ende_dz_mm": 2.8154177946905223,
+  "tau_max_Nm": [
+   0.12288392796994657,
+   0.49,
+   0.3468614419102637,
+   0.49,
+   0.3453663255654665,
+   0.49,
+   0.3499232762642972
+  ],
+  "grenze_Nm": [
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49
+  ],
+  "tau_ok": true,
+  "abstand_start_mm": 6.499663603804936,
+  "objekt_x": 0.115,
+  "objekt_y": -0.06,
+  "oeffnen": "daumen_zuerst",
+  "wegheben_m": 0.0,
+  "mu": 0.6,
+  "folge": "daumen_zuerst",
+  "grenze": "0,49",
+  "folgt": true,
+  "halten_ok": true,
+  "absetzen_ok": false,
+  "offen_frei": true,
+  "variante": "B",
+  "ziel_t1_grad": 0.0,
+  "tau_t1_Nm": 0.0,
+  "kp_daumen": 2.0,
+  "ende_fn_t1_N": 2.838,
+  "ende_fn_glieder": {
+   "thumb_0": 0.0,
+   "thumb_1": 2.838,
+   "thumb_2": 0.0,
+   "index_0": 0.0,
+   "index_1": 0.0,
+   "middle_0": 0.0,
+   "middle_1": 0.0,
+   "palm": 0.0
+  },
+  "ende_abst_t1_mm": -0.55,
+  "ende_abst_offen_mm": -1.8,
+  "ende_m_t1_Nm": 0.1014,
+  "fn_phasen": {
+   "Schliessen": {
+    "thumb_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "thumb_1": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "thumb_2": {
+     "mittel": 6.37,
+     "max": 9.009,
+     "ende": 7.433
+    },
+    "index_0": {
+     "mittel": 1.467,
+     "max": 6.356,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 2.141,
+     "max": 8.828,
+     "ende": 8.065
+    },
+    "middle_0": {
+     "mittel": 0.04,
+     "max": 1.924,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 2.315,
+     "max": 9.665,
+     "ende": 8.505
+    },
+    "palm": {
+     "mittel": 0.479,
+     "max": 6.351,
+     "ende": 0.0
+    }
+   },
+   "Halten": {
+    "thumb_0": {
+     "mittel": 5.107,
+     "max": 8.109,
+     "ende": 5.086
+    },
+    "thumb_1": {
+     "mittel": 5.466,
+     "max": 6.137,
+     "ende": 5.404
+    },
+    "thumb_2": {
+     "mittel": 7.234,
+     "max": 7.437,
+     "ende": 7.212
+    },
+    "index_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 7.834,
+     "max": 8.295,
+     "ende": 7.795
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 7.595,
+     "max": 8.017,
+     "ende": 7.618
+    },
+    "palm": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    }
+   },
+   "Absetzen": {
+    "thumb_0": {
+     "mittel": 6.039,
+     "max": 12.88,
+     "ende": 7.015
+    },
+    "thumb_1": {
+     "mittel": 5.996,
+     "max": 8.111,
+     "ende": 7.712
+    },
+    "thumb_2": {
+     "mittel": 7.2,
+     "max": 7.76,
+     "ende": 7.032
+    },
+    "index_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 7.702,
+     "max": 8.374,
+     "ende": 7.706
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 7.623,
+     "max": 8.191,
+     "ende": 7.697
+    },
+    "palm": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    }
+   },
+   "Oeffnen": {
+    "thumb_0": {
+     "mittel": 0.467,
+     "max": 11.554,
+     "ende": 0.0
+    },
+    "thumb_1": {
+     "mittel": 11.205,
+     "max": 22.044,
+     "ende": 2.838
+    },
+    "thumb_2": {
+     "mittel": 0.196,
+     "max": 7.048,
+     "ende": 0.0
+    },
+    "index_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 3.664,
+     "max": 8.366,
+     "ende": 0.0
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 3.7,
+     "max": 9.158,
+     "ende": 0.0
+    },
+    "palm": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    }
+   }
+  },
+  "oeffnen_abst_t1_min_mm": -1.64,
+  "oeffnen_abst_offen_anfang_mm": -14.47,
+  "oeffnen_abst_offen_min_mm": -14.48,
+  "oeffnen_verschub_ende_mm": 14.6
+ },
+ {
+  "masse": 1.5,
+  "hub_m": 0.2,
+  "schliessen_verschub_mm": 11.904371257917182,
+  "schliessen_kipp_grad": 3.3041144276470704,
+  "schliessen_kontakte": 5,
+  "halten_absinken_mm": -0.43824096217637276,
+  "halten_kipp_max_grad": 0.8287454083642569,
+  "halten_kontakte_min": 9,
+  "halten_kontakte_mittel": 9.042,
+  "halten_normalkraft_N": 33.236706324476216,
+  "halten_tischkraft_N": 0.0,
+  "halten_verschub_mm": 0.44069117462885715,
+  "absinken_gesamt_mm": 4.500814338797232,
+  "objekt_hub_mm": 196.89677268873095,
+  "tischkontakte_oben": 0,
+  "gefallen": false,
+  "offen_kontakte_max": 0,
+  "oeffnen_verschub_mm": 16.055240205896737,
+  "oeffnen_verschub_max_mm": 16.05540225612867,
+  "oeffnen_kipp_max_grad": 7.233435523318571,
+  "ende_kraft_hand_N": 2.664644090582812,
+  "ende_thumb1_grad": -1.1181368706493744,
+  "ende_xy_verschub_mm": 7.530725718958812,
+  "ende_kipp_grad": 7.191011793071047,
+  "ende_kontakte_hand": 1,
+  "ende_kontakte_tisch": 1,
+  "ende_tischkraft_N": 15.142127820753876,
+  "ende_dz_mm": 3.02109519886673,
+  "tau_max_Nm": [
+   0.13556098843654937,
+   0.49,
+   0.4389324580020798,
+   0.49,
+   0.3453663255654665,
+   0.49,
+   0.3499232762642972
+  ],
+  "grenze_Nm": [
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49
+  ],
+  "tau_ok": true,
+  "abstand_start_mm": 6.499663603804936,
+  "objekt_x": 0.115,
+  "objekt_y": -0.06,
+  "oeffnen": "daumen_zuerst",
+  "wegheben_m": 0.0,
+  "mu": 0.6,
+  "folge": "daumen_zuerst",
+  "grenze": "0,49",
+  "folgt": true,
+  "halten_ok": true,
+  "absetzen_ok": false,
+  "offen_frei": true,
+  "variante": "B",
+  "ziel_t1_grad": 0.0,
+  "tau_t1_Nm": 0.0,
+  "kp_daumen": 5.0,
+  "ende_fn_t1_N": 2.664,
+  "ende_fn_glieder": {
+   "thumb_0": 0.0,
+   "thumb_1": 2.664,
+   "thumb_2": 0.0,
+   "index_0": 0.0,
+   "index_1": 0.0,
+   "middle_0": 0.0,
+   "middle_1": 0.0,
+   "palm": 0.0
+  },
+  "ende_abst_t1_mm": -0.53,
+  "ende_abst_offen_mm": -0.64,
+  "ende_m_t1_Nm": 0.0975,
+  "fn_phasen": {
+   "Schliessen": {
+    "thumb_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "thumb_1": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "thumb_2": {
+     "mittel": 6.37,
+     "max": 9.009,
+     "ende": 7.433
+    },
+    "index_0": {
+     "mittel": 1.467,
+     "max": 6.356,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 2.141,
+     "max": 8.828,
+     "ende": 8.065
+    },
+    "middle_0": {
+     "mittel": 0.04,
+     "max": 1.924,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 2.315,
+     "max": 9.665,
+     "ende": 8.505
+    },
+    "palm": {
+     "mittel": 0.479,
+     "max": 6.351,
+     "ende": 0.0
+    }
+   },
+   "Halten": {
+    "thumb_0": {
+     "mittel": 5.107,
+     "max": 8.109,
+     "ende": 5.086
+    },
+    "thumb_1": {
+     "mittel": 5.466,
+     "max": 6.137,
+     "ende": 5.404
+    },
+    "thumb_2": {
+     "mittel": 7.234,
+     "max": 7.437,
+     "ende": 7.212
+    },
+    "index_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 7.834,
+     "max": 8.295,
+     "ende": 7.795
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 7.595,
+     "max": 8.017,
+     "ende": 7.618
+    },
+    "palm": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    }
+   },
+   "Absetzen": {
+    "thumb_0": {
+     "mittel": 6.039,
+     "max": 12.88,
+     "ende": 7.015
+    },
+    "thumb_1": {
+     "mittel": 5.996,
+     "max": 8.111,
+     "ende": 7.712
+    },
+    "thumb_2": {
+     "mittel": 7.2,
+     "max": 7.76,
+     "ende": 7.032
+    },
+    "index_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 7.702,
+     "max": 8.374,
+     "ende": 7.706
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 7.623,
+     "max": 8.191,
+     "ende": 7.697
+    },
+    "palm": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    }
+   },
+   "Oeffnen": {
+    "thumb_0": {
+     "mittel": 0.467,
+     "max": 13.69,
+     "ende": 0.0
+    },
+    "thumb_1": {
+     "mittel": 11.291,
+     "max": 21.901,
+     "ende": 2.665
+    },
+    "thumb_2": {
+     "mittel": 0.219,
+     "max": 11.216,
+     "ende": 0.0
+    },
+    "index_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 3.732,
+     "max": 8.424,
+     "ende": 0.0
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 3.716,
+     "max": 8.937,
+     "ende": 0.0
+    },
+    "palm": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    }
+   }
+  },
+  "oeffnen_abst_t1_min_mm": -1.65,
+  "oeffnen_abst_offen_anfang_mm": -14.47,
+  "oeffnen_abst_offen_min_mm": -14.48,
+  "oeffnen_verschub_ende_mm": 16.05
+ },
+ {
+  "masse": 1.5,
+  "hub_m": 0.2,
+  "schliessen_verschub_mm": 11.904371257917182,
+  "schliessen_kipp_grad": 3.3041144276470704,
+  "schliessen_kontakte": 5,
+  "halten_absinken_mm": -0.43824096217637276,
+  "halten_kipp_max_grad": 0.8287454083642569,
+  "halten_kontakte_min": 9,
+  "halten_kontakte_mittel": 9.042,
+  "halten_normalkraft_N": 33.236706324476216,
+  "halten_tischkraft_N": 0.0,
+  "halten_verschub_mm": 0.44069117462885715,
+  "absinken_gesamt_mm": 4.500814338797232,
+  "objekt_hub_mm": 196.89677268873095,
+  "tischkontakte_oben": 0,
+  "gefallen": false,
+  "offen_kontakte_max": 0,
+  "oeffnen_verschub_mm": 16.573314904208967,
+  "oeffnen_verschub_max_mm": 16.57336664400898,
+  "oeffnen_kipp_max_grad": 7.538418253620513,
+  "ende_kraft_hand_N": 2.5522477165013457,
+  "ende_thumb1_grad": -0.5399511713753625,
+  "ende_xy_verschub_mm": 7.1804193452288025,
+  "ende_kipp_grad": 7.486325780052137,
+  "ende_kontakte_hand": 1,
+  "ende_kontakte_tisch": 1,
+  "ende_tischkraft_N": 15.099704188869964,
+  "ende_dz_mm": 3.118962934622438,
+  "tau_max_Nm": [
+   0.1442121369683183,
+   0.49,
+   0.49,
+   0.49,
+   0.3453663255654665,
+   0.49,
+   0.3499232762642972
+  ],
+  "grenze_Nm": [
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49
+  ],
+  "tau_ok": true,
+  "abstand_start_mm": 6.499663603804936,
+  "objekt_x": 0.115,
+  "objekt_y": -0.06,
+  "oeffnen": "daumen_zuerst",
+  "wegheben_m": 0.0,
+  "mu": 0.6,
+  "folge": "daumen_zuerst",
+  "grenze": "0,49",
+  "folgt": true,
+  "halten_ok": true,
+  "absetzen_ok": false,
+  "offen_frei": true,
+  "variante": "B",
+  "ziel_t1_grad": 0.0,
+  "tau_t1_Nm": 0.0,
+  "kp_daumen": 10.0,
+  "ende_fn_t1_N": 2.552,
+  "ende_fn_glieder": {
+   "thumb_0": 0.0,
+   "thumb_1": 2.552,
+   "thumb_2": 0.0,
+   "index_0": 0.0,
+   "index_1": 0.0,
+   "middle_0": 0.0,
+   "middle_1": 0.0,
+   "palm": 0.0
+  },
+  "ende_abst_t1_mm": -0.52,
+  "ende_abst_offen_mm": -0.25,
+  "ende_m_t1_Nm": 0.0942,
+  "fn_phasen": {
+   "Schliessen": {
+    "thumb_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "thumb_1": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "thumb_2": {
+     "mittel": 6.37,
+     "max": 9.009,
+     "ende": 7.433
+    },
+    "index_0": {
+     "mittel": 1.467,
+     "max": 6.356,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 2.141,
+     "max": 8.828,
+     "ende": 8.065
+    },
+    "middle_0": {
+     "mittel": 0.04,
+     "max": 1.924,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 2.315,
+     "max": 9.665,
+     "ende": 8.505
+    },
+    "palm": {
+     "mittel": 0.479,
+     "max": 6.351,
+     "ende": 0.0
+    }
+   },
+   "Halten": {
+    "thumb_0": {
+     "mittel": 5.107,
+     "max": 8.109,
+     "ende": 5.086
+    },
+    "thumb_1": {
+     "mittel": 5.466,
+     "max": 6.137,
+     "ende": 5.404
+    },
+    "thumb_2": {
+     "mittel": 7.234,
+     "max": 7.437,
+     "ende": 7.212
+    },
+    "index_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 7.834,
+     "max": 8.295,
+     "ende": 7.795
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 7.595,
+     "max": 8.017,
+     "ende": 7.618
+    },
+    "palm": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    }
+   },
+   "Absetzen": {
+    "thumb_0": {
+     "mittel": 6.039,
+     "max": 12.88,
+     "ende": 7.015
+    },
+    "thumb_1": {
+     "mittel": 5.996,
+     "max": 8.111,
+     "ende": 7.712
+    },
+    "thumb_2": {
+     "mittel": 7.2,
+     "max": 7.76,
+     "ende": 7.032
+    },
+    "index_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 7.702,
+     "max": 8.374,
+     "ende": 7.706
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 7.623,
+     "max": 8.191,
+     "ende": 7.697
+    },
+    "palm": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    }
+   },
+   "Oeffnen": {
+    "thumb_0": {
+     "mittel": 0.364,
+     "max": 16.028,
+     "ende": 0.0
+    },
+    "thumb_1": {
+     "mittel": 11.26,
+     "max": 21.812,
+     "ende": 2.552
+    },
+    "thumb_2": {
+     "mittel": 0.23,
+     "max": 13.762,
+     "ende": 0.0
+    },
+    "index_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 3.742,
+     "max": 8.509,
+     "ende": 0.0
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 3.724,
+     "max": 9.086,
+     "ende": 0.0
+    },
+    "palm": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    }
+   }
+  },
+  "oeffnen_abst_t1_min_mm": -1.62,
+  "oeffnen_abst_offen_anfang_mm": -14.47,
+  "oeffnen_abst_offen_min_mm": -14.52,
+  "oeffnen_verschub_ende_mm": 16.57
+ },
+ {
+  "masse": 1.5,
+  "hub_m": 0.2,
+  "schliessen_verschub_mm": 11.904371257917182,
+  "schliessen_kipp_grad": 3.3041144276470704,
+  "schliessen_kontakte": 5,
+  "halten_absinken_mm": -0.43824096217637276,
+  "halten_kipp_max_grad": 0.8287454083642569,
+  "halten_kontakte_min": 9,
+  "halten_kontakte_mittel": 9.042,
+  "halten_normalkraft_N": 33.236706324476216,
+  "halten_tischkraft_N": 0.0,
+  "halten_verschub_mm": 0.44069117462885715,
+  "absinken_gesamt_mm": 4.500814338797232,
+  "objekt_hub_mm": 196.89677268873095,
+  "tischkontakte_oben": 0,
+  "gefallen": false,
+  "offen_kontakte_max": 0,
+  "oeffnen_verschub_mm": 16.801391716961678,
+  "oeffnen_verschub_max_mm": 16.80148365688591,
+  "oeffnen_kipp_max_grad": 7.624887412352884,
+  "ende_kraft_hand_N": 2.509434318625171,
+  "ende_thumb1_grad": -0.26758169348855715,
+  "ende_xy_verschub_mm": 7.045463537220876,
+  "ende_kipp_grad": 7.571373711865122,
+  "ende_kontakte_hand": 1,
+  "ende_kontakte_tisch": 1,
+  "ende_tischkraft_N": 15.06624755899257,
+  "ende_dz_mm": 3.147125424145747,
+  "tau_max_Nm": [
+   0.157859466591298,
+   0.49,
+   0.49,
+   0.49,
+   0.3453663255654665,
+   0.49,
+   0.3499232762642972
+  ],
+  "grenze_Nm": [
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49
+  ],
+  "tau_ok": true,
+  "abstand_start_mm": 6.499663603804936,
+  "objekt_x": 0.115,
+  "objekt_y": -0.06,
+  "oeffnen": "daumen_zuerst",
+  "wegheben_m": 0.0,
+  "mu": 0.6,
+  "folge": "daumen_zuerst",
+  "grenze": "0,49",
+  "folgt": true,
+  "halten_ok": true,
+  "absetzen_ok": false,
+  "offen_frei": true,
+  "variante": "B",
+  "ziel_t1_grad": 0.0,
+  "tau_t1_Nm": 0.0,
+  "kp_daumen": 20.0,
+  "ende_fn_t1_N": 2.509,
+  "ende_fn_glieder": {
+   "thumb_0": 0.0,
+   "thumb_1": 2.509,
+   "thumb_2": 0.0,
+   "index_0": 0.0,
+   "index_1": 0.0,
+   "middle_0": 0.0,
+   "middle_1": 0.0,
+   "palm": 0.0
+  },
+  "ende_abst_t1_mm": -0.52,
+  "ende_abst_offen_mm": -0.06,
+  "ende_m_t1_Nm": 0.0934,
+  "fn_phasen": {
+   "Schliessen": {
+    "thumb_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "thumb_1": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "thumb_2": {
+     "mittel": 6.37,
+     "max": 9.009,
+     "ende": 7.433
+    },
+    "index_0": {
+     "mittel": 1.467,
+     "max": 6.356,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 2.141,
+     "max": 8.828,
+     "ende": 8.065
+    },
+    "middle_0": {
+     "mittel": 0.04,
+     "max": 1.924,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 2.315,
+     "max": 9.665,
+     "ende": 8.505
+    },
+    "palm": {
+     "mittel": 0.479,
+     "max": 6.351,
+     "ende": 0.0
+    }
+   },
+   "Halten": {
+    "thumb_0": {
+     "mittel": 5.107,
+     "max": 8.109,
+     "ende": 5.086
+    },
+    "thumb_1": {
+     "mittel": 5.466,
+     "max": 6.137,
+     "ende": 5.404
+    },
+    "thumb_2": {
+     "mittel": 7.234,
+     "max": 7.437,
+     "ende": 7.212
+    },
+    "index_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 7.834,
+     "max": 8.295,
+     "ende": 7.795
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 7.595,
+     "max": 8.017,
+     "ende": 7.618
+    },
+    "palm": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    }
+   },
+   "Absetzen": {
+    "thumb_0": {
+     "mittel": 6.039,
+     "max": 12.88,
+     "ende": 7.015
+    },
+    "thumb_1": {
+     "mittel": 5.996,
+     "max": 8.111,
+     "ende": 7.712
+    },
+    "thumb_2": {
+     "mittel": 7.2,
+     "max": 7.76,
+     "ende": 7.032
+    },
+    "index_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 7.702,
+     "max": 8.374,
+     "ende": 7.706
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 7.623,
+     "max": 8.191,
+     "ende": 7.697
+    },
+    "palm": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    }
+   },
+   "Oeffnen": {
+    "thumb_0": {
+     "mittel": 0.367,
+     "max": 15.552,
+     "ende": 0.0
+    },
+    "thumb_1": {
+     "mittel": 11.169,
+     "max": 21.574,
+     "ende": 2.509
+    },
+    "thumb_2": {
+     "mittel": 0.245,
+     "max": 15.28,
+     "ende": 0.0
+    },
+    "index_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 3.768,
+     "max": 9.639,
+     "ende": 0.0
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 3.715,
+     "max": 9.429,
+     "ende": 0.0
+    },
+    "palm": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    }
+   }
+  },
+  "oeffnen_abst_t1_min_mm": -1.63,
+  "oeffnen_abst_offen_anfang_mm": -14.47,
+  "oeffnen_abst_offen_min_mm": -14.53,
+  "oeffnen_verschub_ende_mm": 16.8
+ },
+ {
+  "masse": 1.5,
+  "hub_m": 0.2,
+  "schliessen_verschub_mm": 11.904371257917182,
+  "schliessen_kipp_grad": 3.3041144276470704,
+  "schliessen_kontakte": 5,
+  "halten_absinken_mm": -0.43824096217637276,
+  "halten_kipp_max_grad": 0.8287454083642569,
+  "halten_kontakte_min": 9,
+  "halten_kontakte_mittel": 9.042,
+  "halten_normalkraft_N": 33.236706324476216,
+  "halten_tischkraft_N": 0.0,
+  "halten_verschub_mm": 0.44069117462885715,
+  "absinken_gesamt_mm": 4.500814338797232,
+  "objekt_hub_mm": 196.89677268873095,
+  "tischkontakte_oben": 0,
+  "gefallen": false,
+  "offen_kontakte_max": 0,
+  "oeffnen_verschub_mm": 0.8590386651972595,
+  "oeffnen_verschub_max_mm": 2.6760841340815253,
+  "oeffnen_kipp_max_grad": 1.030061054799769,
+  "ende_kraft_hand_N": 0.0,
+  "ende_thumb1_grad": -40.0095566864663,
+  "ende_xy_verschub_mm": 22.854775604238103,
+  "ende_kipp_grad": 0.018719325824229947,
+  "ende_kontakte_hand": 0,
+  "ende_kontakte_tisch": 4,
+  "ende_tischkraft_N": 14.71753661036021,
+  "ende_dz_mm": -0.10866543595122735,
+  "tau_max_Nm": [
+   0.12288392796994657,
+   0.49,
+   0.3468614419102637,
+   0.49,
+   0.3453663255654665,
+   0.49,
+   0.3499232762642972
+  ],
+  "grenze_Nm": [
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49
+  ],
+  "tau_ok": true,
+  "abstand_start_mm": 6.499663603804936,
+  "objekt_x": 0.115,
+  "objekt_y": -0.06,
+  "oeffnen": "daumen_zuerst",
+  "wegheben_m": 0.0,
+  "mu": 0.6,
+  "folge": "daumen_zuerst",
+  "grenze": "0,49",
+  "folgt": true,
+  "halten_ok": true,
+  "absetzen_ok": true,
+  "offen_frei": true,
+  "variante": "B",
+  "ziel_t1_grad": -40.0,
+  "tau_t1_Nm": 0.0,
+  "kp_daumen": 2.0,
+  "ende_fn_t1_N": 0.0,
+  "ende_fn_glieder": {
+   "thumb_0": 0.0,
+   "thumb_1": 0.0,
+   "thumb_2": 0.0,
+   "index_0": 0.0,
+   "index_1": 0.0,
+   "middle_0": 0.0,
+   "middle_1": 0.0,
+   "palm": 0.0
+  },
+  "ende_abst_t1_mm": 2.89,
+  "ende_abst_offen_mm": -14.62,
+  "ende_m_t1_Nm": 0.0003,
+  "fn_phasen": {
+   "Schliessen": {
+    "thumb_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "thumb_1": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "thumb_2": {
+     "mittel": 6.37,
+     "max": 9.009,
+     "ende": 7.433
+    },
+    "index_0": {
+     "mittel": 1.467,
+     "max": 6.356,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 2.141,
+     "max": 8.828,
+     "ende": 8.065
+    },
+    "middle_0": {
+     "mittel": 0.04,
+     "max": 1.924,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 2.315,
+     "max": 9.665,
+     "ende": 8.505
+    },
+    "palm": {
+     "mittel": 0.479,
+     "max": 6.351,
+     "ende": 0.0
+    }
+   },
+   "Halten": {
+    "thumb_0": {
+     "mittel": 5.107,
+     "max": 8.109,
+     "ende": 5.086
+    },
+    "thumb_1": {
+     "mittel": 5.466,
+     "max": 6.137,
+     "ende": 5.404
+    },
+    "thumb_2": {
+     "mittel": 7.234,
+     "max": 7.437,
+     "ende": 7.212
+    },
+    "index_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 7.834,
+     "max": 8.295,
+     "ende": 7.795
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 7.595,
+     "max": 8.017,
+     "ende": 7.618
+    },
+    "palm": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    }
+   },
+   "Absetzen": {
+    "thumb_0": {
+     "mittel": 6.039,
+     "max": 12.88,
+     "ende": 7.015
+    },
+    "thumb_1": {
+     "mittel": 5.996,
+     "max": 8.111,
+     "ende": 7.712
+    },
+    "thumb_2": {
+     "mittel": 7.2,
+     "max": 7.76,
+     "ende": 7.032
+    },
+    "index_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 7.702,
+     "max": 8.374,
+     "ende": 7.706
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 7.623,
+     "max": 8.191,
+     "ende": 7.697
+    },
+    "palm": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    }
+   },
+   "Oeffnen": {
+    "thumb_0": {
+     "mittel": 5.838,
+     "max": 28.326,
+     "ende": 0.0
+    },
+    "thumb_1": {
+     "mittel": 3.483,
+     "max": 21.767,
+     "ende": 0.0
+    },
+    "thumb_2": {
+     "mittel": 0.196,
+     "max": 7.048,
+     "ende": 0.0
+    },
+    "index_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 3.529,
+     "max": 8.666,
+     "ende": 0.0
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 3.623,
+     "max": 8.643,
+     "ende": 0.0
+    },
+    "palm": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    }
+   }
+  },
+  "oeffnen_abst_t1_min_mm": -1.61,
+  "oeffnen_abst_offen_anfang_mm": -14.47,
+  "oeffnen_abst_offen_min_mm": -16.37,
+  "oeffnen_verschub_ende_mm": 0.86
+ },
+ {
+  "masse": 1.5,
+  "hub_m": 0.2,
+  "schliessen_verschub_mm": 11.904371257917182,
+  "schliessen_kipp_grad": 3.3041144276470704,
+  "schliessen_kontakte": 5,
+  "halten_absinken_mm": -0.43824096217637276,
+  "halten_kipp_max_grad": 0.8287454083642569,
+  "halten_kontakte_min": 9,
+  "halten_kontakte_mittel": 9.042,
+  "halten_normalkraft_N": 33.236706324476216,
+  "halten_tischkraft_N": 0.0,
+  "halten_verschub_mm": 0.44069117462885715,
+  "absinken_gesamt_mm": 4.500814338797232,
+  "objekt_hub_mm": 196.89677268873095,
+  "tischkontakte_oben": 0,
+  "gefallen": false,
+  "offen_kontakte_max": 0,
+  "oeffnen_verschub_mm": 0.9410310909669072,
+  "oeffnen_verschub_max_mm": 2.7091544848632942,
+  "oeffnen_kipp_max_grad": 1.0733142777732994,
+  "ende_kraft_hand_N": 0.0,
+  "ende_thumb1_grad": -40.00150607448082,
+  "ende_xy_verschub_mm": 22.97972753885968,
+  "ende_kipp_grad": 0.014314669075895103,
+  "ende_kontakte_hand": 0,
+  "ende_kontakte_tisch": 4,
+  "ende_tischkraft_N": 14.71236543574015,
+  "ende_dz_mm": -0.1093695844096576,
+  "tau_max_Nm": [
+   0.12288392796994657,
+   0.49,
+   0.4389324580020798,
+   0.49,
+   0.3453663255654665,
+   0.49,
+   0.3499232762642972
+  ],
+  "grenze_Nm": [
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49
+  ],
+  "tau_ok": true,
+  "abstand_start_mm": 6.499663603804936,
+  "objekt_x": 0.115,
+  "objekt_y": -0.06,
+  "oeffnen": "daumen_zuerst",
+  "wegheben_m": 0.0,
+  "mu": 0.6,
+  "folge": "daumen_zuerst",
+  "grenze": "0,49",
+  "folgt": true,
+  "halten_ok": true,
+  "absetzen_ok": true,
+  "offen_frei": true,
+  "variante": "B",
+  "ziel_t1_grad": -40.0,
+  "tau_t1_Nm": 0.0,
+  "kp_daumen": 5.0,
+  "ende_fn_t1_N": 0.0,
+  "ende_fn_glieder": {
+   "thumb_0": 0.141,
+   "thumb_1": 0.0,
+   "thumb_2": 0.0,
+   "index_0": 0.0,
+   "index_1": 0.0,
+   "middle_0": 0.0,
+   "middle_1": 0.0,
+   "palm": 0.0
+  },
+  "ende_abst_t1_mm": 2.85,
+  "ende_abst_offen_mm": -14.74,
+  "ende_m_t1_Nm": 0.0001,
+  "fn_phasen": {
+   "Schliessen": {
+    "thumb_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "thumb_1": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "thumb_2": {
+     "mittel": 6.37,
+     "max": 9.009,
+     "ende": 7.433
+    },
+    "index_0": {
+     "mittel": 1.467,
+     "max": 6.356,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 2.141,
+     "max": 8.828,
+     "ende": 8.065
+    },
+    "middle_0": {
+     "mittel": 0.04,
+     "max": 1.924,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 2.315,
+     "max": 9.665,
+     "ende": 8.505
+    },
+    "palm": {
+     "mittel": 0.479,
+     "max": 6.351,
+     "ende": 0.0
+    }
+   },
+   "Halten": {
+    "thumb_0": {
+     "mittel": 5.107,
+     "max": 8.109,
+     "ende": 5.086
+    },
+    "thumb_1": {
+     "mittel": 5.466,
+     "max": 6.137,
+     "ende": 5.404
+    },
+    "thumb_2": {
+     "mittel": 7.234,
+     "max": 7.437,
+     "ende": 7.212
+    },
+    "index_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 7.834,
+     "max": 8.295,
+     "ende": 7.795
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 7.595,
+     "max": 8.017,
+     "ende": 7.618
+    },
+    "palm": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    }
+   },
+   "Absetzen": {
+    "thumb_0": {
+     "mittel": 6.039,
+     "max": 12.88,
+     "ende": 7.015
+    },
+    "thumb_1": {
+     "mittel": 5.996,
+     "max": 8.111,
+     "ende": 7.712
+    },
+    "thumb_2": {
+     "mittel": 7.2,
+     "max": 7.76,
+     "ende": 7.032
+    },
+    "index_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 7.702,
+     "max": 8.374,
+     "ende": 7.706
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 7.623,
+     "max": 8.191,
+     "ende": 7.697
+    },
+    "palm": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    }
+   },
+   "Oeffnen": {
+    "thumb_0": {
+     "mittel": 5.655,
+     "max": 24.739,
+     "ende": 0.0
+    },
+    "thumb_1": {
+     "mittel": 3.689,
+     "max": 21.664,
+     "ende": 0.0
+    },
+    "thumb_2": {
+     "mittel": 0.219,
+     "max": 11.216,
+     "ende": 0.0
+    },
+    "index_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 3.533,
+     "max": 8.805,
+     "ende": 0.0
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 3.629,
+     "max": 8.898,
+     "ende": 0.0
+    },
+    "palm": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    }
+   }
+  },
+  "oeffnen_abst_t1_min_mm": -1.55,
+  "oeffnen_abst_offen_anfang_mm": -14.47,
+  "oeffnen_abst_offen_min_mm": -16.41,
+  "oeffnen_verschub_ende_mm": 0.94
+ },
+ {
+  "masse": 1.5,
+  "hub_m": 0.2,
+  "schliessen_verschub_mm": 11.904371257917182,
+  "schliessen_kipp_grad": 3.3041144276470704,
+  "schliessen_kontakte": 5,
+  "halten_absinken_mm": -0.43824096217637276,
+  "halten_kipp_max_grad": 0.8287454083642569,
+  "halten_kontakte_min": 9,
+  "halten_kontakte_mittel": 9.042,
+  "halten_normalkraft_N": 33.236706324476216,
+  "halten_tischkraft_N": 0.0,
+  "halten_verschub_mm": 0.44069117462885715,
+  "absinken_gesamt_mm": 4.500814338797232,
+  "objekt_hub_mm": 196.89677268873095,
+  "tischkontakte_oben": 0,
+  "gefallen": false,
+  "offen_kontakte_max": 0,
+  "oeffnen_verschub_mm": 1.140919003398995,
+  "oeffnen_verschub_max_mm": 2.809537921889584,
+  "oeffnen_kipp_max_grad": 0.9205510134102184,
+  "ende_kraft_hand_N": 0.0,
+  "ende_thumb1_grad": -40.00036944503798,
+  "ende_xy_verschub_mm": 23.141222847338298,
+  "ende_kipp_grad": 0.018305961079190622,
+  "ende_kontakte_hand": 0,
+  "ende_kontakte_tisch": 4,
+  "ende_tischkraft_N": 14.711183008130286,
+  "ende_dz_mm": -0.10862525406929446,
+  "tau_max_Nm": [
+   0.12288392796994657,
+   0.49,
+   0.49,
+   0.49,
+   0.3453663255654665,
+   0.49,
+   0.3499232762642972
+  ],
+  "grenze_Nm": [
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49
+  ],
+  "tau_ok": true,
+  "abstand_start_mm": 6.499663603804936,
+  "objekt_x": 0.115,
+  "objekt_y": -0.06,
+  "oeffnen": "daumen_zuerst",
+  "wegheben_m": 0.0,
+  "mu": 0.6,
+  "folge": "daumen_zuerst",
+  "grenze": "0,49",
+  "folgt": true,
+  "halten_ok": true,
+  "absetzen_ok": true,
+  "offen_frei": true,
+  "variante": "B",
+  "ziel_t1_grad": -40.0,
+  "tau_t1_Nm": 0.0,
+  "kp_daumen": 10.0,
+  "ende_fn_t1_N": 0.0,
+  "ende_fn_glieder": {
+   "thumb_0": 0.0,
+   "thumb_1": 0.0,
+   "thumb_2": 0.0,
+   "index_0": 0.0,
+   "index_1": 0.0,
+   "middle_0": 0.0,
+   "middle_1": 0.0,
+   "palm": 0.0
+  },
+  "ende_abst_t1_mm": 2.78,
+  "ende_abst_offen_mm": -14.87,
+  "ende_m_t1_Nm": 0.0001,
+  "fn_phasen": {
+   "Schliessen": {
+    "thumb_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "thumb_1": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "thumb_2": {
+     "mittel": 6.37,
+     "max": 9.009,
+     "ende": 7.433
+    },
+    "index_0": {
+     "mittel": 1.467,
+     "max": 6.356,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 2.141,
+     "max": 8.828,
+     "ende": 8.065
+    },
+    "middle_0": {
+     "mittel": 0.04,
+     "max": 1.924,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 2.315,
+     "max": 9.665,
+     "ende": 8.505
+    },
+    "palm": {
+     "mittel": 0.479,
+     "max": 6.351,
+     "ende": 0.0
+    }
+   },
+   "Halten": {
+    "thumb_0": {
+     "mittel": 5.107,
+     "max": 8.109,
+     "ende": 5.086
+    },
+    "thumb_1": {
+     "mittel": 5.466,
+     "max": 6.137,
+     "ende": 5.404
+    },
+    "thumb_2": {
+     "mittel": 7.234,
+     "max": 7.437,
+     "ende": 7.212
+    },
+    "index_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 7.834,
+     "max": 8.295,
+     "ende": 7.795
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 7.595,
+     "max": 8.017,
+     "ende": 7.618
+    },
+    "palm": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    }
+   },
+   "Absetzen": {
+    "thumb_0": {
+     "mittel": 6.039,
+     "max": 12.88,
+     "ende": 7.015
+    },
+    "thumb_1": {
+     "mittel": 5.996,
+     "max": 8.111,
+     "ende": 7.712
+    },
+    "thumb_2": {
+     "mittel": 7.2,
+     "max": 7.76,
+     "ende": 7.032
+    },
+    "index_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 7.702,
+     "max": 8.374,
+     "ende": 7.706
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 7.623,
+     "max": 8.191,
+     "ende": 7.697
+    },
+    "palm": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    }
+   },
+   "Oeffnen": {
+    "thumb_0": {
+     "mittel": 5.138,
+     "max": 29.646,
+     "ende": 0.0
+    },
+    "thumb_1": {
+     "mittel": 3.77,
+     "max": 21.812,
+     "ende": 0.0
+    },
+    "thumb_2": {
+     "mittel": 0.23,
+     "max": 13.762,
+     "ende": 0.0
+    },
+    "index_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 3.525,
+     "max": 8.551,
+     "ende": 0.0
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 3.642,
+     "max": 8.749,
+     "ende": 0.0
+    },
+    "palm": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    }
+   }
+  },
+  "oeffnen_abst_t1_min_mm": -1.59,
+  "oeffnen_abst_offen_anfang_mm": -14.47,
+  "oeffnen_abst_offen_min_mm": -16.5,
+  "oeffnen_verschub_ende_mm": 1.14
+ },
+ {
+  "masse": 1.5,
+  "hub_m": 0.2,
+  "schliessen_verschub_mm": 11.904371257917182,
+  "schliessen_kipp_grad": 3.3041144276470704,
+  "schliessen_kontakte": 5,
+  "halten_absinken_mm": -0.43824096217637276,
+  "halten_kipp_max_grad": 0.8287454083642569,
+  "halten_kontakte_min": 9,
+  "halten_kontakte_mittel": 9.042,
+  "halten_normalkraft_N": 33.236706324476216,
+  "halten_tischkraft_N": 0.0,
+  "halten_verschub_mm": 0.44069117462885715,
+  "absinken_gesamt_mm": 4.500814338797232,
+  "objekt_hub_mm": 196.89677268873095,
+  "tischkontakte_oben": 0,
+  "gefallen": false,
+  "offen_kontakte_max": 0,
+  "oeffnen_verschub_mm": 1.082444058301514,
+  "oeffnen_verschub_max_mm": 2.7537564559963235,
+  "oeffnen_kipp_max_grad": 0.9207753928899702,
+  "ende_kraft_hand_N": 0.0,
+  "ende_thumb1_grad": -40.000088370545804,
+  "ende_xy_verschub_mm": 23.093971547041814,
+  "ende_kipp_grad": 0.020349635790365223,
+  "ende_kontakte_hand": 0,
+  "ende_kontakte_tisch": 4,
+  "ende_tischkraft_N": 14.720457755886727,
+  "ende_dz_mm": -0.10883799197392019,
+  "tau_max_Nm": [
+   0.12288392796994657,
+   0.49,
+   0.49,
+   0.49,
+   0.3453663255654665,
+   0.49,
+   0.3499232762642972
+  ],
+  "grenze_Nm": [
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49,
+   0.49
+  ],
+  "tau_ok": true,
+  "abstand_start_mm": 6.499663603804936,
+  "objekt_x": 0.115,
+  "objekt_y": -0.06,
+  "oeffnen": "daumen_zuerst",
+  "wegheben_m": 0.0,
+  "mu": 0.6,
+  "folge": "daumen_zuerst",
+  "grenze": "0,49",
+  "folgt": true,
+  "halten_ok": true,
+  "absetzen_ok": true,
+  "offen_frei": true,
+  "variante": "B",
+  "ziel_t1_grad": -40.0,
+  "tau_t1_Nm": 0.0,
+  "kp_daumen": 20.0,
+  "ende_fn_t1_N": 0.0,
+  "ende_fn_glieder": {
+   "thumb_0": 0.0,
+   "thumb_1": 0.0,
+   "thumb_2": 0.0,
+   "index_0": 0.0,
+   "index_1": 0.0,
+   "middle_0": 0.0,
+   "middle_1": 0.0,
+   "palm": 0.0
+  },
+  "ende_abst_t1_mm": 2.81,
+  "ende_abst_offen_mm": -14.83,
+  "ende_m_t1_Nm": 0.0,
+  "fn_phasen": {
+   "Schliessen": {
+    "thumb_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "thumb_1": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "thumb_2": {
+     "mittel": 6.37,
+     "max": 9.009,
+     "ende": 7.433
+    },
+    "index_0": {
+     "mittel": 1.467,
+     "max": 6.356,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 2.141,
+     "max": 8.828,
+     "ende": 8.065
+    },
+    "middle_0": {
+     "mittel": 0.04,
+     "max": 1.924,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 2.315,
+     "max": 9.665,
+     "ende": 8.505
+    },
+    "palm": {
+     "mittel": 0.479,
+     "max": 6.351,
+     "ende": 0.0
+    }
+   },
+   "Halten": {
+    "thumb_0": {
+     "mittel": 5.107,
+     "max": 8.109,
+     "ende": 5.086
+    },
+    "thumb_1": {
+     "mittel": 5.466,
+     "max": 6.137,
+     "ende": 5.404
+    },
+    "thumb_2": {
+     "mittel": 7.234,
+     "max": 7.437,
+     "ende": 7.212
+    },
+    "index_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 7.834,
+     "max": 8.295,
+     "ende": 7.795
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 7.595,
+     "max": 8.017,
+     "ende": 7.618
+    },
+    "palm": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    }
+   },
+   "Absetzen": {
+    "thumb_0": {
+     "mittel": 6.039,
+     "max": 12.88,
+     "ende": 7.015
+    },
+    "thumb_1": {
+     "mittel": 5.996,
+     "max": 8.111,
+     "ende": 7.712
+    },
+    "thumb_2": {
+     "mittel": 7.2,
+     "max": 7.76,
+     "ende": 7.032
+    },
+    "index_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 7.702,
+     "max": 8.374,
+     "ende": 7.706
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 7.623,
+     "max": 8.191,
+     "ende": 7.697
+    },
+    "palm": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    }
+   },
+   "Oeffnen": {
+    "thumb_0": {
+     "mittel": 5.086,
+     "max": 25.04,
+     "ende": 0.0
+    },
+    "thumb_1": {
+     "mittel": 3.747,
+     "max": 21.453,
+     "ende": 0.0
+    },
+    "thumb_2": {
+     "mittel": 0.245,
+     "max": 15.28,
+     "ende": 0.0
+    },
+    "index_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "index_1": {
+     "mittel": 3.545,
+     "max": 8.828,
+     "ende": 0.0
+    },
+    "middle_0": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    },
+    "middle_1": {
+     "mittel": 3.65,
+     "max": 8.744,
+     "ende": 0.0
+    },
+    "palm": {
+     "mittel": 0.0,
+     "max": 0.0,
+     "ende": 0.0
+    }
+   }
+  },
+  "oeffnen_abst_t1_min_mm": -1.54,
+  "oeffnen_abst_offen_anfang_mm": -14.47,
+  "oeffnen_abst_offen_min_mm": -16.44,
+  "oeffnen_verschub_ende_mm": 1.08
+ }
+]
